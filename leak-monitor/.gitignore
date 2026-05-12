@@ -1,0 +1,40 @@
+# Dependency directories (Biblioteki - pobierają się przez npm install)
+node_modules/
+jspm_packages/
+
+# Build outputs (Skompilowany kod)
+dist/
+build/
+.next/
+out/
+
+# Environment variables (BARDZO WAŻNE: Twoje hasła i klucze AWS)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# Docker data (Dane z baz danych, jeśli używasz wolumenów lokalnych)
+.data/
+pgdata/
+esdata/
+
+# IDE / Editor folders (Pliki Twojego edytora)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test co
