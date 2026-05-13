@@ -1,3 +1,4 @@
+```text
 src/
 ├── 📂 modules/
 │   ├── 📂 auth/                  # MODUŁ AUTORYZACJI
