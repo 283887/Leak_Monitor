@@ -39,6 +39,7 @@ import { Incident } from './entities/incident.entity';
     AuthModule,
     EmailsModule,
     ScannerModule,
+    IncidentsModule,
     NotificationsModule,
   ],
 })
