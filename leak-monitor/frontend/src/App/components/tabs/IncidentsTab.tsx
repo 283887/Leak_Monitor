@@ -1,4 +1,5 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
+import axios from 'axios';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../ui/card';
 import { Button } from '../ui/button';
 import { Input } from '../ui/input';
@@ -12,44 +13,80 @@ import {
   AlertCircle,
   CheckCircle2,
   Clock,
-  FileText
+  FileText,
+  Loader2
 } from 'lucide-react';
-import { mockIncidents, type IncidentReport } from '../../data/mockData';
+
+// Definicja typu zgodna z backendem
+export interface IncidentReport {
+  id: string;
+  title: string;
+  description: string;
+  status: 'otwarty' | 'w trakcie' | 'rozwiązany';
+  created_at: string;
+  resolved_at: string | null;
+}
 
 export function IncidentsTab() {
-  const [incidents, setIncidents] = useState<IncidentReport[]>(mockIncidents);
+  const [incidents, setIncidents] = useState<IncidentReport[]>([]);
+  const [loading, setLoading] = useState(true);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   const [newIncident, setNewIncident] = useState({
     title: '',
     description: ''
   });
 
-  const handleSubmitIncident = () => {
-    if (newIncident.title && newIncident.description) {
-      const incident: IncidentReport = {
-        id: String(incidents.length + 1),
-        title: newIncident.title,
-        description: newIncident.description,
-        status: 'otwarty',
-        created_at: new Date().toISOString(),
-        resolved_at: null
-      };
-      setIncidents([incident, ...incidents]);
-      setNewIncident({ title: '', description: '' });
-      setIsDialogOpen(false);
+  const API_URL = 'http://localhost:3000/incidents';
+  const token = localStorage.getItem('token');
+
+  // 1. Pobieranie incydentów z bazy
+  const fetchIncidents = async () => {
+    try {
+      const response = await axios.get(API_URL, {
+        headers: { Authorization: `Bearer ${token}` }
+      });
+      setIncidents(response.data);
+    } catch (error) {
+      console.error("Błąd pobierania incydentów:", error);
+    } finally {
+      setLoading(false);
     }
   };
 
-  const handleUpdateStatus = (id: string, status: IncidentReport['status']) => {
-    setIncidents(incidents.map(incident =>
-      incident.id === id
-        ? {
-            ...incident,
-            status,
-            resolved_at: status === 'rozwiązany' ? new Date().toISOString() : incident.resolved_at
-          }
-        : incident
-    ));
+  useEffect(() => {
+    fetchIncidents();
+  }, []);
+
+  // 2. Wysyłanie nowego incydentu do backendu
+  const handleSubmitIncident = async () => {
+    if (newIncident.title && newIncident.description) {
+      try {
+        const response = await axios.post(API_URL, newIncident, {
+          headers: { Authorization: `Bearer ${token}` }
+        });
+        // Dodajemy nowe zgłoszenie na górę listy
+        setIncidents([response.data, ...incidents]);
+        setNewIncident({ title: '', description: '' });
+        setIsDialogOpen(false);
+      } catch (error) {
+        console.error("Błąd zapisywania incydentu:", error);
+      }
+    }
+  };
+
+  // 3. Aktualizacja statusu w bazie danych
+  const handleUpdateStatus = async (id: string, status: IncidentReport['status']) => {
+    try {
+      const response = await axios.patch(`${API_URL}/${id}/status`, { status }, {
+        headers: { Authorization: `Bearer ${token}` }
+      });
+      
+      setIncidents(incidents.map(incident =>
+        incident.id === id ? response.data : incident
+      ));
+    } catch (error) {
+      console.error("Błąd aktualizacji statusu:", error);
+    }
   };
 
   const getStatusBadge = (status: IncidentReport['status']) => {
@@ -63,14 +100,14 @@ export function IncidentsTab() {
         );
       case 'w trakcie':
         return (
-          <Badge variant="secondary" className="gap-1">
+          <Badge variant="secondary" className="gap-1 bg-amber-100 text-amber-700 border-amber-200">
             <Clock className="w-3 h-3" />
             W trakcie
           </Badge>
         );
       case 'rozwiązany':
         return (
-          <Badge variant="outline" className="gap-1">
+          <Badge variant="outline" className="gap-1 bg-green-50 text-green-700 border-green-200">
             <CheckCircle2 className="w-3 h-3" />
             Rozwiązany
           </Badge>
@@ -81,6 +118,14 @@ export function IncidentsTab() {
   const openIncidents = incidents.filter(i => i.status === 'otwarty').length;
   const inProgressIncidents = incidents.filter(i => i.status === 'w trakcie').length;
   const resolvedIncidents = incidents.filter(i => i.status === 'rozwiązany').length;
+
+  if (loading) {
+    return (
+      <div className="flex h-64 items-center justify-center">
+        <Loader2 className="h-8 w-8 animate-spin text-blue-600" />
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-6">
@@ -108,7 +153,7 @@ export function IncidentsTab() {
                 <Label htmlFor="incident-title">Tytuł zgłoszenia</Label>
                 <Input
                   id="incident-title"
-                  placeholder="Krótki opis problemu"
+                  placeholder="np. Podejrzane logowanie z Chin"
                   value={newIncident.title}
                   onChange={(e) => setNewIncident({ ...newIncident, title: e.target.value })}
                 />
@@ -117,29 +162,15 @@ export function IncidentsTab() {
                 <Label htmlFor="incident-description">Szczegółowy opis</Label>
                 <Textarea
                   id="incident-description"
-                  placeholder="Opisz dokładnie, co się wydarzyło, kiedy to zauważyłeś i jakie kroki już podjąłeś..."
+                  placeholder="Opisz dokładnie co się stało..."
                   rows={6}
                   value={newIncident.description}
                   onChange={(e) => setNewIncident({ ...newIncident, description: e.target.value })}
                 />
               </div>
-              <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
-                <p className="text-sm text-blue-900 font-medium mb-2">Informacje do zgłoszenia:</p>
-                <ul className="text-xs text-blue-700 space-y-1 ml-4 list-disc">
-                  <li>Data i czas zaobserwowania problemu</li>
-                  <li>Adresy e-mail, których dotyczy incydent</li>
-                  <li>Podejrzane IP lub lokalizacje</li>
-                  <li>Wszelkie nietypowe powiadomienia lub wiadomości</li>
-                  <li>Kroki, które już podjąłeś w odpowiedzi</li>
-                </ul>
-              </div>
               <div className="flex gap-2 justify-end">
-                <Button variant="outline" onClick={() => setIsDialogOpen(false)}>
-                  Anuluj
-                </Button>
-                <Button onClick={handleSubmitIncident}>
-                  Wyślij zgłoszenie
-                </Button>
+                <Button variant="outline" onClick={() => setIsDialogOpen(false)}>Anuluj</Button>
+                <Button onClick={handleSubmitIncident} disabled={!newIncident.title}>Wyślij zgłoszenie</Button>
               </div>
             </div>
           </DialogContent>
@@ -156,17 +187,16 @@ export function IncidentsTab() {
             <p className="text-xs text-slate-600 mt-1">Wymagają uwagi</p>
           </CardContent>
         </Card>
-
+        {/* ... Pozostałe karty statystyk analogicznie ... */}
         <Card>
           <CardHeader className="pb-3">
             <CardTitle className="text-sm">W trakcie</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="text-3xl font-bold text-orange-600">{inProgressIncidents}</div>
-            <p className="text-xs text-slate-600 mt-1">W rozwiązywaniu</p>
+            <p className="text-xs text-slate-600 mt-1">W rozwiązzywaniu</p>
           </CardContent>
         </Card>
-
         <Card>
           <CardHeader className="pb-3">
             <CardTitle className="text-sm">Rozwiązane</CardTitle>
@@ -183,31 +213,29 @@ export function IncidentsTab() {
           <Card>
             <CardContent className="flex flex-col items-center justify-center py-12">
               <FileText className="w-12 h-12 text-slate-400 mb-4" />
-              <p className="text-slate-600 mb-2">Brak zgłoszeń</p>
-              <p className="text-sm text-slate-500">Nie masz żadnych zgłoszonych incydentów</p>
+              <p className="text-slate-600">Brak zgłoszeń</p>
             </CardContent>
           </Card>
         ) : (
           incidents.map((incident) => (
-            <Card key={incident.id}>
-              <CardHeader>
+            <Card key={incident.id} className="overflow-hidden border-l-4 border-l-blue-500">
+              <CardHeader className="bg-slate-50/50">
                 <div className="flex items-start justify-between">
                   <div className="flex-1">
                     <div className="flex items-center gap-3 mb-2">
                       <CardTitle className="text-lg">{incident.title}</CardTitle>
                       {getStatusBadge(incident.status)}
                     </div>
-                    <CardDescription className="flex items-center gap-2">
+                    <CardDescription className="flex items-center gap-2 text-xs">
                       <Clock className="w-3 h-3" />
-                      Zgłoszono: {new Date(incident.created_at).toLocaleDateString('pl-PL')} o{' '}
-                      {new Date(incident.created_at).toLocaleTimeString('pl-PL')}
+                      ID: #{incident.id.slice(0,8)} | Zgłoszono: {new Date(incident.created_at).toLocaleString('pl-PL')}
                     </CardDescription>
                   </div>
                   <Select
                     value={incident.status}
                     onValueChange={(value) => handleUpdateStatus(incident.id, value as IncidentReport['status'])}
                   >
-                    <SelectTrigger className="w-[150px]">
+                    <SelectTrigger className="w-[150px] bg-white">
                       <SelectValue />
                     </SelectTrigger>
                     <SelectContent>
@@ -218,76 +246,25 @@ export function IncidentsTab() {
                   </Select>
                 </div>
               </CardHeader>
-              <CardContent>
-                <div className="space-y-4">
-                  <div>
-                    <h4 className="font-medium text-sm mb-2">Opis incydentu</h4>
-                    <p className="text-sm text-slate-700 whitespace-pre-wrap">
-                      {incident.description}
-                    </p>
+              <CardContent className="pt-4">
+                <p className="text-sm text-slate-700 whitespace-pre-wrap leading-relaxed">
+                  {incident.description}
+                </p>
+                {incident.status === 'rozwiązany' && incident.resolved_at && (
+                  <div className="mt-4 p-3 bg-green-50 border border-green-100 rounded-md flex items-center gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-green-600" />
+                    <span className="text-xs text-green-800 font-medium">
+                      Rozwiązano: {new Date(incident.resolved_at).toLocaleString('pl-PL')}
+                    </span>
                   </div>
-
-                  {incident.status === 'rozwiązany' && incident.resolved_at && (
-                    <div className="flex items-center gap-2 p-3 bg-green-50 border border-green-200 rounded-lg">
-                      <CheckCircle2 className="w-5 h-5 text-green-600" />
-                      <div className="flex-1">
-                        <p className="text-sm font-medium text-green-900">Incydent rozwiązany</p>
-                        <p className="text-xs text-green-700">
-                          Zamknięto {new Date(incident.resolved_at).toLocaleDateString('pl-PL')} o{' '}
-                          {new Date(incident.resolved_at).toLocaleTimeString('pl-PL')}
-                        </p>
-                      </div>
-                    </div>
-                  )}
-
-                  {incident.status === 'otwarty' && (
-                    <div className="flex items-center gap-2 p-3 bg-red-50 border border-red-200 rounded-lg">
-                      <AlertCircle className="w-5 h-5 text-red-600" />
-                      <div className="flex-1">
-                        <p className="text-sm font-medium text-red-900">Wymaga uwagi</p>
-                        <p className="text-xs text-red-700">
-                          To zgłoszenie oczekuje na rozpatrzenie
-                        </p>
-                      </div>
-                    </div>
-                  )}
-
-                  {incident.status === 'w trakcie' && (
-                    <div className="flex items-center gap-2 p-3 bg-amber-50 border border-amber-200 rounded-lg">
-                      <Clock className="w-5 h-5 text-amber-600" />
-                      <div className="flex-1">
-                        <p className="text-sm font-medium text-amber-900">W trakcie rozwiązywania</p>
-                        <p className="text-xs text-amber-700">
-                          Pracujemy nad rozwiązaniem tego problemu
-                        </p>
-                      </div>
-                    </div>
-                  )}
-                </div>
+                )}
               </CardContent>
             </Card>
           ))
         )}
       </div>
-
-      <Card>
-        <CardHeader>
-          <CardTitle>Kiedy zgłaszać incydent?</CardTitle>
-        </CardHeader>
-        <CardContent className="space-y-3">
-          <div className="space-y-2">
-            <p className="text-sm font-medium text-slate-900">Zgłoś incydent, jeśli:</p>
-            <ul className="text-sm text-slate-700 space-y-2 ml-4 list-disc">
-              <li>Zauważyłeś podejrzane logowanie z nieznanej lokalizacji lub urządzenia</li>
-              <li>Otrzymałeś powiadomienie o zmianie hasła, której nie dokonałeś</li>
-              <li>Znalazłeś swój e-mail w nowym wycieku, który nie jest jeszcze w naszej bazie</li>
-              <li>Ktoś próbował uzyskać dostęp do Twojego konta</li>
-              <li>Zauważyłeś nietypową aktywność na kontach powiązanych z monitorowanymi e-mailami</li>
-              <li>Otrzymałeś podejrzane wiadomości phishingowe</li>
-            </ul>
-          </div>
-        </CardContent>
-      </Card>
     </div>
+  );
+}
   );
 }
