@@ -1,23 +1,30 @@
-import { Entity, Column, PrimaryGeneratedColumn, ManyToOne, CreateDateColumn } from 'typeorm';
-import { User } from './user.entity';
+import { Entity, PrimaryGeneratedColumn, Column, CreateDateColumn, ManyToOne } from 'typeorm';
+import { User } from '../../auth/entities/user.entity'; // Upewnij się, że ścieżka do User jest poprawna
 
-@Entity('incidents')
+@Entity()
 export class Incident {
-  @PrimaryGeneratedColumn()
-  id: number;
+  @PrimaryGeneratedColumn('uuid')
+  id: string;
 
   @Column()
-  email: string;
+  title: string;
 
-  @Column()
-  source: string; // np. "Canva Leak"
+  @Column('text')
+  description: string;
 
-  @Column({ type: 'text', nullable: true })
-  leakedData: string; // Szczegóły wycieku
+  @Column({
+    type: 'enum',
+    enum: ['otwarty', 'w trakcie', 'rozwiązany'],
+    default: 'otwarty',
+  })
+  status: 'otwarty' | 'w trakcie' | 'rozwiązany';
 
   @CreateDateColumn()
-  createdAt: Date;
+  created_at: Date;
 
-  @ManyToOne(() => User)
+  @Column({ nullable: true })
+  resolved_at: Date;
+
+  @ManyToOne(() => User, (user) => user.incidents)
   user: User;
 }
