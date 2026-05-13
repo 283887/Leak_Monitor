@@ -1,4 +1,4 @@
-# BACKEND
+# BACKEND + FRONTEND z Figmy
 
 ```text
 src/
