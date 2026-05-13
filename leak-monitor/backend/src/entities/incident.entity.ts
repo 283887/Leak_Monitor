@@ -1,5 +1,5 @@
 import { Entity, PrimaryGeneratedColumn, Column, CreateDateColumn, ManyToOne } from 'typeorm';
-import { User } from '../../auth/entities/user.entity'; // Upewnij się, że ścieżka do User jest poprawna
+import { User } from './user.entity'; // Upewnij się, że ścieżka do User jest poprawna
 
 @Entity()
 export class Incident {
