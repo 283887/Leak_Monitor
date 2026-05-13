@@ -1,5 +1,6 @@
-import { useState } from 'react';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../ui/card';
+import { useEffect, useState } from 'react';
+import axios from 'axios';
+import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
 import { Button } from '../ui/button';
 import { Input } from '../ui/input';
 import { Label } from '../ui/label';
@@ -16,53 +17,100 @@ import {
   Trash2,
   Send,
   ChevronDown,
-  ChevronRight
+  ChevronRight,
+  Loader2
 } from 'lucide-react';
-import { mockUserEmails, mockBreaches } from '../../data/mockData';
+
+// Interfejs zgodny z naszym Backendem (Postgres + Incident Entity)
+interface Breach {
+  id: number;
+  source: string;
+  leakedData: string;
+  createdAt: string;
+}
+
+interface MonitoredEmail {
+  id: string;
+  email: string;
+  isVerified: boolean;
+  createdAt: string;
+  incidents: Breach[];
+}
 
 export function EmailsTab() {
-  const [emails, setEmails] = useState(mockUserEmails);
+  const [emails, setEmails] = useState<MonitoredEmail[]>([]);
   const [newEmail, setNewEmail] = useState('');
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   const [expandedEmail, setExpandedEmail] = useState<string | null>(null);
+  const [loading, setLoading] = useState(true);
 
-  const handleAddEmail = () => {
-    if (newEmail && !emails.find(e => e.email === newEmail)) {
-      setEmails([
-        ...emails,
-        {
-          id: String(emails.length + 1),
-          email: newEmail,
-          is_verified: false,
-          created_at: new Date().toISOString(),
-          breaches: []
-        }
-      ]);
-      setNewEmail('');
-      setIsDialogOpen(false);
+  // 1. Pobieranie danych z backendu NestJS
+  const fetchEmails = async () => {
+    try {
+      setLoading(true);
+      // Docelowo dodamy tu nagłówek Authorization z JWT
+      const response = await axios.get('http://localhost:3000/emails/list');
+      setEmails(response.data);
+    } catch (error) {
+      console.error("Błąd podczas pobierania danych:", error);
+    } finally {
+      setLoading(false);
     }
   };
 
-  const handleRemoveEmail = (id: string) => {
-    setEmails(emails.filter(e => e.id !== id));
+  useEffect(() => {
+    fetchEmails();
+  }, []);
+
+  // 2. Dodawanie nowego e-maila (wyzwala BullMQ na backendzie)
+  const handleAddEmail = async () => {
+    if (newEmail && !emails.find(e => e.email === newEmail)) {
+      try {
+        const response = await axios.post('http://localhost:3000/emails/add', {
+          email: newEmail
+        });
+        
+        // Odświeżamy listę po dodaniu
+        setEmails([...emails, response.data]);
+        setNewEmail('');
+        setIsDialogOpen(false);
+      } catch (error) {
+        alert("Błąd podczas dodawania adresu. Sprawdź połączenie z backendem.");
+      }
+    }
   };
 
-  const handleVerifyEmail = (id: string) => {
-    setEmails(emails.map(e =>
-      e.id === id ? { ...e, is_verified: true } : e
-    ));
+  // 3. Usuwanie adresu z monitoringu
+  const handleRemoveEmail = async (id: string) => {
+    if (window.confirm("Czy na pewno chcesz przestać monitorować ten adres?")) {
+      try {
+        await axios.delete(`http://localhost:3000/emails/${id}`);
+        setEmails(emails.filter(e => e.id !== id));
+      } catch (error) {
+        console.error("Błąd usuwania:", error);
+      }
+    }
   };
 
+  // Obliczenia statystyk na żywo
   const totalEmails = emails.length;
-  const verifiedEmails = emails.filter(e => e.is_verified).length;
-  const totalBreaches = emails.reduce((acc, email) => acc + email.breaches.length, 0);
+  const verifiedEmails = emails.filter(e => e.isVerified).length;
+  const totalBreaches = emails.reduce((acc, email) => acc + (email.incidents?.length || 0), 0);
+
+  if (loading) {
+    return (
+      <div className="flex h-64 items-center justify-center">
+        <Loader2 className="w-8 h-8 animate-spin text-primary" />
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
           <h2 className="text-3xl font-bold text-slate-900 dark:text-white">Email Management</h2>
-          <p className="text-slate-600 dark:text-slate-400 mt-1">Add and monitor your email addresses</p>
+          <p className="text-slate-600 dark:text-slate-400 mt-1">Monitor your identities in real-time</p>
         </div>
         <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
           <DialogTrigger asChild>
@@ -75,7 +123,7 @@ export function EmailsTab() {
             <DialogHeader>
               <DialogTitle>Add New Email Address</DialogTitle>
               <DialogDescription>
-                The address will be added to monitoring after verification
+                We will check this address against our leak database immediately.
               </DialogDescription>
             </DialogHeader>
             <div className="space-y-4 mt-4">
@@ -84,7 +132,7 @@ export function EmailsTab() {
                 <Input
                   id="new-email"
                   type="email"
-                  placeholder="new@email.com"
+                  placeholder="name@example.com"
                   value={newEmail}
                   onChange={(e) => setNewEmail(e.target.value)}
                 />
@@ -92,215 +140,112 @@ export function EmailsTab() {
               <Alert>
                 <Send className="h-4 w-4" />
                 <AlertDescription>
-                  A verification link will be sent to this address
+                  A verification link will be sent to confirm ownership.
                 </AlertDescription>
               </Alert>
               <div className="flex gap-2 justify-end">
-                <Button variant="outline" onClick={() => setIsDialogOpen(false)}>
-                  Cancel
-                </Button>
-                <Button onClick={handleAddEmail}>
-                  Add and Send Verification
-                </Button>
+                <Button variant="outline" onClick={() => setIsDialogOpen(false)}>Cancel</Button>
+                <Button onClick={handleAddEmail}>Add & Scan</Button>
               </div>
             </div>
           </DialogContent>
         </Dialog>
       </div>
 
-      {/* Summary Cards */}
+      {/* Dynamiczne karty podsumowania */}
       <div className="grid gap-4 md:grid-cols-3">
         <Card>
-          <CardHeader className="pb-3">
-            <CardTitle className="text-sm text-slate-600 dark:text-slate-400">Total Emails</CardTitle>
+          <CardHeader className="pb-2">
+            <CardTitle className="text-sm font-medium text-slate-500">Monitored</CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="text-3xl font-bold text-slate-900 dark:text-white">{totalEmails}</div>
+            <div className="text-3xl font-bold">{totalEmails}</div>
           </CardContent>
         </Card>
-
         <Card>
-          <CardHeader className="pb-3">
-            <CardTitle className="text-sm text-slate-600 dark:text-slate-400">Verified Emails</CardTitle>
+          <CardHeader className="pb-2">
+            <CardTitle className="text-sm font-medium text-slate-500">Verified</CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="text-3xl font-bold text-green-600 dark:text-green-500">{verifiedEmails}</div>
-            <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
-              {totalEmails - verifiedEmails} pending verification
-            </p>
+            <div className="text-3xl font-bold text-green-600">{verifiedEmails}</div>
           </CardContent>
         </Card>
-
         <Card>
-          <CardHeader className="pb-3">
-            <CardTitle className="text-sm text-slate-600 dark:text-slate-400">Total Breaches</CardTitle>
+          <CardHeader className="pb-2">
+            <CardTitle className="text-sm font-medium text-slate-500">Total Incidents</CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="text-3xl font-bold text-red-600 dark:text-red-500">{totalBreaches}</div>
-            <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
-              Across all monitored emails
-            </p>
+            <div className="text-3xl font-bold text-red-600">{totalBreaches}</div>
           </CardContent>
         </Card>
       </div>
 
-      {/* Email List */}
+      {/* Lista e-maili z backendu */}
       <div className="space-y-3">
-        {emails.map(email => {
-          const emailBreaches = email.breaches
-            .map(id => mockBreaches.find(b => b.id === id))
-            .filter(Boolean);
-          const isExpanded = expandedEmail === email.id;
-
-          return (
-            <Card key={email.id} className="dark:bg-slate-900">
-              <Collapsible
-                open={isExpanded}
-                onOpenChange={() => setExpandedEmail(isExpanded ? null : email.id)}
-              >
-                <div className="p-4">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-4 flex-1">
-                      <CollapsibleTrigger asChild>
-                        <Button variant="ghost" size="sm" className="p-0 h-auto">
-                          {isExpanded ? (
-                            <ChevronDown className="w-5 h-5 text-slate-600 dark:text-slate-400" />
-                          ) : (
-                            <ChevronRight className="w-5 h-5 text-slate-600 dark:text-slate-400" />
-                          )}
-                        </Button>
-                      </CollapsibleTrigger>
-
-                      <Mail className={`w-5 h-5 ${
-                        email.breaches.length > 0
-                          ? 'text-red-600 dark:text-red-500'
-                          : 'text-green-600 dark:text-green-500'
-                      }`} />
-
-                      <div className="flex-1">
-                        <p className="font-medium text-slate-900 dark:text-white">{email.email}</p>
-                        <div className="flex items-center gap-2 mt-1">
-                          {email.is_verified ? (
-                            <Badge variant="secondary" className="text-xs">
-                              <CheckCircle2 className="w-3 h-3 mr-1" />
-                              Verified
-                            </Badge>
-                          ) : (
-                            <Badge variant="outline" className="text-xs">
-                              <XCircle className="w-3 h-3 mr-1" />
-                              Not Verified
-                            </Badge>
-                          )}
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="flex items-center gap-4">
-                      <div className="text-right">
-                        {email.breaches.length > 0 ? (
-                          <div className="text-2xl font-bold text-red-600 dark:text-red-500">
-                            {email.breaches.length}
-                          </div>
-                        ) : (
-                          <div className="text-2xl font-bold text-green-600 dark:text-green-500">
-                            0
-                          </div>
-                        )}
-                        <p className="text-xs text-slate-600 dark:text-slate-400">
-                          {email.breaches.length === 1 ? 'breach' : 'breaches'}
-                        </p>
-                      </div>
-
-                      <Button
-                        variant="ghost"
-                        size="sm"
-                        onClick={() => handleRemoveEmail(email.id)}
-                      >
-                        <Trash2 className="w-4 h-4" />
+        {emails.map(email => (
+          <Card key={email.id} className="overflow-hidden transition-all hover:shadow-md">
+            <Collapsible
+              open={expandedEmail === email.id}
+              onOpenChange={() => setExpandedEmail(expandedEmail === email.id ? null : email.id)}
+            >
+              <div className="p-4">
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-4 flex-1">
+                    <CollapsibleTrigger asChild>
+                      <Button variant="ghost" size="sm">
+                        {expandedEmail === email.id ? <ChevronDown /> : <ChevronRight />}
                       </Button>
+                    </CollapsibleTrigger>
+                    
+                    <Mail className={email.incidents?.length > 0 ? 'text-red-500' : 'text-green-500'} />
+                    
+                    <div>
+                      <p className="font-semibold">{email.email}</p>
+                      <Badge variant={email.isVerified ? "secondary" : "outline"} className="mt-1">
+                        {email.isVerified ? <CheckCircle2 className="w-3 h-3 mr-1" /> : <XCircle className="w-3 h-3 mr-1" />}
+                        {email.isVerified ? 'Verified' : 'Pending'}
+                      </Badge>
                     </div>
                   </div>
 
-                  <CollapsibleContent className="mt-4">
-                    <div className="space-y-4 pl-9">
-                      {!email.is_verified && (
-                        <Alert>
-                          <AlertTriangle className="h-4 w-4" />
-                          <AlertDescription className="flex items-center justify-between">
-                            <span>This address requires verification</span>
-                            <Button
-                              size="sm"
-                              variant="outline"
-                              onClick={() => handleVerifyEmail(email.id)}
-                            >
-                              Verify Now
-                            </Button>
-                          </AlertDescription>
-                        </Alert>
-                      )}
-
-                      {email.breaches.length > 0 ? (
-                        <div className="space-y-3">
-                          <p className="text-sm font-medium text-slate-900 dark:text-white">
-                            Found in the following breaches:
-                          </p>
-                          <div className="space-y-2">
-                            {emailBreaches.map(breach => (
-                              <div
-                                key={breach!.id}
-                                className="p-3 bg-slate-50 dark:bg-slate-800 rounded-lg border border-slate-200 dark:border-slate-700"
-                              >
-                                <div className="flex items-center justify-between">
-                                  <div className="flex-1">
-                                    <div className="flex items-center gap-2">
-                                      <p className="font-medium text-sm text-slate-900 dark:text-white">
-                                        {breach!.name}
-                                      </p>
-                                      <Badge
-                                        variant={breach!.severity >= 8 ? 'destructive' : 'secondary'}
-                                        className="text-xs"
-                                      >
-                                        Level {breach!.severity}/10
-                                      </Badge>
-                                    </div>
-                                    <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
-                                      {new Date(breach!.breach_date).toLocaleDateString()}
-                                    </p>
-                                    <div className="flex flex-wrap gap-1 mt-2">
-                                      {breach!.data_types_exposed.map(type => (
-                                        <Badge key={type} variant="outline" className="text-xs">
-                                          {type}
-                                        </Badge>
-                                      ))}
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            ))}
-                          </div>
-                        </div>
-                      ) : (
-                        <div className="flex items-center gap-2 p-4 bg-green-50 dark:bg-green-950/30 border border-green-200 dark:border-green-900 rounded-lg">
-                          <CheckCircle2 className="w-5 h-5 text-green-600 dark:text-green-500" />
-                          <p className="text-sm text-green-900 dark:text-green-400">
-                            This address has not been found in any known data breaches
-                          </p>
-                        </div>
-                      )}
-
-                      <div className="pt-3 border-t border-slate-200 dark:border-slate-700">
-                        <p className="text-xs text-slate-500 dark:text-slate-500">
-                          Added: {new Date(email.created_at).toLocaleDateString()} at{' '}
-                          {new Date(email.created_at).toLocaleTimeString()}
-                        </p>
+                  <div className="flex items-center gap-6">
+                    <div className="text-right">
+                      <div className={`text-xl font-bold ${email.incidents?.length > 0 ? 'text-red-600' : 'text-green-600'}`}>
+                        {email.incidents?.length || 0}
                       </div>
+                      <p className="text-[10px] uppercase text-slate-400 font-bold">Leaks</p>
                     </div>
-                  </CollapsibleContent>
+                    <Button variant="ghost" size="icon" onClick={() => handleRemoveEmail(email.id)}>
+                      <Trash2 className="w-4 h-4 text-slate-400 hover:text-red-500" />
+                    </Button>
+                  </div>
                 </div>
-              </Collapsible>
-            </Card>
-          );
-        })}
+
+                <CollapsibleContent className="pt-4 mt-4 border-t">
+                  <div className="pl-12 space-y-4">
+                    {email.incidents?.length > 0 ? (
+                      email.incidents.map((incident) => (
+                        <div key={incident.id} className="p-3 bg-slate-50 dark:bg-slate-800 rounded-md border-l-4 border-red-500">
+                          <p className="text-sm font-bold">{incident.source}</p>
+                          <p className="text-xs text-slate-500">Detected: {new Date(incident.createdAt).toLocaleDateString()}</p>
+                        </div>
+                      ))
+                    ) : (
+                      <div className="flex items-center gap-2 text-green-600 text-sm py-2">
+                        <CheckCircle2 className="w-4 h-4" /> No data leaks found for this address.
+                      </div>
+                    )}
+                  </div>
+                </CollapsibleContent>
+              </div>
+            </Collapsible>
+          </Card>
+        ))}
+        {emails.length === 0 && (
+          <div className="text-center py-12 border-2 border-dashed rounded-xl">
+            <p className="text-slate-400">No emails added yet. Start by adding your first address.</p>
+          </div>
+        )}
       </div>
     </div>
   );
