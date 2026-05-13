@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import axios from 'axios';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../ui/card';
 import { Button } from '../ui/button';
 import { Input } from '../ui/input';
@@ -6,6 +7,7 @@ import { Label } from '../ui/label';
 import { Switch } from '../ui/switch';
 import { Separator } from '../ui/separator';
 import { Badge } from '../ui/badge';
+import { useToast } from "@/components/ui/use-toast"; // Zakładam że masz shadcn toast
 import {
   User,
   Bell,
@@ -16,7 +18,8 @@ import {
   Key,
   Trash2,
   Download,
-  AlertTriangle
+  AlertTriangle,
+  Loader2
 } from 'lucide-react';
 
 interface SettingsTabProps {
@@ -24,7 +27,18 @@ interface SettingsTabProps {
 }
 
 export function SettingsTab({ user }: SettingsTabProps) {
+  const { toast } = useToast();
   const [activeSection, setActiveSection] = useState('account');
+  const [isUpdatingPassword, setIsUpdatingPassword] = useState(false);
+  
+  // Formularz zmiany hasła
+  const [passwordForm, setPasswordForm] = useState({
+    currentPassword: '',
+    newPassword: '',
+    confirmPassword: ''
+  });
+
+  // Stany preferencji (wartości początkowe)
   const [notifications, setNotifications] = useState({
     emailAlerts: true,
     breachAlerts: true,
@@ -44,6 +58,42 @@ export function SettingsTab({ user }: SettingsTabProps) {
     { id: 'privacy', label: 'Privacy & Data', icon: Lock },
   ];
 
+  const handlePasswordUpdate = async () => {
+    if (passwordForm.newPassword !== passwordForm.confirmPassword) {
+      toast({
+        variant: "destructive",
+        title: "Error",
+        description: "New passwords do not match!"
+      });
+      return;
+    }
+
+    setIsUpdatingPassword(true);
+    try {
+      const token = localStorage.getItem('token');
+      await axios.post('http://localhost:3000/auth/change-password', {
+        currentPassword: passwordForm.currentPassword,
+        newPassword: passwordForm.newPassword
+      }, {
+        headers: { Authorization: `Bearer ${token}` }
+      });
+
+      toast({
+        title: "Success",
+        description: "Password updated successfully."
+      });
+      setPasswordForm({ currentPassword: '', newPassword: '', confirmPassword: '' });
+    } catch (error) {
+      toast({
+        variant: "destructive",
+        title: "Update Failed",
+        description: "Verify your current password and try again."
+      });
+    } finally {
+      setIsUpdatingPassword(false);
+    }
+  };
+
   return (
     <div className="space-y-6">
       <div>
@@ -53,7 +103,7 @@ export function SettingsTab({ user }: SettingsTabProps) {
 
       <div className="grid gap-6 lg:grid-cols-4">
         {/* Settings Navigation */}
-        <Card className="lg:col-span-1 h-fit">
+        <Card className="lg:col-span-1 h-fit shadow-sm">
           <CardContent className="p-4">
             <nav className="space-y-1">
               {sections.map((section) => {
@@ -63,13 +113,13 @@ export function SettingsTab({ user }: SettingsTabProps) {
                   <button
                     key={section.id}
                     onClick={() => setActiveSection(section.id)}
-                    className={`w-full flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
+                    className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all ${
                       isActive
-                        ? 'bg-red-50 dark:bg-red-950/30 text-red-600 dark:text-red-400'
+                        ? 'bg-blue-50 dark:bg-blue-950/30 text-blue-600 dark:text-blue-400'
                         : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
                     }`}
                   >
-                    <Icon className="w-4 h-4" />
+                    <Icon className={`w-4 h-4 ${isActive ? 'text-blue-600' : 'text-slate-400'}`} />
                     {section.label}
                   </button>
                 );
@@ -82,58 +132,36 @@ export function SettingsTab({ user }: SettingsTabProps) {
         <div className="lg:col-span-3 space-y-6">
           {/* Account Information */}
           {activeSection === 'account' && (
-            <div className="space-y-6">
+            <div className="space-y-6 animate-in fade-in duration-300">
               <Card>
                 <CardHeader>
                   <CardTitle>Profile Information</CardTitle>
-                  <CardDescription>Update your account details</CardDescription>
+                  <CardDescription>Your account identification details</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4">
-                  <div className="space-y-2">
-                    <Label htmlFor="email">Email Address</Label>
-                    <Input
-                      id="email"
-                      type="email"
-                      value={user.email}
-                      disabled
-                    />
-                    <p className="text-xs text-slate-600 dark:text-slate-400">
-                      Your primary email address
-                    </p>
+                  <div className="grid gap-4 md:grid-cols-2">
+                    <div className="space-y-2">
+                      <Label htmlFor="email">Email Address</Label>
+                      <Input id="email" value={user.email} disabled className="bg-slate-50" />
+                    </div>
+                    <div className="space-y-2">
+                      <Label htmlFor="user-id">User ID</Label>
+                      <Input id="user-id" value={user.id} disabled className="bg-slate-50 font-mono text-xs" />
+                    </div>
                   </div>
-
-                  <div className="space-y-2">
-                    <Label htmlFor="user-id">User ID</Label>
-                    <Input
-                      id="user-id"
-                      value={user.id}
-                      disabled
-                    />
-                  </div>
-
-                  <div className="space-y-2">
-                    <Label htmlFor="account-created">Account Created</Label>
-                    <Input
-                      id="account-created"
-                      value="January 15, 2024"
-                      disabled
-                    />
-                  </div>
-
-                  <div className="flex items-center gap-2">
-                    <Badge variant="secondary">
-                      <Mail className="w-3 h-3 mr-1" />
-                      Verified
+                  <div className="flex items-center gap-2 pt-2">
+                    <Badge variant="secondary" className="bg-green-100 text-green-700 hover:bg-green-100">
+                      <Mail className="w-3 h-3 mr-1" /> Verified Account
                     </Badge>
-                    <Badge variant="outline">Free Plan</Badge>
+                    <Badge variant="outline">Standard Tier</Badge>
                   </div>
                 </CardContent>
               </Card>
 
               <Card>
                 <CardHeader>
-                  <CardTitle>Change Password</CardTitle>
-                  <CardDescription>Update your account password</CardDescription>
+                  <CardTitle>Security Credentials</CardTitle>
+                  <CardDescription>Update your password to keep your account secure</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <div className="space-y-2">
@@ -141,29 +169,37 @@ export function SettingsTab({ user }: SettingsTabProps) {
                     <Input
                       id="current-password"
                       type="password"
-                      placeholder="Enter current password"
+                      value={passwordForm.currentPassword}
+                      onChange={(e) => setPasswordForm({...passwordForm, currentPassword: e.target.value})}
                     />
                   </div>
-
-                  <div className="space-y-2">
-                    <Label htmlFor="new-password">New Password</Label>
-                    <Input
-                      id="new-password"
-                      type="password"
-                      placeholder="Enter new password"
-                    />
+                  <div className="grid gap-4 md:grid-cols-2">
+                    <div className="space-y-2">
+                      <Label htmlFor="new-password">New Password</Label>
+                      <Input
+                        id="new-password"
+                        type="password"
+                        value={passwordForm.newPassword}
+                        onChange={(e) => setPasswordForm({...passwordForm, newPassword: e.target.value})}
+                      />
+                    </div>
+                    <div className="space-y-2">
+                      <Label htmlFor="confirm-password">Confirm Password</Label>
+                      <Input
+                        id="confirm-password"
+                        type="password"
+                        value={passwordForm.confirmPassword}
+                        onChange={(e) => setPasswordForm({...passwordForm, confirmPassword: e.target.value})}
+                      />
+                    </div>
                   </div>
-
-                  <div className="space-y-2">
-                    <Label htmlFor="confirm-password">Confirm New Password</Label>
-                    <Input
-                      id="confirm-password"
-                      type="password"
-                      placeholder="Confirm new password"
-                    />
-                  </div>
-
-                  <Button>Update Password</Button>
+                  <Button 
+                    onClick={handlePasswordUpdate} 
+                    disabled={isUpdatingPassword || !passwordForm.newPassword}
+                  >
+                    {isUpdatingPassword && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
+                    Update Password
+                  </Button>
                 </CardContent>
               </Card>
             </div>
@@ -171,157 +207,78 @@ export function SettingsTab({ user }: SettingsTabProps) {
 
           {/* Notifications */}
           {activeSection === 'notifications' && (
-            <Card>
+            <Card className="animate-in fade-in duration-300">
               <CardHeader>
-                <CardTitle>Notification Preferences</CardTitle>
-                <CardDescription>
-                  Choose how you want to be notified
-                </CardDescription>
+                <CardTitle>Communication Preferences</CardTitle>
+                <CardDescription>Manage how we alert you about security events</CardDescription>
               </CardHeader>
               <CardContent className="space-y-6">
                 <div className="flex items-center justify-between">
                   <div className="space-y-0.5">
-                    <Label htmlFor="email-alerts" className="text-base">Email Alerts</Label>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">
-                      Receive notifications via email
-                    </p>
+                    <Label className="text-base">Critical Breach Alerts</Label>
+                    <p className="text-sm text-slate-500">Immediate email when data leaks are found</p>
                   </div>
                   <Switch
-                    id="email-alerts"
-                    checked={notifications.emailAlerts}
-                    onCheckedChange={(checked) =>
-                      setNotifications({ ...notifications, emailAlerts: checked })
-                    }
-                  />
-                </div>
-
-                <Separator />
-
-                <div className="flex items-center justify-between">
-                  <div className="space-y-0.5">
-                    <Label htmlFor="breach-alerts" className="text-base">Breach Alerts</Label>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">
-                      Get notified when your email appears in a new breach
-                    </p>
-                  </div>
-                  <Switch
-                    id="breach-alerts"
                     checked={notifications.breachAlerts}
-                    onCheckedChange={(checked) =>
-                      setNotifications({ ...notifications, breachAlerts: checked })
-                    }
+                    onCheckedChange={(v) => setNotifications({...notifications, breachAlerts: v})}
                   />
                 </div>
-
                 <Separator />
-
                 <div className="flex items-center justify-between">
                   <div className="space-y-0.5">
-                    <Label htmlFor="login-alerts" className="text-base">Login Alerts</Label>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">
-                      Get notified of new login attempts
-                    </p>
+                    <Label className="text-base">Login Notifications</Label>
+                    <p className="text-sm text-slate-500">Alert me of logins from new devices</p>
                   </div>
                   <Switch
-                    id="login-alerts"
                     checked={notifications.loginAlerts}
-                    onCheckedChange={(checked) =>
-                      setNotifications({ ...notifications, loginAlerts: checked })
-                    }
-                  />
-                </div>
-
-                <Separator />
-
-                <div className="flex items-center justify-between">
-                  <div className="space-y-0.5">
-                    <Label htmlFor="weekly-report" className="text-base">Weekly Report</Label>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">
-                      Receive a weekly summary of your account security
-                    </p>
-                  </div>
-                  <Switch
-                    id="weekly-report"
-                    checked={notifications.weeklyReport}
-                    onCheckedChange={(checked) =>
-                      setNotifications({ ...notifications, weeklyReport: checked })
-                    }
+                    onCheckedChange={(v) => setNotifications({...notifications, loginAlerts: v})}
                   />
                 </div>
               </CardContent>
             </Card>
           )}
 
-          {/* Security */}
+          {/* Security & Danger Zone */}
           {activeSection === 'security' && (
-            <div className="space-y-6">
+            <div className="space-y-6 animate-in fade-in duration-300">
               <Card>
                 <CardHeader>
-                  <CardTitle>Two-Factor Authentication</CardTitle>
-                  <CardDescription>
-                    Add an extra layer of security to your account
-                  </CardDescription>
+                  <CardTitle>Two-Factor Authentication (2FA)</CardTitle>
+                  <CardDescription>Secure your account with an extra verification step</CardDescription>
                 </CardHeader>
-                <CardContent className="space-y-4">
-                  <div className="flex items-center justify-between">
-                    <div className="space-y-0.5">
-                      <Label htmlFor="2fa" className="text-base">Enable 2FA</Label>
-                      <p className="text-sm text-slate-600 dark:text-slate-400">
-                        Require a verification code in addition to your password
-                      </p>
+                <CardContent>
+                  <div className="flex items-center justify-between p-4 bg-slate-50 dark:bg-slate-900 rounded-xl border">
+                    <div className="flex items-center gap-4">
+                      <div className="p-2 bg-blue-100 dark:bg-blue-900 rounded-lg">
+                        <Shield className="w-5 h-5 text-blue-600" />
+                      </div>
+                      <div>
+                        <p className="text-sm font-semibold">Authenticator App</p>
+                        <p className="text-xs text-slate-500 text-balance">Use Google Authenticator or Authy</p>
+                      </div>
                     </div>
                     <Switch
-                      id="2fa"
                       checked={security.twoFactor}
-                      onCheckedChange={(checked) =>
-                        setSecurity({ ...security, twoFactor: checked })
-                      }
+                      onCheckedChange={(v) => setSecurity({...security, twoFactor: v})}
                     />
                   </div>
-
-                  {security.twoFactor && (
-                    <div className="p-4 bg-green-50 dark:bg-green-950/30 border border-green-200 dark:border-green-900 rounded-lg">
-                      <div className="flex items-center gap-2 mb-2">
-                        <Shield className="w-4 h-4 text-green-600 dark:text-green-500" />
-                        <p className="font-medium text-sm text-green-900 dark:text-green-400">
-                          2FA is enabled
-                        </p>
-                      </div>
-                      <p className="text-xs text-green-700 dark:text-green-500">
-                        Your account is protected with two-factor authentication
-                      </p>
-                    </div>
-                  )}
                 </CardContent>
               </Card>
 
-              <Card>
+              <Card className="border-red-100 dark:border-red-900/50">
                 <CardHeader>
-                  <CardTitle>Session Management</CardTitle>
-                  <CardDescription>
-                    Control your active sessions
-                  </CardDescription>
+                  <CardTitle className="text-red-600 flex items-center gap-2">
+                    <AlertTriangle className="w-5 h-5" /> Danger Zone
+                  </CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-4">
-                  <div className="space-y-2">
-                    <Label htmlFor="session-timeout">Session Timeout (minutes)</Label>
-                    <Input
-                      id="session-timeout"
-                      type="number"
-                      value={security.sessionTimeout}
-                      onChange={(e) =>
-                        setSecurity({ ...security, sessionTimeout: e.target.value })
-                      }
-                    />
-                    <p className="text-xs text-slate-600 dark:text-slate-400">
-                      Automatically log out after this many minutes of inactivity
-                    </p>
+                  <div className="flex items-center justify-between p-4 border border-red-100 dark:border-red-900 rounded-lg bg-red-50/30">
+                    <div>
+                      <p className="text-sm font-bold text-red-900 dark:text-red-400">Delete Account</p>
+                      <p className="text-xs text-red-700">All data will be wiped permanently.</p>
+                    </div>
+                    <Button variant="destructive" size="sm">Erase All Data</Button>
                   </div>
-
-                  <Button variant="outline">
-                    <Key className="w-4 h-4 mr-2" />
-                    Revoke All Sessions
-                  </Button>
                 </CardContent>
               </Card>
             </div>
@@ -329,84 +286,39 @@ export function SettingsTab({ user }: SettingsTabProps) {
 
           {/* Privacy & Data */}
           {activeSection === 'privacy' && (
-            <div className="space-y-6">
-              <Card>
-                <CardHeader>
-                  <CardTitle>Data Export</CardTitle>
-                  <CardDescription>
-                    Download your account data
-                  </CardDescription>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <p className="text-sm text-slate-700 dark:text-slate-300">
-                    Export all your account data including monitored emails, breach matches, and login history
-                  </p>
-                  <Button variant="outline">
-                    <Download className="w-4 h-4 mr-2" />
-                    Export Data
-                  </Button>
-                </CardContent>
-              </Card>
-
-              <Card>
-                <CardHeader>
-                  <CardTitle>Data Retention</CardTitle>
-                  <CardDescription>
-                    Manage how long we keep your data
-                  </CardDescription>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <div className="space-y-3">
-                    <div className="flex items-center gap-3 p-3 bg-slate-50 dark:bg-slate-800 rounded-lg">
-                      <Database className="w-5 h-5 text-slate-600 dark:text-slate-400" />
-                      <div>
-                        <p className="font-medium text-sm text-slate-900 dark:text-white">Login History</p>
-                        <p className="text-xs text-slate-600 dark:text-slate-400">Retained for 90 days</p>
-                      </div>
-                    </div>
-
-                    <div className="flex items-center gap-3 p-3 bg-slate-50 dark:bg-slate-800 rounded-lg">
-                      <Mail className="w-5 h-5 text-slate-600 dark:text-slate-400" />
-                      <div>
-                        <p className="font-medium text-sm text-slate-900 dark:text-white">Email Addresses</p>
-                        <p className="text-xs text-slate-600 dark:text-slate-400">Retained until account deletion</p>
-                      </div>
-                    </div>
+            <Card className="animate-in fade-in duration-300 shadow-sm">
+              <CardHeader>
+                <CardTitle>Your Data & Privacy</CardTitle>
+                <CardDescription>Export or manage your stored information</CardDescription>
+              </CardHeader>
+              <CardContent className="space-y-6">
+                <div className="flex items-center gap-4 p-4 bg-slate-50 dark:bg-slate-900 rounded-lg border">
+                  <div className="p-3 bg-white dark:bg-slate-800 rounded-full shadow-sm">
+                    <Download className="w-5 h-5 text-slate-600" />
                   </div>
-                </CardContent>
-              </Card>
-
-              <Card className="border-red-200 dark:border-red-900">
-                <CardHeader>
-                  <CardTitle className="text-red-600 dark:text-red-500">Danger Zone</CardTitle>
-                  <CardDescription>
-                    Irreversible account actions
-                  </CardDescription>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <div className="p-4 bg-red-50 dark:bg-red-950/30 border border-red-200 dark:border-red-900 rounded-lg">
-                    <div className="flex items-start gap-3">
-                      <AlertTriangle className="w-5 h-5 text-red-600 dark:text-red-500 flex-shrink-0 mt-0.5" />
-                      <div className="flex-1">
-                        <p className="font-medium text-sm text-red-900 dark:text-red-400 mb-2">
-                          Delete Account
-                        </p>
-                        <p className="text-xs text-red-700 dark:text-red-500 mb-3">
-                          Permanently delete your account and all associated data. This action cannot be undone.
-                        </p>
-                        <Button variant="destructive" size="sm">
-                          <Trash2 className="w-4 h-4 mr-2" />
-                          Delete Account
-                        </Button>
-                      </div>
-                    </div>
+                  <div className="flex-1">
+                    <p className="text-sm font-bold">Export Account Archive</p>
+                    <p className="text-xs text-slate-500">Get a JSON file with all your activity logs.</p>
                   </div>
-                </CardContent>
-              </Card>
-            </div>
+                  <Button variant="outline" size="sm">Download</Button>
+                </div>
+
+                <div className="space-y-2">
+                  <h4 className="text-sm font-medium flex items-center gap-2">
+                    <Database className="w-4 h-4" /> Data Retention Policy
+                  </h4>
+                  <ul className="text-xs text-slate-600 space-y-1 list-disc ml-5">
+                    <li>Login logs: 90 days</li>
+                    <li>Security incident reports: 2 years</li>
+                    <li>Monitoring history: Until account closure</li>
+                  </ul>
+                </div>
+              </CardContent>
+            </Card>
           )}
         </div>
       </div>
     </div>
   );
+}
 }
