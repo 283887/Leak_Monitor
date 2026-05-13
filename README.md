@@ -15,7 +15,7 @@ Projekt wykorzystuje nowoczesny stos technologiczny zapewniający skalowalność
 
 ---
 
-## 📂 Struktura Projektu
+## 📂 Struktura Projektu - nieaktualne ;(
 
 ```text
 leak-monitor/
