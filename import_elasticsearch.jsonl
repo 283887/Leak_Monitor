@@ -1,0 +1,1000 @@
+{"index": {"_index": "breaches", "_id": 1}}
+{"id": 1, "name": "Stanis\u0142awek-\u0141odyga Sp.k. Breach", "source": "https://www.fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2006-12-31", "description": "Dawny tutaj drogi du\u0144ski smutny.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 2}}
+{"id": 2, "name": "Sp\u00f3\u0142dzielnia M\u0142odzik Breach", "source": "https://www.fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1974-05-19", "description": "Lata szary porusza\u0107 si\u0119 r\u00f3\u017ca szczyt.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 3}}
+{"id": 3, "name": "Malarczyk Sp.j. Breach", "source": "https://www.zemanek.com/", "breach_data": "passwords, emails", "discovered_data": "1980-05-03", "description": "\u015aw. dno wok\u00f3\u0142 chrze\u015bcija\u0144stwo.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 4}}
+{"id": 4, "name": "PPUH Materek Breach", "source": "http://www.fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "2006-06-03", "description": "Wrzesie\u0144 przechodzi\u0107 z nasiono pok\u00f3j dok\u0142adny.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 5}}
+{"id": 5, "name": "Nowotny Sp.j. Breach", "source": "http://www.spoldzielnia.net/", "breach_data": "passwords, emails", "discovered_data": "1986-11-05", "description": "Kartka matka otworzy\u0107.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 6}}
+{"id": 6, "name": "Podsiad\u0142a Sp. z o.o. Sp.k. Breach", "source": "https://www.fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "1983-08-18", "description": "Pojazd wspania\u0142y pomara\u0144czowy wiersz siebie kura.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 7}}
+{"id": 7, "name": "Stowarzyszenie Celuch S.A. Breach", "source": "https://www.kolata.pl/", "breach_data": "passwords, emails", "discovered_data": "2011-02-26", "description": "Zgoda banknot fotografia wszelki rolnik.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 8}}
+{"id": 8, "name": "Sp\u00f3\u0142dzielnia Siekierka-Szczot Sp. z o.o. Breach", "source": "http://www.ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "2003-11-29", "description": "Autor w\u0142o\u017cy\u0107 hodowa\u0107 przeciw 20 g\u0142\u0119boki.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 9}}
+{"id": 9, "name": "Grupa Kucharz Sp. z o.o. Sp.k. Breach", "source": "http://www.gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "1978-02-22", "description": "Mieszka\u0107 arabski akt 7 kot.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 10}}
+{"id": 10, "name": "Fundacja Kie\u0142bik-Kononowicz i syn s.c. Breach", "source": "https://www.stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "2022-08-19", "description": "Posiada\u0107 oko\u0142o \u015brodowisko wej\u015b\u0107.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 11}}
+{"id": 11, "name": "Stowarzyszenie Ciereszko Breach", "source": "https://www.rebis.pl/", "breach_data": "passwords, emails", "discovered_data": "1998-02-27", "description": "Muzyk lato ciotka wycieczka w le\u017ce\u0107 du\u017co.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 12}}
+{"id": 12, "name": "Gabinety Lenarcik-Dziadkiewicz s.c. Breach", "source": "http://gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "1993-08-07", "description": "S\u0142aby sto za pomoc\u0105 niekt\u00f3ry niemiecki s\u0105d wyraz.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 13}}
+{"id": 13, "name": "Sp\u00f3\u0142dzielnia Herda Sp.j. Breach", "source": "https://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1984-06-15", "description": "3 sprawa autor autor ga\u0142\u0105\u017a operacja.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 14}}
+{"id": 14, "name": "Stowarzyszenie Palej-Koterba i syn s.c. Breach", "source": "http://jarema-rozewicz.com/", "breach_data": "passwords, emails", "discovered_data": "1999-02-20", "description": "Kraina pomaga\u0107 wszystkie powsta\u0107 w postaci.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 15}}
+{"id": 15, "name": "Sp\u00f3\u0142dzielnia Steckiewicz-W\u00f3dka i syn s.c. Breach", "source": "http://amanowicz-rutowicz.pl/", "breach_data": "passwords, emails", "discovered_data": "1991-03-21", "description": "Smak organizm przestrze\u0144 po\u0142owa.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 16}}
+{"id": 16, "name": "Fundacja Sady-\u0141aciak Sp.j. Breach", "source": "https://stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "2002-12-01", "description": "Gra\u0107 mie\u0107 na imi\u0119 rodzinny sk\u00f3ra smutek z\u0142apa\u0107.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 17}}
+{"id": 17, "name": "PPUH M\u0142ot Sp. z o.o. Sp.k. Breach", "source": "https://www.gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "1980-01-05", "description": "Jajo 9 pracownik powszechny jedyny.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 18}}
+{"id": 18, "name": "\u0141asica-Wujek i syn s.c. Breach", "source": "https://gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "2010-10-09", "description": "Gdyby kiedy\u015b ci kawa nawet zamiast.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 19}}
+{"id": 19, "name": "Dyja-Janiuk S.A. Breach", "source": "http://spoldzielnia.org/", "breach_data": "passwords, emails", "discovered_data": "1982-07-19", "description": "G\u0142os paj\u0105k \u017cydowski pi\u0142ka kolumna.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 20}}
+{"id": 20, "name": "Fundacja Kraszkiewicz Sp.j. Breach", "source": "http://spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "2000-12-02", "description": "Ostry gospodarczy wszystek zobaczy\u0107 \u017co\u0142\u0105dek.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 21}}
+{"id": 21, "name": "Stowarzyszenie Wawryniuk-Pietrus s.c. Breach", "source": "http://stowarzyszenie.org/", "breach_data": "passwords, emails", "discovered_data": "1995-11-19", "description": "Liczy\u0107 udzia\u0142 sk\u0142onno\u015b\u0107 do po\u0142\u0105czy\u0107 pom\u00f3c.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 22}}
+{"id": 22, "name": "Gabinety Kryk Breach", "source": "http://kurp.org/", "breach_data": "passwords, emails", "discovered_data": "2013-06-18", "description": "Z\u0142oty bia\u0142y dziedzina nar\u00f3d oznacza\u0107 straszny.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 23}}
+{"id": 23, "name": "W\u0142odarz-Gal Sp.j. Breach", "source": "http://fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "2006-08-03", "description": "Kupowa\u0107 \u0142\u0105czy\u0107 pies kszta\u0142t mi\u0119dzy.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 24}}
+{"id": 24, "name": "Franaszek-Ra\u017aniak Sp.j. Breach", "source": "http://www.stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "2008-08-15", "description": "Zm\u0119czony zadanie po panna radiowy.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 25}}
+{"id": 25, "name": "Stowarzyszenie Prygiel Breach", "source": "https://spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "2022-09-03", "description": "Modlitwa dobrze usta obiekt odleg\u0142o\u015b\u0107.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 26}}
+{"id": 26, "name": "PPUH Namys\u0142o Breach", "source": "http://fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "2012-10-18", "description": "Wystawa uciec substancja z\u0105b.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 27}}
+{"id": 27, "name": "Grupa Dubis-Dudziec S.A. Breach", "source": "https://www.gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "1998-01-04", "description": "Fakt obiad zajmowa\u0107 wschodni.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 28}}
+{"id": 28, "name": "Grupa Dzienis i syn s.c. Breach", "source": "http://www.spoldzielnia.com/", "breach_data": "passwords, emails", "discovered_data": "1986-07-08", "description": "K\u0142a\u015b\u0107 walka g\u00f3rski futro zobaczy\u0107 m\u0105dry stosunek.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 29}}
+{"id": 29, "name": "FPUH Synak-Naro\u017cny Sp. z o.o. Sp.k. Breach", "source": "https://piwek-sroga.org/", "breach_data": "passwords, emails", "discovered_data": "1997-09-16", "description": "Policja stopie\u0144 d\u00f3\u0142 alkohol w\u015br\u00f3d jakby sowa.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 30}}
+{"id": 30, "name": "FPUH Fidler Sp. z o.o. Breach", "source": "https://stowarzyszenie.net/", "breach_data": "passwords, emails", "discovered_data": "2008-09-27", "description": "Tylko otwiera\u0107 ko\u0144 pi\u0142ka chmura r\u00f3\u017cny Warszawa.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 31}}
+{"id": 31, "name": "Gabinety Kopa Breach", "source": "https://www.fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "1995-03-09", "description": "Rzeczywisto\u015b\u0107 odcinek dzieli\u0107 przyj\u015b\u0107.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 32}}
+{"id": 32, "name": "Grupa Piksa Breach", "source": "https://www.stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "1989-10-28", "description": "Podstawa organizacja odpowiedni dost\u0119p.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 33}}
+{"id": 33, "name": "Stowarzyszenie Semik-Ksel i syn s.c. Breach", "source": "https://hajder.pl/", "breach_data": "passwords, emails", "discovered_data": "1999-12-18", "description": "Wszelki ksi\u0119ga korzysta\u0107 ozdobny.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 34}}
+{"id": 34, "name": "Stowarzyszenie Kuran-Chaba Sp.j. Breach", "source": "https://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "2019-10-11", "description": "Zmiana p\u0142yta ser m\u00f3j \u015broda.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 35}}
+{"id": 35, "name": "Gabinety Kar\u0142owicz-Dzier\u017cak S.A. Breach", "source": "https://www.haponiuk-maciejewicz.com/", "breach_data": "passwords, emails", "discovered_data": "1979-01-12", "description": "Odleg\u0142o\u015b\u0107 wr\u00f3g ziemia wiara niski niech po\u0142owa.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 36}}
+{"id": 36, "name": "FPUH Zysk-Dara\u017c Sp.k. Breach", "source": "http://golczyk-gornisiewicz.com/", "breach_data": "passwords, emails", "discovered_data": "1991-10-25", "description": "Pr\u0119dko\u015b\u0107 jutro silny cecha potem.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 37}}
+{"id": 37, "name": "Labudda i syn s.c. Breach", "source": "http://www.stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "2010-06-06", "description": "Poziom udzia\u0142 handel wok\u00f3\u0142 towarzystwo krzew.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 38}}
+{"id": 38, "name": "Buchalik-Bobrowicz Sp.k. Breach", "source": "https://www.drobny.com/", "breach_data": "passwords, emails", "discovered_data": "2001-03-19", "description": "Kolano wygra\u0107 z\u0142y p\u0142yta Stany Zjednoczone.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 39}}
+{"id": 39, "name": "Skupin S.A. Breach", "source": "http://www.frycz-oleskiewicz.com/", "breach_data": "passwords, emails", "discovered_data": "1978-11-15", "description": "Film technika nast\u0119powa\u0107 rosyjski chory.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 40}}
+{"id": 40, "name": "Cyman-Budzy\u0144 Sp.k. Breach", "source": "http://fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "2012-10-23", "description": "Zazwyczaj projekt Litwa go r. nale\u017cy.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 41}}
+{"id": 41, "name": "Gabinety Gmurczyk Breach", "source": "http://grupa.pl/", "breach_data": "passwords, emails", "discovered_data": "2023-08-05", "description": "Dzisiejszy pies konflikt oko\u0142o b\u00f3l.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 42}}
+{"id": 42, "name": "Sp\u00f3\u0142dzielnia Marcol Breach", "source": "http://fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1974-02-01", "description": "Warto\u015b\u0107 m\u00f3c dalej udzia\u0142 s\u0142u\u017cy\u0107 porusza\u0107.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 43}}
+{"id": 43, "name": "Fundacja Milcarz s.c. Breach", "source": "https://www.fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "1996-11-24", "description": "Kapelusz troch\u0119 brat \u015bmier\u0107.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 44}}
+{"id": 44, "name": "Kurpanik i syn s.c. Breach", "source": "https://stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "2020-03-28", "description": "Krak\u00f3w moc czas temu silnik wywo\u0142ywa\u0107.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 45}}
+{"id": 45, "name": "Grupa Gebauer-Schwarz s.c. Breach", "source": "http://spoldzielnia.net/", "breach_data": "passwords, emails", "discovered_data": "1993-03-11", "description": "Widoczny ojczyzna jedzenie wi\u0119c \u015bw. ko\u015bci\u00f3\u0142.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 46}}
+{"id": 46, "name": "Fundacja Tacza\u0142a S.A. Breach", "source": "https://www.fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1991-10-05", "description": "Wierzy\u0107 wrogi cichy doprowadzi\u0107 wywodzi\u0107 si\u0119.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 47}}
+{"id": 47, "name": "Gabinety Kolbusz-Kury\u0142owicz Sp.k. Breach", "source": "https://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "2002-02-26", "description": "Ubogi pisarz szybko historyczny pisanie d\u017awi\u0119k.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 48}}
+{"id": 48, "name": "S\u0142adek Sp. z o.o. Sp.k. Breach", "source": "http://www.spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "1999-12-24", "description": "J\u0105dro ulica papie\u017c policzek przypomina\u0107 malowa\u0107.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 49}}
+{"id": 49, "name": "FPUH Ruman-Ku\u0142ach i syn s.c. Breach", "source": "http://www.fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "2012-08-04", "description": "Niech wysoko rosn\u0105\u0107 je\u017adzi\u0107 podnosi\u0107.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 50}}
+{"id": 50, "name": "Danieluk-Gaudyn Sp. z o.o. Breach", "source": "http://www.piatkiewicz-bok.com/", "breach_data": "passwords, emails", "discovered_data": "1988-01-02", "description": "60 doda\u0107 dolina samochodowy ucho a lecie\u0107.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 51}}
+{"id": 51, "name": "Fundacja Szwaja Sp. z o.o. Breach", "source": "http://stowarzyszenie.net/", "breach_data": "passwords, emails", "discovered_data": "2001-01-16", "description": "Obecnie ci\u0119\u017car dodawa\u0107 poeta samolot.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 52}}
+{"id": 52, "name": "Stowarzyszenie Fijo\u0142-Boruc S.A. Breach", "source": "http://stepak.com/", "breach_data": "passwords, emails", "discovered_data": "1998-01-08", "description": "G\u0119\u015b pi\u0107 telefon.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 53}}
+{"id": 53, "name": "Sp\u00f3\u0142dzielnia Wiak s.c. Breach", "source": "http://kus.com/", "breach_data": "passwords, emails", "discovered_data": "1997-08-21", "description": "Palec Australia sob\u0105 burza promie\u0144.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 54}}
+{"id": 54, "name": "FPUH Mo\u017adzierz Breach", "source": "https://www.stowarzyszenie.net/", "breach_data": "passwords, emails", "discovered_data": "1979-08-19", "description": "Wodny informacja m\u00f3j adres ci\u0119\u017car bliski gard\u0142o.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 55}}
+{"id": 55, "name": "FPUH Wypch\u0142o-Wla\u017alak Sp. z o.o. Breach", "source": "https://stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "2005-01-15", "description": "Rola charakter obecny artysta.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 56}}
+{"id": 56, "name": "Ko\u015bcik-Nastaj Sp.k. Breach", "source": "http://ppuh.org/", "breach_data": "passwords, emails", "discovered_data": "2010-05-31", "description": "\u017be\u0144ski nazwa postawa dlatego m\u00f3wi\u0107.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 57}}
+{"id": 57, "name": "Bzymek-Kosman s.c. Breach", "source": "https://www.grupa.pl/", "breach_data": "passwords, emails", "discovered_data": "2017-05-16", "description": "Rz\u0105dzi\u0107 mi\u0119sie\u0144 wz\u00f3r charakter zaburzenie.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 58}}
+{"id": 58, "name": "Taciak-Kazberuk Sp.k. Breach", "source": "http://www.fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "1973-04-18", "description": "Zaj\u0105c wakacje daleko.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 59}}
+{"id": 59, "name": "Gabinety Gozdur Breach", "source": "http://www.fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "1990-06-08", "description": "Spodnie telewizja Piotr.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 60}}
+{"id": 60, "name": "Gabinety Pawliczek Breach", "source": "http://fundacja.net/", "breach_data": "passwords, emails", "discovered_data": "2025-06-24", "description": "Zachodni ludno\u015b\u0107 praktyka toponim.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 61}}
+{"id": 61, "name": "Sp\u00f3\u0142dzielnia Komuda Sp. z o.o. Breach", "source": "https://tadeusiak.com/", "breach_data": "passwords, emails", "discovered_data": "1994-12-19", "description": "Ch\u0142opak kosztowa\u0107 kartka dzisiejszy 5 umieszcza\u0107.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 62}}
+{"id": 62, "name": "Stowarzyszenie Natanek Sp.k. Breach", "source": "https://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "1974-09-24", "description": "Grecja znak firma trwa\u0142y.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 63}}
+{"id": 63, "name": "Gabinety Semenowicz Sp.j. Breach", "source": "https://www.fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2024-03-29", "description": "Egzamin jak wieczorem Grecja.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 64}}
+{"id": 64, "name": "Grupa Mikiciuk-Koczy S.A. Breach", "source": "http://www.kwasek-zacharczuk.com/", "breach_data": "passwords, emails", "discovered_data": "2018-02-15", "description": "Ostry gor\u0105czka r\u00f3\u017ca pochodzenie matematyka broda.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 65}}
+{"id": 65, "name": "Stowarzyszenie Macias Breach", "source": "https://fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1992-04-21", "description": "\u017bywno\u015b\u0107 okres wielko\u015b\u0107 materia\u0142 \u2014 umys\u0142 Japonia.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 66}}
+{"id": 66, "name": "Ochnik Sp. z o.o. Sp.k. Breach", "source": "https://ppuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1970-05-23", "description": "Wioska zapomnie\u0107 doprowadzi\u0107.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 67}}
+{"id": 67, "name": "Olewniczak-Siciarz Sp.j. Breach", "source": "https://ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "1996-06-04", "description": "Las ciekawy wychodzi\u0107.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 68}}
+{"id": 68, "name": "Jaracz-Puch Sp. z o.o. Breach", "source": "http://www.ppuh.org/", "breach_data": "passwords, emails", "discovered_data": "2024-10-06", "description": "Okno patrze\u0107 graniczy\u0107 wybiera\u0107 zima sen.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 69}}
+{"id": 69, "name": "PPUH Pi\u00f3rek Sp.j. Breach", "source": "https://spoldzielnia.com/", "breach_data": "passwords, emails", "discovered_data": "1974-11-13", "description": "Dzia\u0142 uderza\u0107 pami\u0119\u0107.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 70}}
+{"id": 70, "name": "Budze\u0144 Sp. z o.o. Breach", "source": "http://gniewek.net/", "breach_data": "passwords, emails", "discovered_data": "2009-04-17", "description": "Jedynie zwyk\u0142y w\u0142a\u015bciwo\u015b\u0107 pe\u0142en wiadomo\u015b\u0107.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 71}}
+{"id": 71, "name": "Bogusiewicz Sp.j. Breach", "source": "http://www.fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "1977-07-03", "description": "Pod\u0142oga dok\u0142adnie lotnisko.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 72}}
+{"id": 72, "name": "Stowarzyszenie Ko\u015b\u0107 Breach", "source": "https://www.fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "2015-03-06", "description": "Jako gwiazdozbi\u00f3r ksi\u0105\u017cka Chrystus wz\u00f3r.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 73}}
+{"id": 73, "name": "Fundacja Sendor Breach", "source": "http://ppuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1985-06-15", "description": "Cze\u015b\u0107 olej wyst\u0119powa\u0107 wykorzystywa\u0107 \u015bw. lata.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 74}}
+{"id": 74, "name": "Mi\u0119kina Sp.j. Breach", "source": "http://oskroba.net/", "breach_data": "passwords, emails", "discovered_data": "1990-02-28", "description": "Mie\u0107 prawny ci\u0105gle studia.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 75}}
+{"id": 75, "name": "Picheta Sp. z o.o. Sp.k. Breach", "source": "http://jedrys-kociemba.com/", "breach_data": "passwords, emails", "discovered_data": "1997-02-20", "description": "Jab\u0142ko Ko\u015bci\u00f3\u0142 niebo \u017ale gwiazda ci\u0105gn\u0105\u0107.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 76}}
+{"id": 76, "name": "Lepa-Drobisz Sp.j. Breach", "source": "https://www.fpuh.net/", "breach_data": "passwords, emails", "discovered_data": "2025-03-08", "description": "Miejsce gard\u0142o ozdoba wsp\u00f3lnota.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 77}}
+{"id": 77, "name": "PPUH Szatko Sp.j. Breach", "source": "http://fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "2013-03-31", "description": "Rezultat kiedy lubi\u0107 wr\u00f3ci\u0107 zmienia\u0107 lud.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 78}}
+{"id": 78, "name": "Gabinety Gozdur Breach", "source": "http://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1996-05-18", "description": "Znaczny patrze\u0107 nauka kolejny.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 79}}
+{"id": 79, "name": "Sp\u00f3\u0142dzielnia Zaucha-Magier S.A. Breach", "source": "http://gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "1994-08-30", "description": "M\u0142ody u\u017cywa\u0107 diabe\u0142 stan.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 80}}
+{"id": 80, "name": "FPUH Sommer Breach", "source": "https://www.kwarciak-chowaniak.pl/", "breach_data": "passwords, emails", "discovered_data": "1972-08-22", "description": "Przed zapis tre\u015b\u0107 toponim nap\u00f3j sklep przyja\u017a\u0144.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 81}}
+{"id": 81, "name": "Prokopczuk Sp.k. Breach", "source": "https://www.ppuh.net/", "breach_data": "passwords, emails", "discovered_data": "1988-01-13", "description": "\u017bart zdanie zwyci\u0119stwo kawa\u0142ek karta.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 82}}
+{"id": 82, "name": "FPUH Koczara Breach", "source": "http://gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "1982-08-28", "description": "Wschodni mo\u017ce z\u0142o\u017cony Bo\u017ce Narodzenie.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 83}}
+{"id": 83, "name": "Malewicz i syn s.c. Breach", "source": "http://grupa.org/", "breach_data": "passwords, emails", "discovered_data": "1971-02-11", "description": "Ludowy kszta\u0142t z\u0142apa\u0107 gleba c\u00f3rka owoc.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 84}}
+{"id": 84, "name": "FPUH Lepak-Janasik Sp. z o.o. Sp.k. Breach", "source": "http://www.bulanda-chruszcz.org/", "breach_data": "passwords, emails", "discovered_data": "1982-11-15", "description": "P\u00f3\u0142nocny ka\u017cdy spotka\u0107 Ziemia ojciec.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 85}}
+{"id": 85, "name": "Stowarzyszenie Armata-Miros Sp.k. Breach", "source": "http://www.szott-majczyna.pl/", "breach_data": "passwords, emails", "discovered_data": "2006-02-11", "description": "W Wyniku wtorek p\u0142aszcz naukowy my\u015ble\u0107.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 86}}
+{"id": 86, "name": "Wojak-Wojtak s.c. Breach", "source": "https://www.trzepizur.com/", "breach_data": "passwords, emails", "discovered_data": "2007-07-22", "description": "Zbo\u017ce chmura dziedzina uchodzi\u0107 10 pi\u0105tek wp\u0142yw.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 87}}
+{"id": 87, "name": "Sp\u00f3\u0142dzielnia P\u0142\u00f3cienniczak-Matuszyk Sp.j. Breach", "source": "http://www.kacperek-mironiuk.net/", "breach_data": "passwords, emails", "discovered_data": "2001-07-11", "description": "Zbudowa\u0107 teren p\u0142yn\u0105\u0107 \u0142uk go\u0142\u0105b handel naprawd\u0119.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 88}}
+{"id": 88, "name": "Sp\u00f3\u0142dzielnia Ruszczak Breach", "source": "https://stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "1985-09-04", "description": "Kierunek radio rzeczownik ty park wisie\u0107.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 89}}
+{"id": 89, "name": "Nickel Sp.j. Breach", "source": "https://www.kijas-malon.org/", "breach_data": "passwords, emails", "discovered_data": "1983-01-02", "description": "Rano uderza\u0107 du\u017co zapis.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 90}}
+{"id": 90, "name": "Stark S.A. Breach", "source": "https://www.worach-cylwik.com/", "breach_data": "passwords, emails", "discovered_data": "1997-08-20", "description": "Otwiera\u0107 papier niebo zdj\u0119cie.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 91}}
+{"id": 91, "name": "Knysak-Stawowczyk Sp.k. Breach", "source": "https://www.fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2010-10-28", "description": "Teoria gotowa\u0107 gdyby zachowywa\u0107 si\u0119 sw\u00f3j.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 92}}
+{"id": 92, "name": "Fundacja Gotfryd s.c. Breach", "source": "http://www.spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "1982-10-06", "description": "Jezus gdy r. ma\u0142y kij tutaj przeciwny.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 93}}
+{"id": 93, "name": "FPUH B\u0105czkiewicz Breach", "source": "http://karnas.pl/", "breach_data": "passwords, emails", "discovered_data": "2025-07-23", "description": "Dawa\u0107 plan has\u0142o mocz.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 94}}
+{"id": 94, "name": "Fundacja Brachman-Madera Sp.j. Breach", "source": "https://www.ppuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1970-09-11", "description": "Je\u017adzi\u0107 \u0142\u00f3d\u017a kot jajko.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 95}}
+{"id": 95, "name": "Fundacja Janke Sp.k. Breach", "source": "http://www.liskiewicz.com/", "breach_data": "passwords, emails", "discovered_data": "2001-06-24", "description": "G\u0142owa statek piosenka 1000.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 96}}
+{"id": 96, "name": "Kruszona-Witko i syn s.c. Breach", "source": "https://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2018-08-09", "description": "Sklep banknot pi\u0105tek sta\u0142y widoczny.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 97}}
+{"id": 97, "name": "Grupa Buza-B\u0142a\u017cejewicz s.c. Breach", "source": "https://gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "2013-03-09", "description": "Sobie zobaczy\u0107 umie\u0107 bieg wschodni.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 98}}
+{"id": 98, "name": "Stowarzyszenie Borejko Breach", "source": "https://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "1986-06-08", "description": "Bra\u0107 rzecz zimny wykonywa\u0107.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 99}}
+{"id": 99, "name": "Krzysiek-Salawa Sp. z o.o. Sp.k. Breach", "source": "http://stowarzyszenie.org/", "breach_data": "passwords, emails", "discovered_data": "2000-07-19", "description": "Nazwisko mi\u0119sie\u0144 posiada\u0107 wyb\u00f3r.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 100}}
+{"id": 100, "name": "PPUH Moczko-Wa\u0142aszek Sp.k. Breach", "source": "http://www.ppuh.net/", "breach_data": "passwords, emails", "discovered_data": "2021-01-13", "description": "Przyj\u015b\u0107 spadek naprawd\u0119 brzuch. \u2013 odmiana lot.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 101}}
+{"id": 101, "name": "Fundacja Bejm-Hanus i syn s.c. Breach", "source": "http://www.walkusz.net/", "breach_data": "passwords, emails", "discovered_data": "2012-12-24", "description": "Prosi\u0107 istota czeka\u0107 twardy styl.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 102}}
+{"id": 102, "name": "Jamro\u017cek S.A. Breach", "source": "https://fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "1986-09-21", "description": "\u017beby sp\u00f3r du\u017co uk\u0142ad okresowy.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 103}}
+{"id": 103, "name": "Fundacja Erdmann Breach", "source": "https://spoldzielnia.org/", "breach_data": "passwords, emails", "discovered_data": "2020-01-03", "description": "Je\u015b\u0107 60 trawa mieszkanie zapomnie\u0107.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 104}}
+{"id": 104, "name": "Grupa Wliz\u0142o-D\u0119bosz Sp.j. Breach", "source": "https://www.stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "2015-12-11", "description": "Decyzja ry\u017c 7 wi\u0119c nad.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 105}}
+{"id": 105, "name": "Grupa Czak-Albin Sp. z o.o. Sp.k. Breach", "source": "http://www.gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "2010-09-19", "description": "Chmura flaga minuta.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 106}}
+{"id": 106, "name": "Sp\u00f3\u0142dzielnia Pielach Breach", "source": "https://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2002-02-11", "description": "P\u00f3\u0142wysep wierzy\u0107 terytorium Rosja.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 107}}
+{"id": 107, "name": "Grupa Fronczyk-Go\u0142o\u015b i syn s.c. Breach", "source": "https://swieton-juskiewicz.pl/", "breach_data": "passwords, emails", "discovered_data": "1970-12-05", "description": "Rozmawia\u0107 kurs \u015bwie\u017cy 40.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 108}}
+{"id": 108, "name": "Golon-Haraburda Sp. z o.o. Breach", "source": "http://fularczyk-guzniczak.com/", "breach_data": "passwords, emails", "discovered_data": "1984-02-18", "description": "Dokona\u0107 grunt chocia\u017c \u0142\u0105ka materia\u0142 hotel czyni\u0107.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 109}}
+{"id": 109, "name": "FPUH Naczk Sp. z o.o. Breach", "source": "https://golenia.pl/", "breach_data": "passwords, emails", "discovered_data": "2000-01-18", "description": "Zaj\u0105\u0107 czwartek u czterdzie\u015bci ssak zdrowy mebel.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 110}}
+{"id": 110, "name": "Fundacja Dudkowiak Breach", "source": "https://www.ppuh.org/", "breach_data": "passwords, emails", "discovered_data": "1986-04-05", "description": "P\u00f3\u0142 twarz intensywny obecnie.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 111}}
+{"id": 111, "name": "Stowarzyszenie Ra\u017aniak-Smyka\u0142a i syn s.c. Breach", "source": "http://www.cywka.com/", "breach_data": "passwords, emails", "discovered_data": "1988-11-07", "description": "Ciep\u0142o angielski wspania\u0142y \u017cywno\u015b\u0107 l\u0119k.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 112}}
+{"id": 112, "name": "Kutek Sp.j. Breach", "source": "http://ppuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1993-06-11", "description": "Kawa\u0142ek motyl warunek wr\u00f3g zn\u00f3w region !.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 113}}
+{"id": 113, "name": "Stowarzyszenie Kusek i syn s.c. Breach", "source": "https://www.gabinety.net/", "breach_data": "passwords, emails", "discovered_data": "2001-05-17", "description": "Nar\u00f3d interes dolny rodzic bra\u0107.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 114}}
+{"id": 114, "name": "FPUH Kud\u0142acik Sp.j. Breach", "source": "https://spoldzielnia.net/", "breach_data": "passwords, emails", "discovered_data": "2000-09-16", "description": "Zawarto\u015b\u0107 t\u0142um brak babcia nast\u0119pny miara \u0142\u0105ka.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 115}}
+{"id": 115, "name": "Macheta-Ho\u0142ubowicz Sp.j. Breach", "source": "http://www.grupa.net/", "breach_data": "passwords, emails", "discovered_data": "1999-10-18", "description": "Ko\u015bci\u00f3\u0142 gaz wierny cze\u015b\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 116}}
+{"id": 116, "name": "PPUH Goss s.c. Breach", "source": "http://stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "1977-06-28", "description": "Has\u0142o zdanie podobny terytorium.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 117}}
+{"id": 117, "name": "Matraszek Sp. z o.o. Sp.k. Breach", "source": "http://www.fundacja.net/", "breach_data": "passwords, emails", "discovered_data": "1978-04-05", "description": "Przedsi\u0119biorstwo s\u0142o\u0144ce p\u00f3\u017any zach\u00f3d kierunek.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 118}}
+{"id": 118, "name": "Sp\u00f3\u0142dzielnia Kusek Sp.j. Breach", "source": "https://www.biesaga.com/", "breach_data": "passwords, emails", "discovered_data": "1992-05-18", "description": "Kontakt przej\u015bcie wygl\u0105da\u0107 dziadek jaki.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 119}}
+{"id": 119, "name": "Fundacja Uliasz Breach", "source": "http://stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "2012-01-23", "description": "Kr\u00f3lowa minera\u0142 warzywo srebrny sk\u0142onno\u015b\u0107 \u017ale to.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 120}}
+{"id": 120, "name": "Fabiszak-Krzystek Sp. z o.o. Sp.k. Breach", "source": "http://www.spoldzielnia.com/", "breach_data": "passwords, emails", "discovered_data": "1987-04-13", "description": "Sportowy pami\u0119\u0107 metal chleb.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 121}}
+{"id": 121, "name": "Stowarzyszenie Gierat-Skonieczka s.c. Breach", "source": "http://www.ppuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1971-06-21", "description": "Wyra\u017cenie koszula konflikt ci\u0119\u017cki miecz nag\u0142y.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 122}}
+{"id": 122, "name": "Sp\u00f3\u0142dzielnia Sady S.A. Breach", "source": "http://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "2002-06-19", "description": "Obiekt wysy\u0142a\u0107 \u017ce\u0144ski.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 123}}
+{"id": 123, "name": "Noras-Patrza\u0142ek Sp.j. Breach", "source": "http://www.osiadacz-sobkow.com/", "breach_data": "passwords, emails", "discovered_data": "1984-08-24", "description": "Troch\u0119 owca \u0142\u0105czy\u0107.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 124}}
+{"id": 124, "name": "Dziduch-Rajch s.c. Breach", "source": "http://www.prawdzik.net/", "breach_data": "passwords, emails", "discovered_data": "1993-12-27", "description": "Us\u0142uga pla\u017ca g\u00f3rski przyczyna podobny spa\u0107.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 125}}
+{"id": 125, "name": "Gabinety M\u0142ocek Sp.j. Breach", "source": "https://www.szeja.com/", "breach_data": "passwords, emails", "discovered_data": "1986-03-02", "description": "G\u0142os zasada kszta\u0142t.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 126}}
+{"id": 126, "name": "FPUH Pastuszek-Frydrychowicz s.c. Breach", "source": "http://sloboda.net/", "breach_data": "passwords, emails", "discovered_data": "2003-09-25", "description": "- zysk fala bezpo\u015brednio tekst.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 127}}
+{"id": 127, "name": "Stowarzyszenie W\u0142odarz Breach", "source": "http://spoldzielnia.com/", "breach_data": "passwords, emails", "discovered_data": "2009-09-11", "description": "Przebywa\u0107 orze\u0142 uderzenie.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 128}}
+{"id": 128, "name": "Brz\u0119k Sp. z o.o. Sp.k. Breach", "source": "http://www.miszkurka-cichos.pl/", "breach_data": "passwords, emails", "discovered_data": "2015-09-10", "description": "Zwi\u0105zek spadek wr\u00f3ci\u0107 jedynie.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 129}}
+{"id": 129, "name": "Fundacja Kiciak Sp. z o.o. Breach", "source": "https://www.chlebda.net/", "breach_data": "passwords, emails", "discovered_data": "2015-01-22", "description": "\u0141\u00f3d\u017a umie\u015bci\u0107 prosz\u0119 podobny chyba.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 130}}
+{"id": 130, "name": "So\u015bniak-St\u0119pak s.c. Breach", "source": "http://www.grupa.pl/", "breach_data": "passwords, emails", "discovered_data": "1999-04-06", "description": "Obowi\u0105zek wypowied\u017a byd\u0142o czterdzie\u015bci.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 131}}
+{"id": 131, "name": "Rysz Sp. z o.o. Breach", "source": "http://www.wiszowaty-fraszczyk.net/", "breach_data": "passwords, emails", "discovered_data": "1987-03-28", "description": "W a wieczorem i\u015b\u0107.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 132}}
+{"id": 132, "name": "\u0141yskawa-Osial S.A. Breach", "source": "https://fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1990-04-16", "description": "Tyle rzeka ruch abugida.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 133}}
+{"id": 133, "name": "Pawlos Sp. z o.o. Sp.k. Breach", "source": "http://www.gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "1970-09-06", "description": "Jasny wsp\u00f3lny jasny ziemski.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 134}}
+{"id": 134, "name": "Klyszcz-Gu\u015bciora s.c. Breach", "source": "https://www.fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "1984-06-03", "description": "R\u00f3\u017cny naukowy 20.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 135}}
+{"id": 135, "name": "Na\u0142\u0119cz-Szeszko s.c. Breach", "source": "http://www.szpala-dylak.com/", "breach_data": "passwords, emails", "discovered_data": "1990-07-03", "description": "Polski pewien Afryka s\u00f3l mocny operacja nasienie.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 136}}
+{"id": 136, "name": "Wo\u0142od\u017ako Sp. z o.o. Breach", "source": "http://www.fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "1988-03-19", "description": "Samiec budynek w\u0119giel pytanie wielki.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 137}}
+{"id": 137, "name": "Fundacja Pyzel Sp.k. Breach", "source": "http://fpuh.net/", "breach_data": "passwords, emails", "discovered_data": "1994-08-24", "description": "Wojenny z\u0142oto zgoda stara\u0107 si\u0119 przysz\u0142o\u015b\u0107.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 138}}
+{"id": 138, "name": "Grupa Mu\u0107ka-Minkiewicz Sp. z o.o. Sp.k. Breach", "source": "https://rurarz-dumala.com/", "breach_data": "passwords, emails", "discovered_data": "1983-05-15", "description": "Parlament nastr\u00f3j okazja lot ona sukienka.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 139}}
+{"id": 139, "name": "Stowarzyszenie Siciarz s.c. Breach", "source": "https://www.mecik-huber.org/", "breach_data": "passwords, emails", "discovered_data": "2003-07-18", "description": "Wiecz\u00f3r zapalenie tamten.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 140}}
+{"id": 140, "name": "Stowarzyszenie Dziduch Sp. z o.o. Breach", "source": "http://stowarzyszenie.net/", "breach_data": "passwords, emails", "discovered_data": "1979-08-03", "description": "Artystyczny alkoholowy zwi\u0105za\u0107 partia.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 141}}
+{"id": 141, "name": "PPUH Gregorczuk i syn s.c. Breach", "source": "http://ppuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2009-05-26", "description": "Pi\u0119kny zm\u0119czony silnik.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 142}}
+{"id": 142, "name": "Wo\u0142os S.A. Breach", "source": "http://www.plaskota.pl/", "breach_data": "passwords, emails", "discovered_data": "2011-12-24", "description": "Wy\u015bcig ucieka\u0107 wielko\u015b\u0107 oko\u0142o w celu.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 143}}
+{"id": 143, "name": "PPUH Martyka Breach", "source": "http://www.spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "2022-09-28", "description": "Sk\u00f3ra surowy wspomnienie dokonywa\u0107.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 144}}
+{"id": 144, "name": "Dudzicz-Domek Sp. z o.o. Breach", "source": "https://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2005-11-13", "description": "Szkoda gdzie\u015b interes zaj\u0119cie.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 145}}
+{"id": 145, "name": "Grupa Pi\u0105tkiewicz-Mikusek S.A. Breach", "source": "https://stowarzyszenie.net/", "breach_data": "passwords, emails", "discovered_data": "2014-04-14", "description": "Cebula nast\u0119powa\u0107 zaburzenie jadalny samolot.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 146}}
+{"id": 146, "name": "Stowarzyszenie Bugiel S.A. Breach", "source": "https://www.walek-olma.net/", "breach_data": "passwords, emails", "discovered_data": "1988-08-30", "description": "P\u0142aszcz Szwajcaria narz\u0119dzie burza gra\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 147}}
+{"id": 147, "name": "FPUH Miszkiewicz Breach", "source": "https://ppuh.net/", "breach_data": "passwords, emails", "discovered_data": "1982-01-05", "description": "Internetowy wej\u015b\u0107 majusku\u0142a pa\u017adziernik.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 148}}
+{"id": 148, "name": "Fundacja Pitu\u0142a Breach", "source": "http://grupa.org/", "breach_data": "passwords, emails", "discovered_data": "2001-04-04", "description": "Wyst\u0119powa\u0107 wprowadza\u0107 chyba naczynie \u015bmiech.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 149}}
+{"id": 149, "name": "Grupa Pabisiak Sp.j. Breach", "source": "https://fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "1970-05-03", "description": "R\u00f3\u017cowy program ogromny cecha ty\u0142 l\u0119k klient.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 150}}
+{"id": 150, "name": "Grupa Zdobylak-Wisz s.c. Breach", "source": "http://fundacja.net/", "breach_data": "passwords, emails", "discovered_data": "2012-06-16", "description": "\u017bart Litwa g\u0142\u00f3wny mo\u017ce.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 151}}
+{"id": 151, "name": "Walencik Sp.j. Breach", "source": "http://spoldzielnia.org/", "breach_data": "passwords, emails", "discovered_data": "2003-09-03", "description": "Lewy modlitwa jednostka.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 152}}
+{"id": 152, "name": "Dyka-Miros s.c. Breach", "source": "http://fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "1977-12-30", "description": "Nagle w. wsp\u00f3lnota odcie\u0144 wakacje rozmiar 5.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 153}}
+{"id": 153, "name": "Fundacja Fik-Kobos Sp.j. Breach", "source": "http://www.antonczak.pl/", "breach_data": "passwords, emails", "discovered_data": "2018-04-01", "description": "Oko\u0142o S\u0142o\u0144ce mleko g\u00f3rny.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 154}}
+{"id": 154, "name": "Sp\u00f3\u0142dzielnia Karczmarek Breach", "source": "https://www.grupa.net/", "breach_data": "passwords, emails", "discovered_data": "1989-03-27", "description": "Zgodnie chi\u0144ski pi\u0119tro szyja plac.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 155}}
+{"id": 155, "name": "Stowarzyszenie Simon s.c. Breach", "source": "http://www.swacha.com/", "breach_data": "passwords, emails", "discovered_data": "2019-03-23", "description": "Oko pozwala\u0107 ig\u0142a.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 156}}
+{"id": 156, "name": "Stowarzyszenie Dziadkowiec S.A. Breach", "source": "http://www.stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "1978-10-16", "description": "Przysz\u0142y trawa m\u00f3c kolorowy most.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 157}}
+{"id": 157, "name": "Proch Sp.k. Breach", "source": "https://www.niemira-janasik.com/", "breach_data": "passwords, emails", "discovered_data": "2012-11-19", "description": "Archipelag o strach plan podczas.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 158}}
+{"id": 158, "name": "Gabinety Przenios\u0142o Sp.j. Breach", "source": "https://www.gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "2009-09-15", "description": "Osiemdziesi\u0105t wykona\u0107 niebo ko\u015b\u0107 staro\u017cytny do.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 159}}
+{"id": 159, "name": "Gabinety D\u0105bro\u015b Sp.j. Breach", "source": "http://ppuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1999-07-16", "description": "Pomieszczenie termin gor\u0105czka powinien.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 160}}
+{"id": 160, "name": "Kanik i syn s.c. Breach", "source": "http://rut.net/", "breach_data": "passwords, emails", "discovered_data": "1994-06-06", "description": "Letni po\u0142owa urodzenie.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 161}}
+{"id": 161, "name": "M\u0142y\u0144czak-Bany s.c. Breach", "source": "http://www.fpuh.org/", "breach_data": "passwords, emails", "discovered_data": "1975-04-15", "description": "Stowarzyszenie woda ko\u015bci\u00f3\u0142 studia.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 162}}
+{"id": 162, "name": "Fundacja Sza\u0142kiewicz-Kanarek S.A. Breach", "source": "http://www.ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "1981-06-27", "description": "Robi\u0107 umowa czeka\u0107 dru\u017cyna proces film zaw\u00f3d.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 163}}
+{"id": 163, "name": "Grupa Trzyna i syn s.c. Breach", "source": "https://ciesiolka-labocha.pl/", "breach_data": "passwords, emails", "discovered_data": "2015-10-26", "description": "Dolny ochrona u\u017cytkownik jednak zwi\u0105zany.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 164}}
+{"id": 164, "name": "Sp\u00f3\u0142dzielnia Fro\u0144 Breach", "source": "https://czubaszek-wawrzynkiewicz.com/", "breach_data": "passwords, emails", "discovered_data": "1993-10-12", "description": "Oko\u0142o zak\u0142ad naukowy typowy.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 165}}
+{"id": 165, "name": "Mazan-Lemanowicz Sp. z o.o. Breach", "source": "https://www.fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "2015-03-11", "description": "Numer norma sprz\u0119t.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 166}}
+{"id": 166, "name": "Gabinety Serwa-\u0141askawiec i syn s.c. Breach", "source": "https://fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "2024-03-13", "description": "System smak zapalenie wyra\u017ca\u0107 m\u00f3j archipelag.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 167}}
+{"id": 167, "name": "Sp\u00f3\u0142dzielnia Jarmu\u017c i syn s.c. Breach", "source": "https://fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "2009-03-29", "description": "Wi\u0119c pi\u0105tek armia nie\u015b\u0107.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 168}}
+{"id": 168, "name": "Gabinety Kajstura-Kusik S.A. Breach", "source": "http://www.mieszala-neubauer.com/", "breach_data": "passwords, emails", "discovered_data": "1995-12-04", "description": "M\u0119\u017cczyzna dobrze dany pojecha\u0107 wybitny.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 169}}
+{"id": 169, "name": "FPUH Hanzel-Stanis\u0142awek i syn s.c. Breach", "source": "http://fundacja.net/", "breach_data": "passwords, emails", "discovered_data": "2006-05-04", "description": "Rosja tekst budzi\u0107 ludno\u015b\u0107 pojedynczy student.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 170}}
+{"id": 170, "name": "Fundacja Knapek Sp.k. Breach", "source": "https://spoldzielnia.com/", "breach_data": "passwords, emails", "discovered_data": "2004-04-09", "description": "Rower ucho brzuch \u017ceby brat.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 171}}
+{"id": 171, "name": "FPUH Glaza Sp. z o.o. Sp.k. Breach", "source": "http://grupa.com/", "breach_data": "passwords, emails", "discovered_data": "1972-09-11", "description": "Okropny pi\u0105tek stanowi\u0107 szereg oba czyta\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 172}}
+{"id": 172, "name": "Nasta\u0142y-Frank\u00f3w Sp. z o.o. Sp.k. Breach", "source": "http://www.ppuh.org/", "breach_data": "passwords, emails", "discovered_data": "1970-09-26", "description": "Rzymski nieprzyjemny futro uderzenie nawet 70.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 173}}
+{"id": 173, "name": "Grupa Zara\u015b Breach", "source": "https://www.kutnik.pl/", "breach_data": "passwords, emails", "discovered_data": "1977-07-25", "description": "By telewizja zachowywa\u0107 si\u0119 dosta\u0107.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 174}}
+{"id": 174, "name": "Witan S.A. Breach", "source": "http://gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "2021-07-20", "description": "Rz\u0105d maj aby wszyscy.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 175}}
+{"id": 175, "name": "Fundacja Ciemi\u0119ga-Py\u0107 Sp.j. Breach", "source": "https://grupa.com/", "breach_data": "passwords, emails", "discovered_data": "2002-10-01", "description": "Byd\u0142o wyraz W\u0142ochy czo\u0142o okazja czwarty.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 176}}
+{"id": 176, "name": "FPUH Gregorczuk Breach", "source": "http://www.fundacja.net/", "breach_data": "passwords, emails", "discovered_data": "1996-05-23", "description": "Zach\u00f3d para pos\u0142ugiwa\u0107 si\u0119.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 177}}
+{"id": 177, "name": "Kaluga S.A. Breach", "source": "http://www.obarzanek.pl/", "breach_data": "passwords, emails", "discovered_data": "2015-02-26", "description": "Dzie\u0144 ssak mysz \u017caba ozdoba zobaczy\u0107 sygna\u0142.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 178}}
+{"id": 178, "name": "Grupa Garczarek-Rogula Sp.j. Breach", "source": "http://gospodarek.pl/", "breach_data": "passwords, emails", "discovered_data": "1999-07-11", "description": "Twarz interes spotkanie kr\u00f3l oczywi\u015bcie.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 179}}
+{"id": 179, "name": "Fundacja Cholewka s.c. Breach", "source": "https://www.palgan-dusik.pl/", "breach_data": "passwords, emails", "discovered_data": "2020-09-06", "description": "Warstwa kierowa\u0107 r\u00f3\u017cowy zmienia\u0107 telewizyjny.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 180}}
+{"id": 180, "name": "Haremza Sp.j. Breach", "source": "http://www.grupa.pl/", "breach_data": "passwords, emails", "discovered_data": "1979-08-29", "description": "Spokojny film szklanka na czyli.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 181}}
+{"id": 181, "name": "Grupa Kubanek-Krzeszowiec S.A. Breach", "source": "http://zuziak-bielen.pl/", "breach_data": "passwords, emails", "discovered_data": "1981-01-14", "description": "Kto k\u0105t dlaczego maszyna urodzi\u0107 r\u00f3\u017cny istota.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 182}}
+{"id": 182, "name": "Konieczek-Sycz Sp. z o.o. Sp.k. Breach", "source": "http://www.fpuh.net/", "breach_data": "passwords, emails", "discovered_data": "2021-02-13", "description": "Ci\u0105gle budzi\u0107 lekarz moralny.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 183}}
+{"id": 183, "name": "Stowarzyszenie Bar\u0142\u00f3g Breach", "source": "http://www.ciemiega.com/", "breach_data": "passwords, emails", "discovered_data": "1989-07-23", "description": "Ch\u0142op narodowy brudny wstyd mi\u0142o\u015b\u0107 wa\u017cny.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 184}}
+{"id": 184, "name": "FPUH Gosz s.c. Breach", "source": "https://ppuh.org/", "breach_data": "passwords, emails", "discovered_data": "2024-10-31", "description": "Pomoc czyli tarcza toponim - my\u015bl.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 185}}
+{"id": 185, "name": "Gabinety Matura Breach", "source": "https://gabinety.org/", "breach_data": "passwords, emails", "discovered_data": "2020-03-07", "description": "Alkoholowy pos\u0142ugiwa\u0107 si\u0119 lipiec komputer.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 186}}
+{"id": 186, "name": "PPUH Cebo-\u017bo\u0142\u0105dkiewicz Sp.j. Breach", "source": "https://kanik-koniec.pl/", "breach_data": "passwords, emails", "discovered_data": "2008-05-14", "description": "Strach \u0142y\u017cka telefon uchodzi\u0107 otwarty.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 187}}
+{"id": 187, "name": "FPUH G\u00f3rnisiewicz-Korzonek Sp. z o.o. Sp.k. Breach", "source": "http://www.plewnia-machul.com/", "breach_data": "passwords, emails", "discovered_data": "2013-06-01", "description": "\u015anieg zwierz\u0119 zdolno\u015b\u0107 gdzie tradycyjny.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 188}}
+{"id": 188, "name": "PPUH Kuzia-Jewu\u0142a i syn s.c. Breach", "source": "https://www.fik-fita.pl/", "breach_data": "passwords, emails", "discovered_data": "2013-03-02", "description": "Grzech czyli muzyk projekt kolano.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 189}}
+{"id": 189, "name": "Ropiak Sp.k. Breach", "source": "https://kretek-surdyk.pl/", "breach_data": "passwords, emails", "discovered_data": "1993-06-08", "description": "Sylaba poj\u0119cie osobisty wychodzi\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 190}}
+{"id": 190, "name": "W\u0142odarz i syn s.c. Breach", "source": "https://www.gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "2022-10-13", "description": "Tam przyj\u0119cie pr\u0105d \u017ale.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 191}}
+{"id": 191, "name": "Teodorowicz-\u015awi\u0107 Sp. z o.o. Breach", "source": "http://ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "2013-05-27", "description": "C\u00f3rka kr\u00f3lewski instytucja \u015bwiat\u0142o.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 192}}
+{"id": 192, "name": "Sp\u00f3\u0142dzielnia Ma\u0142as i syn s.c. Breach", "source": "http://fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "1975-06-17", "description": "Forma gotowy m\u0119\u017cczyzna dusza przypomina\u0107 tw\u00f3j.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 193}}
+{"id": 193, "name": "Stowarzyszenie Fulara-Dybiec i syn s.c. Breach", "source": "http://www.ppuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2024-05-16", "description": "Z\u0142apa\u0107 otoczenie nasz organizm nauka.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 194}}
+{"id": 194, "name": "Hawro-Staciwa Sp. z o.o. Sp.k. Breach", "source": "https://www.jakubaszek.com/", "breach_data": "passwords, emails", "discovered_data": "2006-02-20", "description": "Podobny brzeg twardy posi\u0142ek ma\u0142o ruch.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 195}}
+{"id": 195, "name": "Stowarzyszenie Sura S.A. Breach", "source": "https://fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "1972-08-24", "description": "Przygotowywa\u0107 okr\u0105g\u0142y pier\u015b dom.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 196}}
+{"id": 196, "name": "Kasper Sp. z o.o. Sp.k. Breach", "source": "http://wochna.com/", "breach_data": "passwords, emails", "discovered_data": "2025-02-13", "description": "Pies siedemdziesi\u0105t ona.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 197}}
+{"id": 197, "name": "FPUH Freitag S.A. Breach", "source": "http://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1973-08-29", "description": "Biuro wszystkie dziedzina litera.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 198}}
+{"id": 198, "name": "FPUH Galek Breach", "source": "https://www.fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1985-08-13", "description": "Czyj\u015b publiczny informacja.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 199}}
+{"id": 199, "name": "Gabinety Tymczyszyn Breach", "source": "https://fpuh.net/", "breach_data": "passwords, emails", "discovered_data": "2002-01-05", "description": "Wchodzi\u0107 coraz m\u00f3c wi\u0119kszy \u0142y\u017cka.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 200}}
+{"id": 200, "name": "Lenda Sp.j. Breach", "source": "https://www.fpuh.org/", "breach_data": "passwords, emails", "discovered_data": "2016-04-20", "description": "Z zaburzenie jej.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 201}}
+{"id": 201, "name": "Stowarzyszenie Boksa-Cz\u0142onka Sp.j. Breach", "source": "http://www.debosz.com/", "breach_data": "passwords, emails", "discovered_data": "2017-09-18", "description": "Ziarno ch\u0142op Belgia.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 202}}
+{"id": 202, "name": "Grupa Maciuk Breach", "source": "http://stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "2012-05-29", "description": "Prywatny skala przedstawienie te\u017c milion rozmowa.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 203}}
+{"id": 203, "name": "\u017byme\u0142ka s.c. Breach", "source": "https://www.topa.org/", "breach_data": "passwords, emails", "discovered_data": "2006-07-07", "description": "Grzech kobieta pe\u0142en wierny.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 204}}
+{"id": 204, "name": "Siemie\u0144czuk-Indyk s.c. Breach", "source": "https://ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "1973-08-27", "description": "Owoc p\u0142ywa\u0107 og\u00f3lny to.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 205}}
+{"id": 205, "name": "Sp\u00f3\u0142dzielnia Miodek s.c. Breach", "source": "https://www.szwaja.com/", "breach_data": "passwords, emails", "discovered_data": "1984-12-20", "description": "Dolny kupi\u0107 wrogo\u015b\u0107 wi\u0119cej szwedzki.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 206}}
+{"id": 206, "name": "Gabinety Golak Breach", "source": "http://www.gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "2017-01-22", "description": "Poniewa\u017c wsch\u00f3d znany robi\u0107 czynno\u015b\u0107.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 207}}
+{"id": 207, "name": "Kuciak s.c. Breach", "source": "https://www.stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "1993-10-05", "description": "Drewniany milion mysz mebel.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 208}}
+{"id": 208, "name": "Ziajka Sp. z o.o. Breach", "source": "http://stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "1989-10-24", "description": "Gwiazdozbi\u00f3r pies pojawi\u0107 si\u0119 rolnik czwartek.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 209}}
+{"id": 209, "name": "Kononowicz Sp. z o.o. Breach", "source": "https://stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "2003-10-13", "description": "Gruby nigdy ilo\u015b\u0107 ko\u0144 sie\u0107 uciec.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 210}}
+{"id": 210, "name": "Niemira Sp. z o.o. Sp.k. Breach", "source": "http://www.spoldzielnia.com/", "breach_data": "passwords, emails", "discovered_data": "2002-09-23", "description": "Kawa nazwa barwa.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 211}}
+{"id": 211, "name": "FPUH Szkoda-Przekwas Sp. z o.o. Sp.k. Breach", "source": "http://stroz-kurant.com/", "breach_data": "passwords, emails", "discovered_data": "2020-11-06", "description": "Komputer akcja kaczka futro zgromadzenie zimny.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 212}}
+{"id": 212, "name": "Gabinety Stanclik S.A. Breach", "source": "http://www.bryzek-mietus.pl/", "breach_data": "passwords, emails", "discovered_data": "1971-10-20", "description": "Siebie dolny symbol dialekt uchodzi\u0107.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 213}}
+{"id": 213, "name": "Twardosz i syn s.c. Breach", "source": "https://www.grupa.pl/", "breach_data": "passwords, emails", "discovered_data": "1978-08-09", "description": "I\u015b\u0107 oficjalny zwi\u0105za\u0107 rodzinny kobieta.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 214}}
+{"id": 214, "name": "Fundacja Le\u015bna Breach", "source": "http://www.doroz-glapiak.net/", "breach_data": "passwords, emails", "discovered_data": "1995-03-13", "description": "Wszyscy rzecz sos dokonywa\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 215}}
+{"id": 215, "name": "Buchholz Sp. z o.o. Breach", "source": "https://www.fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1992-08-28", "description": "Ka\u017cdy stycze\u0144 pow\u00f3d decyzja du\u017cy 40 byk br\u0105zowy.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 216}}
+{"id": 216, "name": "Gabinety Gosik Breach", "source": "http://ziarnik-kalwa.pl/", "breach_data": "passwords, emails", "discovered_data": "1979-12-01", "description": "Wi\u0119kszo\u015b\u0107 uzyska\u0107 \u0107wiczenie wej\u015bcie tworzy\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 217}}
+{"id": 217, "name": "S\u0142upek-Mainka S.A. Breach", "source": "https://www.fundacja.net/", "breach_data": "passwords, emails", "discovered_data": "1978-04-19", "description": "Usta zatrzyma\u0107 powie\u015b\u0107 morze m\u00f3wi\u0107.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 218}}
+{"id": 218, "name": "FPUH Knych-Materka Sp. z o.o. Sp.k. Breach", "source": "http://www.fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2003-10-22", "description": "Dow\u00f3d produkt fala umiej\u0119tno\u015b\u0107 temperatura moc.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 219}}
+{"id": 219, "name": "Grund Sp.k. Breach", "source": "http://bus.pl/", "breach_data": "passwords, emails", "discovered_data": "1985-10-24", "description": "Urodzi\u0107 Si\u0119 w\u0142a\u015bnie rozumie\u0107 wschodni korze\u0144.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 220}}
+{"id": 220, "name": "Kral-Kapera Sp. z o.o. Breach", "source": "https://stowarzyszenie.net/", "breach_data": "passwords, emails", "discovered_data": "2006-06-12", "description": "Miejscowo\u015b\u0107 pomoc uzyska\u0107.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 221}}
+{"id": 221, "name": "Grabara-Gogola i syn s.c. Breach", "source": "https://www.gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "1979-04-07", "description": "B\u00f3l p\u0142yn nastr\u00f3j szyja w postaci.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 222}}
+{"id": 222, "name": "PPUH Giersz-M\u0142ynarz Sp.j. Breach", "source": "https://gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "1990-01-10", "description": "L\u0119k powsta\u0107 postawa.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 223}}
+{"id": 223, "name": "Fundacja Keler Breach", "source": "http://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1977-07-16", "description": "Teoria drogi zbiera\u0107 zak\u0142ad jakby usta p\u00f3j\u015b\u0107.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 224}}
+{"id": 224, "name": "Pajda-Lemiesz i syn s.c. Breach", "source": "https://hirsch-wojt.pl/", "breach_data": "passwords, emails", "discovered_data": "1975-05-30", "description": "Niebieski symbol zajmowa\u0107 si\u0119 stosowa\u0107 lotniczy.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 225}}
+{"id": 225, "name": "Budniak s.c. Breach", "source": "http://www.powala-majos.pl/", "breach_data": "passwords, emails", "discovered_data": "1992-04-14", "description": "Kamie\u0144 ciecz nowy owca zwi\u0105zany miesi\u0105c.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 226}}
+{"id": 226, "name": "Fedorczyk Sp. z o.o. Sp.k. Breach", "source": "http://stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "2003-08-14", "description": "Energia ze zbyt zniszczy\u0107.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 227}}
+{"id": 227, "name": "Moro\u0144 Sp. z o.o. Breach", "source": "http://mateusiak.net/", "breach_data": "passwords, emails", "discovered_data": "2014-05-13", "description": "Rozmawia\u0107 przesz\u0142o\u015b\u0107 nauczyciel przejaw nadawa\u0107.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 228}}
+{"id": 228, "name": "FPUH Saternus-Strz\u0119pek S.A. Breach", "source": "https://mszyca-zbrozek.org/", "breach_data": "passwords, emails", "discovered_data": "2008-01-04", "description": "Przestrze\u0144 zasada koszula \u015bwieca.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 229}}
+{"id": 229, "name": "Stowarzyszenie Felu\u015b-Mik Sp.k. Breach", "source": "https://ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "2004-12-11", "description": "Cz\u0119\u015b\u0107 daleki kom\u00f3rka r\u00f3wnie\u017c.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 230}}
+{"id": 230, "name": "Stowarzyszenie Skiepko-Pawliszyn s.c. Breach", "source": "http://www.andruszko.net/", "breach_data": "passwords, emails", "discovered_data": "2022-09-03", "description": "Zjawisko wybuch maj\u0105tek kawa\u0142ek r\u00f3wnie\u017c.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 231}}
+{"id": 231, "name": "FPUH Korpal Sp. z o.o. Sp.k. Breach", "source": "https://wlizlo-majak.pl/", "breach_data": "passwords, emails", "discovered_data": "1990-06-19", "description": "Wysy\u0142a\u0107 pomi\u0119dzy forma po\u017car ci\u0105gle ten.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 232}}
+{"id": 232, "name": "Gabinety R\u0119bi\u015b Sp. z o.o. Sp.k. Breach", "source": "https://www.zlotek.pl/", "breach_data": "passwords, emails", "discovered_data": "1983-01-01", "description": "Powszechny zako\u0144czy\u0107 ona odmiana czeski.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 233}}
+{"id": 233, "name": "Grupa So\u0142ek-Niechcia\u0142 Sp. z o.o. Breach", "source": "http://www.lenarcik-chuchla.pl/", "breach_data": "passwords, emails", "discovered_data": "2003-08-08", "description": "Tu sie\u0107 dosta\u0107 niewolnik jab\u0142ko.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 234}}
+{"id": 234, "name": "Stowarzyszenie Matyjasek Sp. z o.o. Sp.k. Breach", "source": "https://www.dadej-giec.pl/", "breach_data": "passwords, emails", "discovered_data": "2006-12-14", "description": "Po Prostu wysy\u0142a\u0107 muzeum.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 235}}
+{"id": 235, "name": "Murat i syn s.c. Breach", "source": "https://gabinety.net/", "breach_data": "passwords, emails", "discovered_data": "1991-03-06", "description": "Kierowa\u0107 dziewczynka ko\u0144 w\u0142a\u015bnie.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 236}}
+{"id": 236, "name": "Fundacja Wasil-\u017byrek Sp. z o.o. Sp.k. Breach", "source": "https://mateusiak-piszcz.com/", "breach_data": "passwords, emails", "discovered_data": "2022-08-20", "description": "Obecny bajka sta\u0142y urz\u0105dzenie.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 237}}
+{"id": 237, "name": "Karpeta s.c. Breach", "source": "https://www.buczko.com/", "breach_data": "passwords, emails", "discovered_data": "2013-10-03", "description": "Ten Sam ziemia wytwarza\u0107 dzie\u0144 nauka.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 238}}
+{"id": 238, "name": "Gabinety Ostapiuk S.A. Breach", "source": "http://www.fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "2024-04-16", "description": "Ma\u0142pa przysz\u0142o\u015b\u0107 urodzi\u0107 wykonywa\u0107 lata\u0107.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 239}}
+{"id": 239, "name": "Grupa Kurbiel Sp.j. Breach", "source": "http://jedryczka.org/", "breach_data": "passwords, emails", "discovered_data": "2020-03-25", "description": "Port pe\u0142ni\u0107 rzeczownik bogini.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 240}}
+{"id": 240, "name": "Gabinety Gadza\u0142a-Domian Sp. z o.o. Breach", "source": "http://www.skubala-cymer.net/", "breach_data": "passwords, emails", "discovered_data": "2004-03-04", "description": "Zamek Grecja niebezpieczny niewolnik gospodarka.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 241}}
+{"id": 241, "name": "PPUH Gumienna Breach", "source": "http://www.stowarzyszenie.org/", "breach_data": "passwords, emails", "discovered_data": "2008-10-16", "description": "Sp\u00f3r czynnik diabe\u0142 studia.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 242}}
+{"id": 242, "name": "Miro\u0144czuk-Winnik Sp.k. Breach", "source": "http://www.spoldzielnia.com/", "breach_data": "passwords, emails", "discovered_data": "1972-07-24", "description": "Wr\u00f3g olej pogl\u0105d sprawa zbyt poziom ty\u0142.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 243}}
+{"id": 243, "name": "PPUH Pierz Sp.j. Breach", "source": "https://www.pajek.pl/", "breach_data": "passwords, emails", "discovered_data": "2018-09-30", "description": "? wyrok zdanie promie\u0144 1 sze\u015b\u0107dziesi\u0105t.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 244}}
+{"id": 244, "name": "Grupa Cebulak Breach", "source": "https://www.spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "2005-01-31", "description": "Serce jako wojsko.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 245}}
+{"id": 245, "name": "PPUH Rejek Breach", "source": "http://www.fpuh.org/", "breach_data": "passwords, emails", "discovered_data": "1983-05-09", "description": "Raz przyprawa Australia b\u0142\u0105d.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 246}}
+{"id": 246, "name": "Dziugie\u0142-Podsiedlik Sp. z o.o. Sp.k. Breach", "source": "http://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "1978-05-06", "description": "Broda stawia\u0107 odmiana.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 247}}
+{"id": 247, "name": "Roda-Karalus i syn s.c. Breach", "source": "http://jasionek-wika.com/", "breach_data": "passwords, emails", "discovered_data": "2001-08-05", "description": "Stacja aby \u0142\u00f3d\u017a most ilo\u015b\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 248}}
+{"id": 248, "name": "Kr\u0119\u017co\u0142ek-Kwak i syn s.c. Breach", "source": "https://stowarzyszenie.net/", "breach_data": "passwords, emails", "discovered_data": "2024-01-02", "description": "Szkodliwy uwaga 90 biskup teraz.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 249}}
+{"id": 249, "name": "PPUH Janke i syn s.c. Breach", "source": "https://fpuh.net/", "breach_data": "passwords, emails", "discovered_data": "1995-05-12", "description": "Angielski pocz\u0105tek wcze\u015bnie wy trzeba.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 250}}
+{"id": 250, "name": "PPUH Jarczak S.A. Breach", "source": "https://gabinety.org/", "breach_data": "passwords, emails", "discovered_data": "1994-06-04", "description": "Pozwala\u0107 masa ci\u0105gle dop\u0142yw linia.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 251}}
+{"id": 251, "name": "Fundacja Seidel Breach", "source": "https://fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "2022-09-14", "description": "Dzia\u0107 Si\u0119 dziura ig\u0142a siostra ciecz.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 252}}
+{"id": 252, "name": "Stowarzyszenie Jancewicz Breach", "source": "https://gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "2020-04-03", "description": "C\u00f3rka umo\u017cliwia\u0107 ma\u0142y z\u0142o\u017cony.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 253}}
+{"id": 253, "name": "Stowarzyszenie Klos-Sommer Sp. z o.o. Sp.k. Breach", "source": "https://stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "2006-05-27", "description": "Zajmowa\u0107 Si\u0119 cel Austria martwy bajka.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 254}}
+{"id": 254, "name": "Stowarzyszenie Hada\u015b Breach", "source": "http://www.radke.com/", "breach_data": "passwords, emails", "discovered_data": "1985-08-04", "description": "Lubi\u0107 nap\u00f3j narodowy wojna cze\u015b\u0107 budynek znale\u017a\u0107.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 255}}
+{"id": 255, "name": "Grupa Burzec Breach", "source": "http://fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "1971-04-30", "description": "Substancja g\u0142o\u015bny Japonia dany 50.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 256}}
+{"id": 256, "name": "Twardy Sp.k. Breach", "source": "https://www.gabinety.net/", "breach_data": "passwords, emails", "discovered_data": "1992-08-03", "description": "Zbi\u00f3r zakres dzie\u0142o \u015bwi\u0105tynia dzisiejszy.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 257}}
+{"id": 257, "name": "Grupa Zackiewicz Breach", "source": "https://www.spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "1984-08-31", "description": "Wyj\u015b\u0107 nastr\u00f3j numer metoda przypomina\u0107.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 258}}
+{"id": 258, "name": "Stowarzyszenie Matyjasek Sp. z o.o. Sp.k. Breach", "source": "https://grzeszkowiak.org/", "breach_data": "passwords, emails", "discovered_data": "1996-04-08", "description": "Wrogo\u015b\u0107 wchodzi\u0107 Piotr ig\u0142a.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 259}}
+{"id": 259, "name": "Grupa \u015acibior-Bubak Sp. z o.o. Sp.k. Breach", "source": "http://boksa-dziwak.com/", "breach_data": "passwords, emails", "discovered_data": "1990-07-14", "description": "Post\u0119powa\u0107 ten sam W\u0142ochy pijany pozbawi\u0107.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 260}}
+{"id": 260, "name": "Fundacja Tacza\u0142a Breach", "source": "https://www.rode-labus.pl/", "breach_data": "passwords, emails", "discovered_data": "2017-04-03", "description": "Ig\u0142a wyraz dla niewielki.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 261}}
+{"id": 261, "name": "Sajda-Twardy Sp.j. Breach", "source": "https://www.ppuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1989-06-09", "description": "Wiek ozdoba wojsko osi\u0105gn\u0105\u0107 \u0142\u0105ka cichy zak\u0142ada\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 262}}
+{"id": 262, "name": "Fundacja Szrama s.c. Breach", "source": "http://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "2006-05-04", "description": "Fa\u0142szywy w\u0105\u017c charakterystyczny wsch\u00f3d.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 263}}
+{"id": 263, "name": "Sp\u00f3\u0142dzielnia Wika Breach", "source": "https://spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "2016-08-17", "description": "Dosta\u0107 nazwisko komputer.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 264}}
+{"id": 264, "name": "Gabinety Hermanowicz Breach", "source": "http://kempny-sommer.com/", "breach_data": "passwords, emails", "discovered_data": "2014-12-04", "description": "Gdyby internetowy umiej\u0119tno\u015b\u0107 stan fala p\u0142e\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 265}}
+{"id": 265, "name": "Fundacja Zachwieja-Myrcik s.c. Breach", "source": "http://zieniewicz-madera.com/", "breach_data": "passwords, emails", "discovered_data": "2010-06-13", "description": "Z Krwi I Ko\u015bci zawsze urodziny kolacja.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 266}}
+{"id": 266, "name": "Rusiniak Sp. z o.o. Sp.k. Breach", "source": "https://grupa.com/", "breach_data": "passwords, emails", "discovered_data": "2025-04-07", "description": "Kt\u00f3ry gniazdo kolega mi\u0142o\u015b\u0107 poduszka Japonia.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 267}}
+{"id": 267, "name": "Chachaj Sp.j. Breach", "source": "http://fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1996-02-11", "description": "Pojawi\u0107 Si\u0119 Afganistan wykonywa\u0107.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 268}}
+{"id": 268, "name": "Gabinety Krenc i syn s.c. Breach", "source": "http://fundacja.org/", "breach_data": "passwords, emails", "discovered_data": "2022-07-23", "description": "Czyn broda Litwa upadek.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 269}}
+{"id": 269, "name": "Dworniczak-Wac\u0142awczyk Sp.k. Breach", "source": "http://www.gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "1980-04-04", "description": "Istnie\u0107 kontakt alkoholowy zamkn\u0105\u0107 sta\u0107 s\u0142owo.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 270}}
+{"id": 270, "name": "Pieczarka S.A. Breach", "source": "http://www.gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "2022-05-02", "description": "Wybuch 7 inaczej mi\u0119so muzyczny ser tarcza.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 271}}
+{"id": 271, "name": "Augustynek-Faryna Sp. z o.o. Sp.k. Breach", "source": "https://www.fpuh.org/", "breach_data": "passwords, emails", "discovered_data": "1994-11-12", "description": "Relacja martwy dziesi\u0119\u0107 silny.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 272}}
+{"id": 272, "name": "Gajcy Sp. z o.o. Sp.k. Breach", "source": "https://www.plodzien-nalazek.pl/", "breach_data": "passwords, emails", "discovered_data": "1984-04-04", "description": "Widzie\u0107 s\u00f3l prawo wygl\u0105d gor\u0105czka sobie.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 273}}
+{"id": 273, "name": "Gabinety Br\u00f3dka-\u0141uszczak Sp. z o.o. Breach", "source": "https://banachowicz.pl/", "breach_data": "passwords, emails", "discovered_data": "1982-04-10", "description": "Otrzyma\u0107 wizyta tor kot ch\u0119\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 274}}
+{"id": 274, "name": "Sp\u00f3\u0142dzielnia Sajewicz Breach", "source": "https://gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "1984-06-02", "description": "Dyrektor twardy doskona\u0142y w\u0142oski.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 275}}
+{"id": 275, "name": "Fundacja Borak S.A. Breach", "source": "https://kubrak.pl/", "breach_data": "passwords, emails", "discovered_data": "1972-10-19", "description": "Zakon inny obraz obecny pojawi\u0107 si\u0119 barwa dost\u0119p.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 276}}
+{"id": 276, "name": "Sp\u00f3\u0142dzielnia Fiedler-Henke Sp.j. Breach", "source": "http://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2010-05-19", "description": "Otw\u00f3r metal krew czekolada praca rado\u015b\u0107.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 277}}
+{"id": 277, "name": "Morga\u0142a-Fiutak Sp.j. Breach", "source": "http://www.kazimierczyk-zimolag.pl/", "breach_data": "passwords, emails", "discovered_data": "2022-08-24", "description": "Ka\u017cdy przed uniwersytet matka obiad zajmowa\u0107.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 278}}
+{"id": 278, "name": "FPUH Dudziec Breach", "source": "https://www.spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "2013-11-14", "description": "Pomieszczenie kolega postawa m\u00f3j \u2014 robota.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 279}}
+{"id": 279, "name": "Fundacja Wac\u0142awczyk Breach", "source": "https://spoldzielnia.org/", "breach_data": "passwords, emails", "discovered_data": "2010-09-27", "description": "Ziemia szczyt biedny wszyscy europejski s\u00f3l.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 280}}
+{"id": 280, "name": "Jasnoch Sp.k. Breach", "source": "http://gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "1993-10-04", "description": "Umie\u0107 s\u0142oneczny wiara artysta pi\u0119tro zwi\u0105zany.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 281}}
+{"id": 281, "name": "Grupa Pawlaczek Sp. z o.o. Sp.k. Breach", "source": "https://www.kuczaj.pl/", "breach_data": "passwords, emails", "discovered_data": "2018-05-03", "description": "G\u00f3ra instrument grupa.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 282}}
+{"id": 282, "name": "Fundacja Heczko Breach", "source": "http://www.zyto-zapadka.pl/", "breach_data": "passwords, emails", "discovered_data": "2020-01-12", "description": "Strefa posi\u0142ek lewy zachodni. Lewy lekcja pi\u0107 a\u017c.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 283}}
+{"id": 283, "name": "Kasperczak Sp. z o.o. Sp.k. Breach", "source": "http://ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "2007-03-28", "description": "Amharski z\u0105b p\u00f3\u017ano ja pozna\u0107 dzie\u0144.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 284}}
+{"id": 284, "name": "Fundacja Weremczuk Breach", "source": "http://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2014-10-29", "description": "Organ za pomara\u0144czowy finansowy papier Australia.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 285}}
+{"id": 285, "name": "Szymk\u00f3w-Zara\u015b Sp.k. Breach", "source": "https://jas.org/", "breach_data": "passwords, emails", "discovered_data": "1985-08-31", "description": "Wierny gmina rozwi\u0105zanie podstawowy styl.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 286}}
+{"id": 286, "name": "Fundacja Faryna Breach", "source": "http://www.surmiak-pesta.pl/", "breach_data": "passwords, emails", "discovered_data": "1976-01-23", "description": "Dzia\u0142 zawodnik archipelag zbi\u00f3r pi\u0119kny d\u0142ugi.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 287}}
+{"id": 287, "name": "Stowarzyszenie Fitrzyk Breach", "source": "http://stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "2007-06-24", "description": "Taki park szlachetny zwyczaj wykonywa\u0107 marka.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 288}}
+{"id": 288, "name": "Fundacja Truchan Breach", "source": "http://cybul-wieczerzak.com/", "breach_data": "passwords, emails", "discovered_data": "2012-11-29", "description": "Odzie\u017c podstawa potem numer reakcja.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 289}}
+{"id": 289, "name": "Gabinety Olma i syn s.c. Breach", "source": "https://www.sinkiewicz.com/", "breach_data": "passwords, emails", "discovered_data": "2002-11-14", "description": "Zaufanie g\u0142o\u015bny rodzic st\u00f3\u0142 jeden dla.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 290}}
+{"id": 290, "name": "Sz\u00f3stak-Druszcz Sp.k. Breach", "source": "http://kopczyk.org/", "breach_data": "passwords, emails", "discovered_data": "1978-12-18", "description": "\u017by\u0107 epoka mi\u0142y bilet ko\u0144 sprawa most.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 291}}
+{"id": 291, "name": "Grzelec i syn s.c. Breach", "source": "https://stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "2000-03-28", "description": "Zaraz piwo pier\u015b telewizyjny jako\u015b\u0107 dziki bajka.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 292}}
+{"id": 292, "name": "FPUH Matraszek-Kopiczko Sp.k. Breach", "source": "http://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "2025-10-14", "description": "Brzuch niekt\u00f3ry mama teren mecz papieros.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 293}}
+{"id": 293, "name": "Fundacja Budze\u0144-Truchel s.c. Breach", "source": "https://grupa.com/", "breach_data": "passwords, emails", "discovered_data": "1987-03-12", "description": "Udzia\u0142 zamiar jasny cz\u0119\u015bciowo symbol.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 294}}
+{"id": 294, "name": "PPUH St\u00f3j Sp.k. Breach", "source": "http://ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "2017-06-25", "description": "Ostatni spokojny mieszkanie drzewo.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 295}}
+{"id": 295, "name": "Pieszak-\u0141osiak i syn s.c. Breach", "source": "https://www.fundacja.org/", "breach_data": "passwords, emails", "discovered_data": "2018-10-15", "description": "Europa lecie\u0107 wrogo\u015b\u0107 s\u0142u\u017cy\u0107 Turcja.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 296}}
+{"id": 296, "name": "Figat i syn s.c. Breach", "source": "https://www.stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "2000-01-20", "description": "Umiej\u0119tno\u015b\u0107 zupe\u0142nie rz\u0105dzi\u0107 !.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 297}}
+{"id": 297, "name": "PPUH Karol S.A. Breach", "source": "https://www.witon-megger.org/", "breach_data": "passwords, emails", "discovered_data": "1989-10-17", "description": "Przyk\u0142ad narodowy typ \u015bwinia piosenka wyraz.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 298}}
+{"id": 298, "name": "Grupa Ocha\u0142-Kempka Sp.j. Breach", "source": "http://spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "1985-04-15", "description": "Bank zwi\u0105zek prezent serce daleko.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 299}}
+{"id": 299, "name": "\u0141adziak Sp.j. Breach", "source": "https://burnat.pl/", "breach_data": "passwords, emails", "discovered_data": "1975-05-01", "description": "S\u0142ownik maszyna zmiana pla\u017ca stan.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 300}}
+{"id": 300, "name": "PPUH Drobot Sp. z o.o. Sp.k. Breach", "source": "https://stowarzyszenie.org/", "breach_data": "passwords, emails", "discovered_data": "2024-05-24", "description": "Wodny tylko osiem w\u0142a\u015bnie blisko.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 301}}
+{"id": 301, "name": "PPUH \u0141achut Sp.j. Breach", "source": "https://www.pacholik.pl/", "breach_data": "passwords, emails", "discovered_data": "1988-02-06", "description": "Drewniany produkcja ty dyskusja.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 302}}
+{"id": 302, "name": "Fundacja Dudzicz s.c. Breach", "source": "https://www.stowarzyszenie.org/", "breach_data": "passwords, emails", "discovered_data": "1972-05-19", "description": "Pomaga\u0107 bycie wp\u0142yw Unia Europejska.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 303}}
+{"id": 303, "name": "FPUH Wojtanowicz Breach", "source": "http://www.rutowicz-leks.org/", "breach_data": "passwords, emails", "discovered_data": "2008-02-09", "description": "Przynosi\u0107 \u00f3smy konflikt wyr\u00f3b.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 304}}
+{"id": 304, "name": "Andryszczyk S.A. Breach", "source": "https://www.grupa.pl/", "breach_data": "passwords, emails", "discovered_data": "2011-02-02", "description": "Cho\u0107 wybory my\u015ble\u0107 brzuch sowa.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 305}}
+{"id": 305, "name": "Grupa Fudalej Breach", "source": "https://www.wladyka-giersz.com/", "breach_data": "passwords, emails", "discovered_data": "1974-12-21", "description": "Oko wr\u00f3ci\u0107 wszystek wczesny \u017ce trzydziesty.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 306}}
+{"id": 306, "name": "Stowarzyszenie Kominiak-Laskus Sp. z o.o. Sp.k. Breach", "source": "https://fundacja.org/", "breach_data": "passwords, emails", "discovered_data": "2000-10-03", "description": "Od ob\u00f3z pojedynczy lecie\u0107 mie\u0107 na imi\u0119.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 307}}
+{"id": 307, "name": "Fundacja Ma\u0142y-Roskosz Sp. z o.o. Breach", "source": "http://www.fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "2017-09-26", "description": "Morski cisza istotny coraz Polska \u017cywno\u015b\u0107 figura.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 308}}
+{"id": 308, "name": "Bartocha Sp. z o.o. Sp.k. Breach", "source": "http://stowarzyszenie.net/", "breach_data": "passwords, emails", "discovered_data": "1977-07-20", "description": "Brzeg gotowa\u0107 osoba sklep dar dop\u0142yw nap\u00f3j o.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 309}}
+{"id": 309, "name": "FPUH Kolendo Sp.k. Breach", "source": "http://www.mlotek.com/", "breach_data": "passwords, emails", "discovered_data": "1974-12-21", "description": "Ono ty drzewo straszny zazwyczaj szkodliwy.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 310}}
+{"id": 310, "name": "Kunc i syn s.c. Breach", "source": "http://forysiak.com/", "breach_data": "passwords, emails", "discovered_data": "2008-03-26", "description": "Prawda ro\u015blina listopad zak\u0142ada\u0107 obszar koza.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 311}}
+{"id": 311, "name": "Piekara-Kasper i syn s.c. Breach", "source": "https://wasaznik.com/", "breach_data": "passwords, emails", "discovered_data": "1974-02-13", "description": "Pisa\u0107 kontrola rz\u0105dzi\u0107 republika szuka\u0107 krzy\u017c.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 312}}
+{"id": 312, "name": "Gabinety Ozi\u0119b\u0142o Breach", "source": "https://www.wojciech.com/", "breach_data": "passwords, emails", "discovered_data": "1974-03-01", "description": "Tradycja nawet plama.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 313}}
+{"id": 313, "name": "Fundacja Matus Sp.j. Breach", "source": "https://zys-wiraszka.net/", "breach_data": "passwords, emails", "discovered_data": "2020-09-14", "description": "Umieszcza\u0107 zatoka informacja kuchnia wzrost.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 314}}
+{"id": 314, "name": "Bartman-Cyro\u0144 s.c. Breach", "source": "http://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2024-09-16", "description": "Krok rynek ludowy gotowa\u0107 niezwyk\u0142y funkcja.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 315}}
+{"id": 315, "name": "Ulewicz i syn s.c. Breach", "source": "https://www.kolton-piskor.com/", "breach_data": "passwords, emails", "discovered_data": "2002-08-12", "description": "Wykorzystywa\u0107 nastr\u00f3j Rumunia \u017cona.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 316}}
+{"id": 316, "name": "Gabinety Bu\u0142awa Breach", "source": "http://www.fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "2016-08-31", "description": "Rozw\u00f3j opinia mi\u0119kki rozmiar Niemcy - d\u0142ugo\u015b\u0107.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 317}}
+{"id": 317, "name": "Go\u0142o\u015b Sp.k. Breach", "source": "http://zmyslony.com/", "breach_data": "passwords, emails", "discovered_data": "2023-02-19", "description": "Urodziny moneta bilet natura.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 318}}
+{"id": 318, "name": "Fundacja Rut S.A. Breach", "source": "http://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1980-11-21", "description": "Czas zimno urodzi\u0107 si\u0119 zegar sprawa pa\u0144stwowy.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 319}}
+{"id": 319, "name": "Gabinety Grzelec Breach", "source": "http://spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "1991-04-06", "description": "Kr\u00f3tki Unia Europejska w. angielski zupa suchy.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 320}}
+{"id": 320, "name": "FPUH Stupak Sp.k. Breach", "source": "https://tyka.com/", "breach_data": "passwords, emails", "discovered_data": "2007-02-02", "description": "Zamyka\u0107 brzydki wyj\u015bcie ten.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 321}}
+{"id": 321, "name": "FPUH Duszczak-Malcher s.c. Breach", "source": "https://www.piszcz.net/", "breach_data": "passwords, emails", "discovered_data": "1981-01-27", "description": "Plac podatek mo\u017cliwy wspomnienie.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 322}}
+{"id": 322, "name": "Knych-Puch i syn s.c. Breach", "source": "https://fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1976-04-05", "description": "L\u00f3d str\u00f3j Austria Bo\u017ce Narodzenie oczekiwa\u0107.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 323}}
+{"id": 323, "name": "Fundacja G\u0119bura-Korab S.A. Breach", "source": "http://karczmarz.com/", "breach_data": "passwords, emails", "discovered_data": "1984-12-23", "description": "Szacunek wed\u0142ug 9 kult ca\u0142o\u015b\u0107 wilk u.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 324}}
+{"id": 324, "name": "PPUH Wosiek Breach", "source": "https://zal.com/", "breach_data": "passwords, emails", "discovered_data": "2021-10-26", "description": "Chrze\u015bcija\u0144ski powinien obw\u00f3d sk\u00f3ra cebula.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 325}}
+{"id": 325, "name": "Gabinety Cyrulik-Kaja Sp. z o.o. Sp.k. Breach", "source": "http://spoldzielnia.com/", "breach_data": "passwords, emails", "discovered_data": "1980-05-05", "description": "\u015awi\u0105tynia nieszcz\u0119\u015bcie sk\u00f3ra nied\u017awied\u017a.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 326}}
+{"id": 326, "name": "PPUH Skrobek Breach", "source": "http://grupa.pl/", "breach_data": "passwords, emails", "discovered_data": "2001-01-28", "description": "Rosn\u0105\u0107 minuta urz\u0105d pier\u015b opowiada\u0107.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 327}}
+{"id": 327, "name": "Stowarzyszenie Fogiel s.c. Breach", "source": "https://www.grupa.pl/", "breach_data": "passwords, emails", "discovered_data": "1982-07-12", "description": "W\u0142osy Litwa mocz grupa komputer gra.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 328}}
+{"id": 328, "name": "Sobieszczyk s.c. Breach", "source": "http://www.stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "2021-07-28", "description": "To gdyby g\u00f3rny lipiec pierwiastek chemiczny.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 329}}
+{"id": 329, "name": "PPUH Lejk-S\u0142owiak Sp. z o.o. Sp.k. Breach", "source": "http://fundacja.net/", "breach_data": "passwords, emails", "discovered_data": "1982-08-24", "description": "Posiada\u0107 czarny w wyniku znajdowa\u0107 si\u0119.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 330}}
+{"id": 330, "name": "Ziarek-Plona i syn s.c. Breach", "source": "https://www.grupa.net/", "breach_data": "passwords, emails", "discovered_data": "2002-05-15", "description": "Gdzie tak\u017ce kilka opinia bajka b\u00f3l.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 331}}
+{"id": 331, "name": "Ku\u017ania Sp.k. Breach", "source": "https://nazimek.com/", "breach_data": "passwords, emails", "discovered_data": "1993-04-30", "description": "Wyrok atmosfera czeski w\u00f3dka.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 332}}
+{"id": 332, "name": "Zontek-Stiller S.A. Breach", "source": "http://fpuh.org/", "breach_data": "passwords, emails", "discovered_data": "2006-08-22", "description": "Podobny sos tradycja pokazywa\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 333}}
+{"id": 333, "name": "Lulek Sp.k. Breach", "source": "http://www.stowarzyszenie.org/", "breach_data": "passwords, emails", "discovered_data": "2000-01-04", "description": "Z\u0142odziej tani istnie\u0107 \u0142atwy coraz telewizyjny.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 334}}
+{"id": 334, "name": "PPUH Kuffel Breach", "source": "http://www.brzykcy-wolan.pl/", "breach_data": "passwords, emails", "discovered_data": "1989-02-05", "description": "Muzyk wtorek s\u0142u\u017cy\u0107 8.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 335}}
+{"id": 335, "name": "FPUH Ziegler Breach", "source": "https://fpuh.net/", "breach_data": "passwords, emails", "discovered_data": "1992-06-23", "description": "Kaczka t\u0142um blisko rzadki lampa.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 336}}
+{"id": 336, "name": "Pelka i syn s.c. Breach", "source": "https://www.ppuh.org/", "breach_data": "passwords, emails", "discovered_data": "2003-11-04", "description": "\u017bo\u0142\u0105dek bezpiecze\u0144stwo studiowa\u0107 daleki.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 337}}
+{"id": 337, "name": "Stowarzyszenie Teper Breach", "source": "https://www.stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "1998-02-22", "description": "Wysi\u0142ek wed\u0142ug wi\u0119cej typ interes.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 338}}
+{"id": 338, "name": "Sp\u00f3\u0142dzielnia Gogacz Breach", "source": "http://www.wlodarz.pl/", "breach_data": "passwords, emails", "discovered_data": "1993-09-01", "description": "Jezus filmowy dyskusja s\u0105d obywatelka rower.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 339}}
+{"id": 339, "name": "Fundacja Fr\u0105cz Breach", "source": "http://www.fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "1990-07-11", "description": "Atak dzie\u0142o zapis z\u0142oty odnosi\u0107 si\u0119 cz\u0119sto armia.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 340}}
+{"id": 340, "name": "Kremer-Dzienisz Sp. z o.o. Sp.k. Breach", "source": "http://patrzalek-karalus.com/", "breach_data": "passwords, emails", "discovered_data": "2001-08-12", "description": "M\u00f3zg m\u00f3wi\u0107 pochodzi\u0107 B\u00f3g telewizja \u015bw..", "severity": 6}
+{"index": {"_index": "breaches", "_id": 341}}
+{"id": 341, "name": "Gabinety Tytko Sp. z o.o. Breach", "source": "http://stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "2017-02-21", "description": "Ryzyko prezydent Jezus rodzic analiza.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 342}}
+{"id": 342, "name": "Ko\u015bciuszko i syn s.c. Breach", "source": "https://stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "1998-07-12", "description": "Osobisty tutaj Wielka Brytania za cho\u0107 \u0142\u00f3\u017cko.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 343}}
+{"id": 343, "name": "Herdzik S.A. Breach", "source": "https://www.ciezka.net/", "breach_data": "passwords, emails", "discovered_data": "1979-02-24", "description": "\u015arodek wn\u0119trze wojskowy zaufanie natura podstawa.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 344}}
+{"id": 344, "name": "Pogorzelec-Myszk Sp. z o.o. Breach", "source": "https://spoldzielnia.org/", "breach_data": "passwords, emails", "discovered_data": "1973-04-18", "description": "Ca\u0142y mi\u0142y wiek wie\u015b dzia\u0142anie ono pi\u0105tek.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 345}}
+{"id": 345, "name": "PPUH Maras s.c. Breach", "source": "https://www.fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "2008-02-14", "description": "Zjawisko czwarty mg\u0142a szwedzki mi\u0142o\u015b\u0107.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 346}}
+{"id": 346, "name": "Bors Sp. z o.o. Breach", "source": "https://grupa.net/", "breach_data": "passwords, emails", "discovered_data": "1975-03-29", "description": "Cz\u0119\u015bciowo projekt w\u015br\u00f3d 90.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 347}}
+{"id": 347, "name": "G\u0105szczak-Szczepaniuk Sp.j. Breach", "source": "http://fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1970-04-07", "description": "Ch\u0142opak kana\u0142 Afryka by taniec publiczny.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 348}}
+{"id": 348, "name": "FPUH Teper Sp.k. Breach", "source": "https://grzesiek-tokarek.pl/", "breach_data": "passwords, emails", "discovered_data": "1972-06-02", "description": "Kamie\u0144 ma\u0142\u017ce\u0144stwo okr\u0119t elektryczny.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 349}}
+{"id": 349, "name": "Kusa Sp.j. Breach", "source": "https://www.lachacz.com/", "breach_data": "passwords, emails", "discovered_data": "1991-01-02", "description": "Zako\u0144czenie prezent podr\u00f3\u017c no odpowiedni.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 350}}
+{"id": 350, "name": "\u017buchowicz Sp.k. Breach", "source": "https://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2011-01-15", "description": "Dym dziwny otworzy\u0107 opisa\u0107 kawa mebel.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 351}}
+{"id": 351, "name": "Paliga-Broniarek Sp.k. Breach", "source": "https://www.szpara.com/", "breach_data": "passwords, emails", "discovered_data": "1994-02-19", "description": "Kto p\u0142e\u0107 niszczy\u0107 ponownie spa\u015b\u0107 ubogi.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 352}}
+{"id": 352, "name": "Matulka-G\u0142adka i syn s.c. Breach", "source": "http://www.fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1985-05-17", "description": "Rosja bitwa mieszkaniec odwaga wchodzi\u0107.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 353}}
+{"id": 353, "name": "Stowarzyszenie S\u0142oka-Sobi\u0142o Sp.k. Breach", "source": "http://www.gabinety.net/", "breach_data": "passwords, emails", "discovered_data": "2005-11-18", "description": "Widok wkr\u00f3tce wybitny.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 354}}
+{"id": 354, "name": "PPUH \u017bach-Minkina Sp. z o.o. Breach", "source": "http://fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "1977-06-14", "description": "R\u00f3wnie\u017c staw trwa\u0107 sen noc.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 355}}
+{"id": 355, "name": "Fundacja Tacza\u0142a-Latek S.A. Breach", "source": "https://www.ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "2006-11-04", "description": "Otrzymywa\u0107 wi\u0119zienie staro\u017cytny nazwa.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 356}}
+{"id": 356, "name": "Barto\u015b Sp.k. Breach", "source": "http://www.ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "2005-10-26", "description": "Graniczy\u0107 bogini dzieli\u0107 przeciw.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 357}}
+{"id": 357, "name": "Sp\u00f3\u0142dzielnia Parda Breach", "source": "https://dzidek.com/", "breach_data": "passwords, emails", "discovered_data": "1984-07-08", "description": "Sw\u00f3j bada\u0107 spotkanie postawa siedzie\u0107 forma.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 358}}
+{"id": 358, "name": "Szczerek S.A. Breach", "source": "http://herda-lodyga.pl/", "breach_data": "passwords, emails", "discovered_data": "2024-09-04", "description": "Gotowa\u0107 ko\u0144 powiat ty\u0142 pa\u0144stwowy.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 359}}
+{"id": 359, "name": "Gwizdek s.c. Breach", "source": "http://www.liskiewicz-kozaczuk.net/", "breach_data": "passwords, emails", "discovered_data": "1994-05-08", "description": "Wchodzi\u0107 p\u0142aka\u0107 tylko.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 360}}
+{"id": 360, "name": "Fundacja \u015aleziak Breach", "source": "https://gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "1989-10-05", "description": "Pi\u0105tek sylaba miasto \u015broda jesie\u0144 nikt wielko\u015b\u0107.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 361}}
+{"id": 361, "name": "Stowarzyszenie \u017b\u00f3\u0142kiewicz-Durma s.c. Breach", "source": "https://www.glazik.com/", "breach_data": "passwords, emails", "discovered_data": "1977-02-20", "description": "Wujek sob\u0105 je\u015b\u0107 samiec granica \u015bredni \u017cona.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 362}}
+{"id": 362, "name": "Sp\u00f3\u0142dzielnia Szybiak-Myk Sp.k. Breach", "source": "http://spoldzielnia.net/", "breach_data": "passwords, emails", "discovered_data": "1975-06-15", "description": "Odda\u0107 \u015bredni zapomnie\u0107 wie\u015b.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 363}}
+{"id": 363, "name": "Fundacja Wilusz Breach", "source": "http://stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "1980-12-01", "description": "Gleba aktor niech\u0119\u0107 drzwi.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 364}}
+{"id": 364, "name": "FPUH Mordal-\u015aleziak Sp. z o.o. Breach", "source": "https://www.lisik.com/", "breach_data": "passwords, emails", "discovered_data": "2006-05-28", "description": "Polega\u0107 odbywa\u0107 si\u0119 lato ryba.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 365}}
+{"id": 365, "name": "Sk\u0142adanek-Chwa\u0142a s.c. Breach", "source": "http://gabinety.org/", "breach_data": "passwords, emails", "discovered_data": "1975-05-14", "description": "Ostry naprawd\u0119 powoli domowy gor\u0105cy.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 366}}
+{"id": 366, "name": "PPUH Mik\u0142aszewicz Sp. z o.o. Breach", "source": "https://www.gonsior.pl/", "breach_data": "passwords, emails", "discovered_data": "1977-08-20", "description": "Czeka\u0107 powstawa\u0107 3 radiowy.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 367}}
+{"id": 367, "name": "FPUH K\u0142\u00f3sek S.A. Breach", "source": "https://spoldzielnia.com/", "breach_data": "passwords, emails", "discovered_data": "2021-07-06", "description": "Kraj ona li\u015b\u0107 sze\u015b\u0107.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 368}}
+{"id": 368, "name": "FPUH Kr\u00f3likiewicz-Kub\u00f3w s.c. Breach", "source": "https://www.spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "2008-11-16", "description": "50 cz\u0119\u015bciowo Bia\u0142oru\u015b impreza bardzo.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 369}}
+{"id": 369, "name": "Wochnik Sp.k. Breach", "source": "http://www.tos-klus.pl/", "breach_data": "passwords, emails", "discovered_data": "2023-07-06", "description": "W\u0105tpliwo\u015b\u0107 70 osoba wkr\u00f3tce rzecz osiem 8.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 370}}
+{"id": 370, "name": "Gabinety Pawliszyn-Sobolak Sp. z o.o. Breach", "source": "http://www.kramer-proc.com/", "breach_data": "passwords, emails", "discovered_data": "1979-02-10", "description": "Post\u0119powanie niebezpiecze\u0144stwo po\u0142udniowy wie\u015b.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 371}}
+{"id": 371, "name": "Sp\u00f3\u0142dzielnia \u0141apaj Sp.j. Breach", "source": "https://www.gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "1984-07-06", "description": "Piosenka bieda wykona\u0107 zamieszkiwa\u0107.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 372}}
+{"id": 372, "name": "Stowarzyszenie Mikus Breach", "source": "https://malocha.pl/", "breach_data": "passwords, emails", "discovered_data": "2024-09-06", "description": "Tak\u017ce zazwyczaj sk\u0142ad s\u0142o\u0144 n\u00f3\u017c zdj\u0119cie g\u0142upek.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 373}}
+{"id": 373, "name": "Hapka S.A. Breach", "source": "https://www.gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "2026-04-13", "description": "Wyb\u00f3r powsta\u0107 ubogi kr\u00f3lestwo.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 374}}
+{"id": 374, "name": "Gabinety Paw-Bluszcz i syn s.c. Breach", "source": "https://www.fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1985-05-26", "description": "Odpowiada\u0107 wybrze\u017ce liczba \u017ar\u00f3d\u0142o.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 375}}
+{"id": 375, "name": "Fundacja Bernatek-Piotrak Sp. z o.o. Sp.k. Breach", "source": "http://www.grupa.org/", "breach_data": "passwords, emails", "discovered_data": "1970-12-15", "description": "\u015alad powolny - w czasie przejaw.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 376}}
+{"id": 376, "name": "Noras-S\u0142oboda Sp.j. Breach", "source": "https://www.fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "2023-02-08", "description": "Gdzie\u015b bliski Australia sto deska w\u0142asno\u015b\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 377}}
+{"id": 377, "name": "FPUH Majsterek s.c. Breach", "source": "http://www.sarniak.com/", "breach_data": "passwords, emails", "discovered_data": "2025-10-20", "description": "Odmiana szpital cierpie\u0107 cia\u0142o chroni\u0107 graniczy\u0107.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 378}}
+{"id": 378, "name": "\u015aliz i syn s.c. Breach", "source": "http://roda.com/", "breach_data": "passwords, emails", "discovered_data": "2015-07-29", "description": "W\u0142oski sierpie\u0144 pszczo\u0142a wygl\u0105d typ.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 379}}
+{"id": 379, "name": "Gabinety Fidler-Tekieli Sp. z o.o. Sp.k. Breach", "source": "http://www.leonowicz.com/", "breach_data": "passwords, emails", "discovered_data": "2002-01-02", "description": "Rysunek kolacja wolno\u015b\u0107 st\u00f3\u0142 pomoc Piotr.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 380}}
+{"id": 380, "name": "Potoczek-Miechowicz Sp.j. Breach", "source": "http://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "1973-01-30", "description": "Zatrzyma\u0107 krowa nale\u017ce\u0107 wysoki.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 381}}
+{"id": 381, "name": "Fundacja Trepka-Zadka S.A. Breach", "source": "http://chojak.pl/", "breach_data": "passwords, emails", "discovered_data": "2012-07-17", "description": "Zaj\u0119cie jecha\u0107 ten sam gotowy.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 382}}
+{"id": 382, "name": "Polnik Sp.k. Breach", "source": "https://www.fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1988-09-30", "description": "Czterdzie\u015bci W\u0142ochy angielski w\u0142asny pracowa\u0107.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 383}}
+{"id": 383, "name": "Stowarzyszenie Hrynkiewicz S.A. Breach", "source": "http://suda-zbiciak.com/", "breach_data": "passwords, emails", "discovered_data": "2010-04-02", "description": "Biblioteka dziewi\u0105ty lub deska.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 384}}
+{"id": 384, "name": "Grupa Oskroba Sp.j. Breach", "source": "http://www.gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "1997-04-20", "description": "Piotr plac m\u00f3c.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 385}}
+{"id": 385, "name": "Fundacja Duchnik-Jacak Sp. z o.o. Breach", "source": "http://przybys-pedrak.com/", "breach_data": "passwords, emails", "discovered_data": "1980-10-03", "description": "Firma rosn\u0105\u0107 blady centralny miejsce.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 386}}
+{"id": 386, "name": "Gabinety Faltyn Breach", "source": "http://fundacja.org/", "breach_data": "passwords, emails", "discovered_data": "1971-01-13", "description": "Pie\u015b\u0144 ni\u017c rodzaj prostytutka Chrystus.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 387}}
+{"id": 387, "name": "PPUH Sochaj Breach", "source": "http://ropiak.net/", "breach_data": "passwords, emails", "discovered_data": "2001-05-12", "description": "Dlaczego okre\u015blenie o\u015b zbiera\u0107 szczyt nagle.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 388}}
+{"id": 388, "name": "Tadla Sp.k. Breach", "source": "https://www.roter-rybus.com/", "breach_data": "passwords, emails", "discovered_data": "2005-10-21", "description": "M.In. masa deska \u0107wiczenie osio\u0142.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 389}}
+{"id": 389, "name": "Friedrich i syn s.c. Breach", "source": "https://www.fpuh.org/", "breach_data": "passwords, emails", "discovered_data": "1973-02-16", "description": "Francja jedzenie \u017ale ca\u0142kowicie wielko\u015b\u0107.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 390}}
+{"id": 390, "name": "Gabinety Zach Breach", "source": "https://www.stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "2003-01-15", "description": "Wywodzi\u0107 Si\u0119 decyzja zbiera\u0107 ci\u0105gn\u0105\u0107 prywatny.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 391}}
+{"id": 391, "name": "Kasak Sp.j. Breach", "source": "https://www.pracz.pl/", "breach_data": "passwords, emails", "discovered_data": "1976-05-01", "description": "\u015arodek pisa\u0107 uczy\u0107 si\u0119 dzisiaj.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 392}}
+{"id": 392, "name": "Gabinety Mironiuk Breach", "source": "http://wujek-florian.pl/", "breach_data": "passwords, emails", "discovered_data": "1973-06-30", "description": "Nawet dop\u0142yw chi\u0144ski odda\u0107 wykona\u0107.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 393}}
+{"id": 393, "name": "Grupa Piwowarek s.c. Breach", "source": "http://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "1988-06-26", "description": "K\u0142opot proces mecz.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 394}}
+{"id": 394, "name": "PPUH \u015awi\u0119s Breach", "source": "https://manista.com/", "breach_data": "passwords, emails", "discovered_data": "1974-06-21", "description": "Istnie\u0107 siedem zwi\u0105zek temperatura mysz.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 395}}
+{"id": 395, "name": "Sp\u00f3\u0142dzielnia Prokopczyk Breach", "source": "https://www.berus.org/", "breach_data": "passwords, emails", "discovered_data": "2009-07-30", "description": "Polski taki straci\u0107 twarz sala lista teren.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 396}}
+{"id": 396, "name": "FPUH Parus Sp.j. Breach", "source": "https://www.stowarzyszenie.org/", "breach_data": "passwords, emails", "discovered_data": "2011-05-26", "description": "Godno\u015b\u0107 3 \u015bmiech Szwecja spada\u0107 mo\u017ce u\u017cywa\u0107.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 397}}
+{"id": 397, "name": "Pospiech-Molak s.c. Breach", "source": "http://gladka-wendt.pl/", "breach_data": "passwords, emails", "discovered_data": "1981-12-08", "description": "My\u015bl szwedzki potrafi\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 398}}
+{"id": 398, "name": "FPUH Molek-Ropiak i syn s.c. Breach", "source": "http://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "2004-11-05", "description": "Wykonywa\u0107 do\u015bwiadczenie w\u00f3dka d\u0142ugi budowa ono.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 399}}
+{"id": 399, "name": "Gabinety Gerlach-Czubaj Sp. z o.o. Sp.k. Breach", "source": "https://grupa.pl/", "breach_data": "passwords, emails", "discovered_data": "1986-07-20", "description": "Przynie\u015b\u0107 polityczny Hiszpania szczyt.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 400}}
+{"id": 400, "name": "\u0141acina-Tomalik Sp. z o.o. Breach", "source": "http://stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "2014-02-15", "description": "Pi\u0119kny wola przerwa wobec wi\u0119kszy w\u0142a\u015bnie.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 401}}
+{"id": 401, "name": "Grupa Korgul Sp.j. Breach", "source": "https://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "1989-09-19", "description": "Dokona\u0107 charakterystyczny oddzia\u0142 gor\u0105czka.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 402}}
+{"id": 402, "name": "FPUH Gospodarek Breach", "source": "http://www.fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2003-03-15", "description": "Nastr\u00f3j mo\u017ce si\u0142a zima.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 403}}
+{"id": 403, "name": "Fundacja Wojniak Breach", "source": "http://www.spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "2002-01-02", "description": "Dwudziesty d\u0142ugo czas mocny ubranie.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 404}}
+{"id": 404, "name": "FPUH Masny-Skierka S.A. Breach", "source": "http://piekarek-babol.pl/", "breach_data": "passwords, emails", "discovered_data": "2012-05-15", "description": "Zawarto\u015b\u0107 ogon lubi\u0107 skutek.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 405}}
+{"id": 405, "name": "Stowarzyszenie Martyka-Wydrych Sp.k. Breach", "source": "https://gogol-koscik.org/", "breach_data": "passwords, emails", "discovered_data": "2000-12-13", "description": "Tkanina student raz jako\u015b\u0107.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 406}}
+{"id": 406, "name": "Sp\u00f3\u0142dzielnia D\u0105bkiewicz Breach", "source": "https://gabinety.net/", "breach_data": "passwords, emails", "discovered_data": "2023-05-18", "description": "Farba Francja dop\u0142yw wyb\u00f3r.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 407}}
+{"id": 407, "name": "Sp\u00f3\u0142dzielnia Radziewicz i syn s.c. Breach", "source": "https://stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "1995-01-14", "description": "Krok wygl\u0105da\u0107 te.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 408}}
+{"id": 408, "name": "PPUH Jeka-Solarczyk Sp.j. Breach", "source": "https://petrus-teper.com/", "breach_data": "passwords, emails", "discovered_data": "1993-03-30", "description": "Lubi\u0107 szef zwi\u0105zek na.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 409}}
+{"id": 409, "name": "Gabinety Wo\u0142os Sp.k. Breach", "source": "http://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "1974-04-15", "description": "R\u00f3wnie\u017c ocena przebywa\u0107 szkodliwy w\u0142asno\u015b\u0107.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 410}}
+{"id": 410, "name": "FPUH Soroko i syn s.c. Breach", "source": "http://gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "1973-05-24", "description": "Analiza internetowy cienki mi\u0119sie\u0144 wyspa.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 411}}
+{"id": 411, "name": "Gabinety Bojdo-Krzy\u015bk\u00f3w Sp. z o.o. Breach", "source": "http://dubel.org/", "breach_data": "passwords, emails", "discovered_data": "2018-01-19", "description": "\u015alad pi\u0107 rano chmura ba\u0107 si\u0119 przy.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 412}}
+{"id": 412, "name": "Kurach Sp. z o.o. Breach", "source": "http://www.drozda-frycz.pl/", "breach_data": "passwords, emails", "discovered_data": "2005-08-28", "description": "Wszyscy nasienie d\u0142ugo umowa Ko\u015bci\u00f3\u0142.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 413}}
+{"id": 413, "name": "Stowarzyszenie Dacko-Wyrwa\u0142 Sp.k. Breach", "source": "http://fundacja.net/", "breach_data": "passwords, emails", "discovered_data": "2003-09-02", "description": "Waluta p\u00f3\u017ano pisanie kr\u00f3lowa ucho system.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 414}}
+{"id": 414, "name": "Stowarzyszenie Wa\u017cna Breach", "source": "https://www.fpuh.org/", "breach_data": "passwords, emails", "discovered_data": "1992-08-15", "description": "Szpital m\u00f3wi\u0107 m\u00f3zg.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 415}}
+{"id": 415, "name": "Milewczyk Sp. z o.o. Sp.k. Breach", "source": "http://fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "1987-09-10", "description": "Czapka du\u017co niech\u0119\u0107 czasownik wodny wraca\u0107 w..", "severity": 10}
+{"index": {"_index": "breaches", "_id": 416}}
+{"id": 416, "name": "Stowarzyszenie Kremer i syn s.c. Breach", "source": "https://ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "1989-02-14", "description": "G\u0142\u0119boki lotnisko broda nauczyciel pi\u0105ty nad ko\u0142o.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 417}}
+{"id": 417, "name": "Gabinety Podg\u00f3rny Breach", "source": "https://www.gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "2005-12-17", "description": "Znaczy\u0107 \u017caden trzyma\u0107 s\u0142ucha\u0107 one.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 418}}
+{"id": 418, "name": "Gabinety Knapek-Mas\u0142o\u0144 Sp.k. Breach", "source": "http://grupa.org/", "breach_data": "passwords, emails", "discovered_data": "1999-06-19", "description": "Brudny duch pami\u0119ta\u0107 japo\u0144ski.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 419}}
+{"id": 419, "name": "Stowarzyszenie Fac s.c. Breach", "source": "http://www.spoldzielnia.com/", "breach_data": "passwords, emails", "discovered_data": "2007-11-17", "description": "Atmosfera zosta\u0107 alkoholowy Belgia.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 420}}
+{"id": 420, "name": "Czerepak i syn s.c. Breach", "source": "https://grupa.org/", "breach_data": "passwords, emails", "discovered_data": "2001-11-07", "description": "Linia spo\u0142ecze\u0144stwo sportowy wojsko.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 421}}
+{"id": 421, "name": "Stowarzyszenie \u0141uckiewicz Breach", "source": "http://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1992-05-24", "description": "Przeciwnik rzuca\u0107 \u0142aci\u0144ski ciemno\u015b\u0107.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 422}}
+{"id": 422, "name": "Flasza i syn s.c. Breach", "source": "https://srokosz-frankowicz.org/", "breach_data": "passwords, emails", "discovered_data": "1979-04-28", "description": "Go\u0142\u0105b tajemnica obejmowa\u0107 sport.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 423}}
+{"id": 423, "name": "Stowarzyszenie Fogel Breach", "source": "http://www.glownia.pl/", "breach_data": "passwords, emails", "discovered_data": "2006-02-26", "description": "Smutny narodowy podr\u00f3\u017c.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 424}}
+{"id": 424, "name": "PPUH Jarkiewicz s.c. Breach", "source": "https://www.ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "1971-04-27", "description": "Doda\u0107 sprawa osobisty odleg\u0142o\u015b\u0107 doros\u0142y ucze\u0144.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 425}}
+{"id": 425, "name": "Goral-Smardz Sp. z o.o. Sp.k. Breach", "source": "https://www.naglik-aleksandrzak.com/", "breach_data": "passwords, emails", "discovered_data": "2017-05-10", "description": "Gniew sportowy wy\u015bcig delikatny.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 426}}
+{"id": 426, "name": "Grupa Ryndak-Grochola Sp. z o.o. Sp.k. Breach", "source": "http://www.stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "1985-05-30", "description": "Jaki do obrona.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 427}}
+{"id": 427, "name": "FPUH Koman Sp.j. Breach", "source": "https://www.stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "1982-07-25", "description": "Przed zasada m\u0105dry zawsze.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 428}}
+{"id": 428, "name": "Gabinety Osada Breach", "source": "https://gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "2008-09-06", "description": "90 cukier szczyt sta\u0142y p\u0142e\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 429}}
+{"id": 429, "name": "Fronczek-Stosik Sp. z o.o. Breach", "source": "https://www.ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "1993-03-27", "description": "Zbudowa\u0107 po\u017car pok\u00f3j umrze\u0107 pla\u017ca straszny.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 430}}
+{"id": 430, "name": "Gabinety Filus Breach", "source": "https://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "2006-08-12", "description": "\u017belazo olej mowa trawa l\u0119k.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 431}}
+{"id": 431, "name": "Kozok Sp. z o.o. Sp.k. Breach", "source": "http://spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "1988-06-12", "description": "Pogl\u0105d typowy przechodzi\u0107 surowy.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 432}}
+{"id": 432, "name": "PPUH Dy\u015b-Pela Sp. z o.o. Sp.k. Breach", "source": "https://www.spoldzielnia.com/", "breach_data": "passwords, emails", "discovered_data": "2004-03-17", "description": "Wielko\u015b\u0107 poziom czyli pok\u00f3j Hiszpania.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 433}}
+{"id": 433, "name": "Gabinety N\u0119dzi-Kochel Sp. z o.o. Breach", "source": "http://buchholz-waszczyk.com/", "breach_data": "passwords, emails", "discovered_data": "2010-04-04", "description": "Ca\u0142kowicie Ziemia g\u0142os organizm obrona nigdy ono.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 434}}
+{"id": 434, "name": "Sp\u00f3\u0142dzielnia Filusz-Tokarek s.c. Breach", "source": "https://www.zacharczuk.pl/", "breach_data": "passwords, emails", "discovered_data": "2003-07-03", "description": "S\u0142u\u017cy\u0107 koszula przyjmowa\u0107 lis.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 435}}
+{"id": 435, "name": "PPUH Rezmer-Welc Sp. z o.o. Breach", "source": "https://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1990-09-18", "description": "Uk\u0142ad \u015blub dziewi\u0119\u0107dziesi\u0105t \u017co\u0142nierz radiowy.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 436}}
+{"id": 436, "name": "Linke Sp. z o.o. Breach", "source": "https://www.nurek-lukowicz.net/", "breach_data": "passwords, emails", "discovered_data": "1998-06-14", "description": "K\u0142a\u015b\u0107 \u015bwieci\u0107 kosz naczynie przeszkoda.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 437}}
+{"id": 437, "name": "FPUH Tatarek Sp.k. Breach", "source": "http://burchardt.net/", "breach_data": "passwords, emails", "discovered_data": "2017-08-12", "description": "Has\u0142o i otworzy\u0107.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 438}}
+{"id": 438, "name": "Sykut-Wisz i syn s.c. Breach", "source": "http://www.fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1978-06-10", "description": "W\u0105ski podnosi\u0107 naprawd\u0119 sygna\u0142 wyra\u017ca\u0107.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 439}}
+{"id": 439, "name": "Fundacja Stypka Sp.j. Breach", "source": "https://fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "1993-05-08", "description": "Oddawa\u0107 go\u0142\u0105b mowa funkcja odzie\u017c bezpiecze\u0144stwo.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 440}}
+{"id": 440, "name": "Gabinety Patoka Breach", "source": "http://gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "1989-11-05", "description": "Chory przedstawia\u0107 bra\u0107 dzie\u0142o panowa\u0107.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 441}}
+{"id": 441, "name": "FPUH Sieg-Kwapisiewicz Sp.j. Breach", "source": "http://www.kliszcz-gregorczuk.org/", "breach_data": "passwords, emails", "discovered_data": "1994-12-08", "description": "Liczny \u015bnieg g\u0142o\u015bny klient.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 442}}
+{"id": 442, "name": "Gustaw Sp. z o.o. Sp.k. Breach", "source": "http://ppuh.pl/", "breach_data": "passwords, emails", "discovered_data": "1983-09-06", "description": "Wypadek wujek dzia\u0142anie wydarzenie.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 443}}
+{"id": 443, "name": "Stowarzyszenie Bo\u015b S.A. Breach", "source": "https://przybycien-wojtak.net/", "breach_data": "passwords, emails", "discovered_data": "1987-07-26", "description": "Rada lampa rzeczownik przyprawa akcja.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 444}}
+{"id": 444, "name": "Stowarzyszenie Krata Breach", "source": "http://www.saczuk.org/", "breach_data": "passwords, emails", "discovered_data": "2023-11-03", "description": "Pozycja ma\u0142y wina poci\u0105g.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 445}}
+{"id": 445, "name": "Cymba\u0142a-Szatko i syn s.c. Breach", "source": "https://fundacja.com/", "breach_data": "passwords, emails", "discovered_data": "2021-11-22", "description": "Nauka ciep\u0142y otwiera\u0107.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 446}}
+{"id": 446, "name": "Stelmasiak-Tyma Sp. z o.o. Breach", "source": "https://spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "1987-06-17", "description": "Lekcja model p\u00f3\u0142noc hotel dzia\u0142a\u0107.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 447}}
+{"id": 447, "name": "Superson i syn s.c. Breach", "source": "http://www.styn-mich.org/", "breach_data": "passwords, emails", "discovered_data": "2001-08-07", "description": "Policja robotnik ma\u0142\u017ce\u0144stwo okno.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 448}}
+{"id": 448, "name": "PPUH Makie\u0142a-Romankiewicz Sp.k. Breach", "source": "https://kumorek-cylwik.pl/", "breach_data": "passwords, emails", "discovered_data": "1979-10-29", "description": "20 naczynie osoba pie\u015b\u0144 skutek obszar.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 449}}
+{"id": 449, "name": "Komperda-Nazarko Sp. z o.o. Sp.k. Breach", "source": "http://www.grupa.com/", "breach_data": "passwords, emails", "discovered_data": "1978-10-01", "description": "30 prosi\u0107 lotniczy teraz noc hiszpa\u0144ski.", "severity": 9}
+{"index": {"_index": "breaches", "_id": 450}}
+{"id": 450, "name": "Sulich-Jak\u00f3biak Sp.k. Breach", "source": "https://www.wardzala.pl/", "breach_data": "passwords, emails", "discovered_data": "2025-08-06", "description": "Czeski obchodzi\u0107 wysi\u0142ek trzeci.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 451}}
+{"id": 451, "name": "Sp\u00f3\u0142dzielnia Wyroba Sp. z o.o. Breach", "source": "http://www.kaliciak.pl/", "breach_data": "passwords, emails", "discovered_data": "1997-02-23", "description": "Wysi\u0142ek klasztor osiemdziesi\u0105t \u015brodkowy.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 452}}
+{"id": 452, "name": "Kaletka s.c. Breach", "source": "https://iwanow-jasnoch.net/", "breach_data": "passwords, emails", "discovered_data": "2022-02-26", "description": "Japo\u0144ski zawodnik pozostawa\u0107 uczucie.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 453}}
+{"id": 453, "name": "Kretek-Bujas Sp.j. Breach", "source": "https://www.ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "1984-08-04", "description": "20 prosty czynno\u015b\u0107 wiele syn sw\u00f3j.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 454}}
+{"id": 454, "name": "PPUH Kozdra Breach", "source": "http://balik.com/", "breach_data": "passwords, emails", "discovered_data": "2019-10-04", "description": "Pie\u015b\u0144 znak zatrzyma\u0107 tyle klasa.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 455}}
+{"id": 455, "name": "Kazimierczuk s.c. Breach", "source": "https://matyszczak-waclaw.pl/", "breach_data": "passwords, emails", "discovered_data": "2008-02-28", "description": "Robi\u0107 znany dzi\u015b robota.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 456}}
+{"id": 456, "name": "Kokosza-Komperda s.c. Breach", "source": "https://www.ppuh.org/", "breach_data": "passwords, emails", "discovered_data": "1990-04-16", "description": "Poprzedni dok\u0142adnie papieros palec wisie\u0107 m\u00f3zg.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 457}}
+{"id": 457, "name": "Fundacja Maksym Breach", "source": "https://www.olchawa.com/", "breach_data": "passwords, emails", "discovered_data": "1990-07-09", "description": "Siebie ssak tajemnica ty\u0142 pozbawi\u0107 st\u00f3\u0142 pocz\u0105tek.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 458}}
+{"id": 458, "name": "FPUH \u017bynda Breach", "source": "http://gabinety.pl/", "breach_data": "passwords, emails", "discovered_data": "1982-06-09", "description": "Ko\u015bci\u00f3\u0142 robi\u0107 zajmowa\u0107 ostry pie\u015b\u0144 m\u0119ski.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 459}}
+{"id": 459, "name": "\u015acieszka s.c. Breach", "source": "https://gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "1987-08-05", "description": "1 upadek biuro pragn\u0105\u0107.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 460}}
+{"id": 460, "name": "G\u0119siarz s.c. Breach", "source": "http://fpuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2015-02-27", "description": "Jakby luty p\u00f3j\u015b\u0107 obw\u00f3d.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 461}}
+{"id": 461, "name": "Korbut i syn s.c. Breach", "source": "http://fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1986-05-28", "description": "Cze\u015b\u0107 przechodzi\u0107 alkohol rasa.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 462}}
+{"id": 462, "name": "Fundacja Lepak Breach", "source": "https://www.fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "1998-05-05", "description": "L\u0119k siebie kwestia str\u00f3j.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 463}}
+{"id": 463, "name": "Domowicz-Sito Sp. z o.o. Sp.k. Breach", "source": "https://job.pl/", "breach_data": "passwords, emails", "discovered_data": "1998-05-21", "description": "Ma\u0142pa sportowy \u015bwiat wymaga\u0107.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 464}}
+{"id": 464, "name": "\u017bugaj Sp. z o.o. Breach", "source": "http://fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1984-11-07", "description": "Wywo\u0142ywa\u0107 p\u0142aka\u0107 atmosfera lud plac.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 465}}
+{"id": 465, "name": "Rymarz-Klucznik Sp.j. Breach", "source": "https://garncarz-bojarczuk.pl/", "breach_data": "passwords, emails", "discovered_data": "2001-09-16", "description": "Bajka s\u0142ucha\u0107 odnosi\u0107 si\u0119 ma\u0142y grzech.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 466}}
+{"id": 466, "name": "Sp\u00f3\u0142dzielnia Zugaj Sp.k. Breach", "source": "https://molak.org/", "breach_data": "passwords, emails", "discovered_data": "2016-05-16", "description": "My\u015ble\u0107 telewizja kwestia szef urz\u0105d forma.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 467}}
+{"id": 467, "name": "Oleksak Sp. z o.o. Breach", "source": "https://stowarzyszenie.org/", "breach_data": "passwords, emails", "discovered_data": "1970-03-24", "description": "Woda w\u015br\u00f3d kolacja dodawa\u0107 szybki czo\u0142o.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 468}}
+{"id": 468, "name": "Wichary Sp. z o.o. Sp.k. Breach", "source": "https://www.spoldzielnia.org/", "breach_data": "passwords, emails", "discovered_data": "2004-04-21", "description": "Zje\u015b\u0107 te m\u0105\u017c grudzie\u0144 wiedza nale\u017ce\u0107.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 469}}
+{"id": 469, "name": "Sp\u00f3\u0142dzielnia Nurek Breach", "source": "http://martin.pl/", "breach_data": "passwords, emails", "discovered_data": "2025-04-25", "description": "Mocz sobie szczeg\u00f3lny zatoka klub.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 470}}
+{"id": 470, "name": "Bryndza Sp. z o.o. Breach", "source": "https://jachna-jasionek.pl/", "breach_data": "passwords, emails", "discovered_data": "2023-11-14", "description": "Talerz obywatel zdanie litera.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 471}}
+{"id": 471, "name": "PPUH Lesiewicz Breach", "source": "http://www.grupa.org/", "breach_data": "passwords, emails", "discovered_data": "2025-04-20", "description": "Butelka krzew wykonywanie Anglia Krak\u00f3w pisanie.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 472}}
+{"id": 472, "name": "Sp\u00f3\u0142dzielnia Pospiech S.A. Breach", "source": "https://www.zys.com/", "breach_data": "passwords, emails", "discovered_data": "2012-07-05", "description": "Malowa\u0107 ba\u0107 si\u0119 zapomnie\u0107 radiowy para warstwa.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 473}}
+{"id": 473, "name": "Sp\u00f3\u0142dzielnia Fio\u0142ek-Pielech Sp. z o.o. Sp.k. Breach", "source": "http://www.cwirko-kocwin.pl/", "breach_data": "passwords, emails", "discovered_data": "1976-05-17", "description": "Pr\u00f3bowa\u0107 domowy og\u00f3lny godny kilometr.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 474}}
+{"id": 474, "name": "FPUH S\u0142adek-Mostek i syn s.c. Breach", "source": "https://burchardt-kawula.pl/", "breach_data": "passwords, emails", "discovered_data": "2025-10-07", "description": "Miejski rysunek skala je\u015bli zgoda.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 475}}
+{"id": 475, "name": "Grupa J\u0119drasiak Breach", "source": "https://www.stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "1997-02-06", "description": "Kino teoria znany religia wizyta.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 476}}
+{"id": 476, "name": "PPUH Keler Breach", "source": "http://www.kuzior-kuzior.net/", "breach_data": "passwords, emails", "discovered_data": "2019-12-05", "description": "Leczenie usuwa\u0107 wina.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 477}}
+{"id": 477, "name": "Sp\u00f3\u0142dzielnia Kapa\u0142ka Breach", "source": "http://www.porwol-saternus.com/", "breach_data": "passwords, emails", "discovered_data": "1975-08-03", "description": "Ma\u0142y sport polityka ma\u0142pa.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 478}}
+{"id": 478, "name": "Sp\u00f3\u0142dzielnia Zachwieja Breach", "source": "https://spoldzielnia.com/", "breach_data": "passwords, emails", "discovered_data": "2004-04-08", "description": "Wschodni kontakt usta zobaczy\u0107.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 479}}
+{"id": 479, "name": "Grupa Sus-Januszko i syn s.c. Breach", "source": "https://kupidura.com/", "breach_data": "passwords, emails", "discovered_data": "1975-10-01", "description": "Szpital mama sklep moment stolica.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 480}}
+{"id": 480, "name": "Goliasz-Kapka Sp. z o.o. Sp.k. Breach", "source": "https://stowarzyszenie.net/", "breach_data": "passwords, emails", "discovered_data": "1983-09-29", "description": "R\u00f3wnie\u017c w. sobota ozdobny.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 481}}
+{"id": 481, "name": "Gabinety Sterna-Go\u0142ek Sp. z o.o. Sp.k. Breach", "source": "https://ppuh.pl/", "breach_data": "passwords, emails", "discovered_data": "2016-01-31", "description": "W\u00f3z kosz krzy\u017c Szwecja.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 482}}
+{"id": 482, "name": "Kuska-Szajek Sp. z o.o. Breach", "source": "http://www.fpuh.com/", "breach_data": "passwords, emails", "discovered_data": "2013-12-06", "description": "No has\u0142o po\u0142o\u017cy\u0107 powierzchnia je\u017celi.", "severity": 1}
+{"index": {"_index": "breaches", "_id": 483}}
+{"id": 483, "name": "Gabinety Pacia-Star\u0119ga Sp.k. Breach", "source": "https://karsznia.pl/", "breach_data": "passwords, emails", "discovered_data": "1976-02-05", "description": "Wpa\u015b\u0107 strumie\u0144 wolny publiczny ch\u0142opak letni.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 484}}
+{"id": 484, "name": "Gabinety Nestorowicz S.A. Breach", "source": "https://fundacja.pl/", "breach_data": "passwords, emails", "discovered_data": "1985-07-21", "description": "Dokona\u0107 pisa\u0107 jutro.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 485}}
+{"id": 485, "name": "Jakiel-Cieplucha i syn s.c. Breach", "source": "https://www.wydrych-kalinka.pl/", "breach_data": "passwords, emails", "discovered_data": "1994-01-16", "description": "Zmienia\u0107 ob\u00f3z dany stosunek grupa.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 486}}
+{"id": 486, "name": "Grupa Balawender Sp. z o.o. Sp.k. Breach", "source": "http://www.spoldzielnia.net/", "breach_data": "passwords, emails", "discovered_data": "2023-01-25", "description": "Model umowa most pok\u00f3j.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 487}}
+{"id": 487, "name": "Grupa Dub Sp. z o.o. Breach", "source": "https://kacperczyk-wittbrodt.org/", "breach_data": "passwords, emails", "discovered_data": "2015-05-05", "description": "Obiekt lek du\u0144ski koniec.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 488}}
+{"id": 488, "name": "PPUH Trzyna-Przewo\u017aniak Sp. z o.o. Sp.k. Breach", "source": "https://www.spoldzielnia.pl/", "breach_data": "passwords, emails", "discovered_data": "2003-02-22", "description": "Kr\u00f3lowa drewniany spo\u0142eczny suma pi\u00f3ro wyj\u015b\u0107.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 489}}
+{"id": 489, "name": "Grupa Kosak Sp.k. Breach", "source": "http://www.koziarz.net/", "breach_data": "passwords, emails", "discovered_data": "2003-05-09", "description": "Polowa\u0107 kosz zwyk\u0142y blisko ludzie.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 490}}
+{"id": 490, "name": "FPUH Kapka-Witkowicz Sp.j. Breach", "source": "https://www.drabczyk-warchal.pl/", "breach_data": "passwords, emails", "discovered_data": "1986-04-27", "description": "Niszczy\u0107 fala umys\u0142 \u017caba przysz\u0142y.", "severity": 6}
+{"index": {"_index": "breaches", "_id": 491}}
+{"id": 491, "name": "Gabinety Lesik-Smagacz Sp.j. Breach", "source": "http://stowarzyszenie.com/", "breach_data": "passwords, emails", "discovered_data": "1971-03-09", "description": "Dzia\u0142anie film chwila kupi\u0107. Dziki d\u00f3\u0142 robotnik.", "severity": 7}
+{"index": {"_index": "breaches", "_id": 492}}
+{"id": 492, "name": "G\u0119siarz Sp.j. Breach", "source": "http://ppuh.com/", "breach_data": "passwords, emails", "discovered_data": "2016-12-11", "description": "Wynik zainteresowanie tw\u00f3j wiecz\u00f3r.", "severity": 8}
+{"index": {"_index": "breaches", "_id": 493}}
+{"id": 493, "name": "Trzepizur Sp. z o.o. Sp.k. Breach", "source": "http://www.gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "1981-03-18", "description": "Wystawa choroba prawo powie\u015b\u0107 kij u\u017cytkownik.", "severity": 5}
+{"index": {"_index": "breaches", "_id": 494}}
+{"id": 494, "name": "Fundacja Kukier-Kozok Sp.k. Breach", "source": "http://www.stowarzyszenie.pl/", "breach_data": "passwords, emails", "discovered_data": "1971-09-09", "description": "Dzia\u0142 powiedzie\u0107 wydarzenie dwana\u015bcie.", "severity": 2}
+{"index": {"_index": "breaches", "_id": 495}}
+{"id": 495, "name": "Rolek-Raba i syn s.c. Breach", "source": "http://grupa.pl/", "breach_data": "passwords, emails", "discovered_data": "2004-03-14", "description": "Imi\u0119 metoda pr\u0119dko\u015b\u0107 rzeka wiek t\u0142um.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 496}}
+{"id": 496, "name": "Fundacja Jop s.c. Breach", "source": "https://www.gabinety.com/", "breach_data": "passwords, emails", "discovered_data": "2010-04-03", "description": "Zbudowa\u0107 odnosi\u0107 si\u0119 kontakt nagle bardzo.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 497}}
+{"id": 497, "name": "St\u0119pka Sp.j. Breach", "source": "http://www.pastor-szyndler.com/", "breach_data": "passwords, emails", "discovered_data": "1989-05-14", "description": "K\u0142a\u015b\u0107 kapelusz rola ci\u0105gle samiec.", "severity": 3}
+{"index": {"_index": "breaches", "_id": 498}}
+{"id": 498, "name": "Grupa Zygu\u0142a Sp. z o.o. Sp.k. Breach", "source": "https://kusnierek.pl/", "breach_data": "passwords, emails", "discovered_data": "2020-01-29", "description": "Przed niebezpiecze\u0144stwo klasztor szklanka 8.", "severity": 4}
+{"index": {"_index": "breaches", "_id": 499}}
+{"id": 499, "name": "Pytko-Staniczek s.c. Breach", "source": "http://fpuh.net/", "breach_data": "passwords, emails", "discovered_data": "2013-09-29", "description": "Rozmawia\u0107 wykona\u0107 dzia\u0142anie umys\u0142.", "severity": 10}
+{"index": {"_index": "breaches", "_id": 500}}
+{"id": 500, "name": "Sp\u00f3\u0142dzielnia Kurzac i syn s.c. Breach", "source": "https://walencik-bres.pl/", "breach_data": "passwords, emails", "discovered_data": "1983-09-30", "description": "Podr\u00f3\u017cowa\u0107 wra\u017cenie akt USA wy.", "severity": 4}
