@@ -1,8 +1,9 @@
-// src/entities/user.entity.ts
-import { Entity, Column, PrimaryGeneratedColumn, OneToMany } from 'typeorm';
-import { MonitoredEmail } from '../modules/emails/entities/monitored-email.entity';
+import { Entity, PrimaryGeneratedColumn, Column, OneToMany } from 'typeorm';
+import { Incident } from './incident.entity'; // Są w tym samym folderze
+import { Email } from '../emails/entities/email.entity'; // Zakładam, że tam masz maile
+import { LoginLog } from './login-log.entity';
 
-@Entity('users')
+@Entity()
 export class User {
   @PrimaryGeneratedColumn()
   id: number;
@@ -11,8 +12,13 @@ export class User {
   email: string;
 
   @Column()
-  password: string; // Tu będzie hash z bcrypt
+  password: string;
 
-  @OneToMany(() => MonitoredEmail, (email) => email.user)
-  monitoredEmails: MonitoredEmail[];
+  // DOPISZ TO:
+  @OneToMany(() => Incident, (incident) => incident.user)
+  incidents: Incident[];
+
+  // Jeśli masz też logi logowania:
+  @OneToMany(() => LoginLog, (log) => log.user)
+  loginLogs: LoginLog[];
 }
