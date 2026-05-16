@@ -62,6 +62,7 @@ backend/
 -> Unify JWT Token Authorization
 -> Generate more semsible data for tests
 -> Issues with dark/light mode
+-> New mail verification issues
 ```
 ## Notes to self
 ```text
