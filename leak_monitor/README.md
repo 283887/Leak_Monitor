@@ -57,10 +57,13 @@ backend/
 └── tsconfig.json                    # Konfiguracja kompilatora TypeScript
 ```
 ## To Do
+```text
 -> Fix LoginHistory Tab
 -> Unify JWT Token Authorization
 -> Generate more semsible data for tests
 -> Issues with dark/light mode
-
+```
 ## Notes to self
+```text
 - 16.05.2026: Fixed authorization problems, fixed mockData usage in frontend modules, fixed refresh problems
+```
