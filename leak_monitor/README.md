@@ -60,11 +60,10 @@ backend/
 ```text
 -> Fix LoginHistory Tab
 -> Unify JWT Token Authorization
--> Generate more semsible data for tests
--> Issues with dark/light mode
 -> New mail verification issues
 ```
 ## Notes to self
 ```text
 - 16.05.2026: Fixed authorization problems, fixed mockData usage in frontend modules, fixed refresh problems
+- 17.05.2026: Generated new databases, 'fixed' dark mode problems
 ```
