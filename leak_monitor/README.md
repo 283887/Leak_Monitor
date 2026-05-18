@@ -31,30 +31,56 @@ frontend/
 Backend
 ```text
 backend/
-├── src/
-│   ├── entities/                    # Modele bazodanowe (struktura tabel w PostgreSQL)
-│   │   ├── user.entity.ts           # Definicja tabeli użytkowników (id, email, password_hash)
-│   │   └── login-history.entity.ts  # Definicja tabeli logów (id, userId, ipAddress, success...)
+├── src/                                     # Główny folder z kodem źródłowym aplikacji
+│   ├── entities/                            # GLOBALNE MODELE BAZODANOWE (PostgreSQL + TypeORM)
+│   │   ├── email-breach-match.entity.ts     #   -> Łączy zidentyfikowany wyciek z konkretnym mailem
+│   │   ├── incident.entity.ts               #   -> Przechowuje wpisy o naruszeniach bezpieczeństwa użytkownika
+│   │   ├── login-history.entity.ts          #   -> Historia logowań (IP, przeglądarka, data)
+│   │   ├── login-log.entity.ts              #   -> Surowe logi z prób autoryzacji (udane/nieudane)
+│   │   ├── user-email.entity.ts             #   -> Tabela pośrednicząca: relacje użytkowników z mailami
+│   │   └── user.entity.ts                   #   -> Dane kont użytkowników (id, email, hash hasła)
 │   │
-│   ├── modules/                     # Podział aplikacji na niezależne moduły biznesowe
-│   │   ├── auth/                    # Wszystko, co związane z bezpieczeństwem i kontami
-│   │   │   ├── guards/
-│   │   │   │   └── jwt-auth.guard.ts # "Strażnik" – blokuje dostęp do endpointów bez ważnego tokenu
-│   │   │   ├── strategies/
-│   │   │   │   └── jwt.strategy.ts  # Odszyfrowuje token JWT i sprawdza, czy klucz (secret) się zgadza
-│   │   │   ├── auth.controller.ts   # Obsługuje adresy URL (endpointy) (np. POST /login, GET /login-history)
-│   │   │   ├── auth.service.ts      # Surowa logika (hashowanie SHA-256, zapisywanie do bazy, generowanie JWT)
-│   │   │   └── auth.module.ts       # Spina controller, service i tabele PostgreSQL w jeden moduł
+│   ├── modules/                             # MODUŁY BIZNESOWE SYSTEMU (Podział na komponenty)
+│   │   ├── auth/                            # 🔐 Moduł autoryzacji i zabezpieczeń kont
+│   │   │   ├── guards/                      #
+│   │   │   │   └── jwt-auth.guard.ts        #   -> Strażnik: blokuje zapytania bez ważnego tokenu JWT
+│   │   │   ├── strategies/                  #
+│   │   │   │   └── jwt.strategy.ts          #   -> Weryfikuje podpis i poprawność klucza tokenu JWT
+│   │   │   ├── strategy/                    #
+│   │   │   │   ├── jwt-auth.guard.ts        #   -> (Zdublowana struktura strażnika po refaktoryzacji)
+│   │   │   │   └── jwt.strategy.ts          #   -> (Zdublowana struktura strategii po refaktoryzacji)
+│   │   │   ├── auth.controller.ts           #   -> Obsługuje endpointy (POST /auth/login, POST /register)
+│   │   │   ├── auth.service.ts              #   -> Logika: sprawdzanie haseł, generowanie tokenów, zapis logów
+│   │   │   └── auth.module.ts               #   -> Główny plik modułu, konfiguruje parametry JWT
 │   │   │
-│   │   ├── breaches/                # Moduł odpowiedzialny za bazę wycieków
-│   │   └── incidents/               # Moduł powiadomień o incydentach bezpieczeństwa
+│   │   ├── emails/                          # 📧 Moduł zarządzania obserwowanymi adresami
+│   │   │   ├── entities/                    #
+│   │   │   │   └── monitored-email.entity.ts#   -> Szczegóły obserwowanego maila (status weryfikacji)
+│   │   │   ├── email.module.ts              #   -> Moduł spinający kontroler i serwis obsługi maili
+│   │   │   ├── emails.controller.ts         #   -> Endpointy do dodawania, usuwania i pobierania maili
+│   │   │   └── emails.service.ts            #   -> Logika dodawania adresów do radaru użytkownika
+│   │   │
+│   │   ├── incidents/                       # 🚨 Moduł incydentów i statystyk bezpieczeństwa
+│   │   │   ├── incidents.controller.ts      #   -> Endpointy dostarczające dane do wykresów i tabel panelu
+│   │   │   ├── incidents.module.ts          #   -> Moduł integrujący system powiadomień o incydentach
+│   │   │   └── incidents.service.ts         #   -> Pobiera z bazy zestawienia o skompromitowanych kontach
+│   │   │
+│   │   ├── notifications/                   # 📨 Moduł powiadomień użytkowników (System Mailer)
+│   │   │   ├── mailer.service.ts            #   -> Bezpośrednia integracja z serwerem SMTP i wysyłka maili
+│   │   │   ├── notifications.module.ts      #   -> Moduł konfigurujący system wiadomości wychodzących
+│   │   │   └── notifications.processor.ts   #   -> Procesor tła (BullMQ): wysyła maile asynchronicznie z kolejki
+│   │   │
+│   │   └── scanner/                         # 🔍 Silnik skanujący wycieki danych (Serce OSINT)
+│   │       ├── scanner.module.ts            #   -> Moduł spinający procesy skanowania baz danych
+│   │       ├── scanner.processor.ts         #   -> Procesor tła: przeszukuje Elasticsearch po dodaniu maila
+│   │       └── scanner.service.ts           #   -> Zarządza logiką wyszukiwania dopasowań w bazach wycieków
 │   │
-│   ├── app.module.ts                # Główny moduł systemu (łączy AuthModule, BreachesModule i TypeORM)
-│   └── main.ts                      # Punkt startowy backendu (odpala serwer na porcie 3000)
+│   ├── app.module.ts                        # Centralny moduł aplikacji (łączy bazy danych i podmoduły)
+│   └── main.ts                              # Punkt startowy aplikacji (odpala serwer i konfiguruje CORS)
 │
-├── .env                             # Plik konfiguracyjny (hasła do bazy, adresy IP, klucz JWT_SECRET)
-├── package.json                     # Lista zależności backendu (NestJS, TypeORM, Passport, Crypto)
-└── tsconfig.json                    # Konfiguracja kompilatora TypeScript
+├── docker-compose.yml                       # Konfiguracja Dockera (stawia kontenery Postgres, Redis, Elasticsearch)
+├── package.json                             # Lista bibliotek (NestJS, TypeORM, Bull) oraz skrypty startowe
+└── package-lock.json                        # Dokładne, zablokowane wersje zainstalowanych pakietów Node.js
 ```
 ## To Do
 ```text
