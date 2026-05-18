@@ -4,29 +4,40 @@
 Frontend
 ```text
 frontend/
-├── src/
-│   ├── App/
-│   │   └── components/
-│   │       ├── ui/                  # Gotowe, reużywalne elementy interfejsu
-│   │       │   ├── table.tsx        # Szablon tabeli (używany w logach i wyciekach)
-│   │       │   ├── badge.tsx        # Małe etykiety (np. zielone "Success", czerwone "Failed")
-│   │       │   ├── card.tsx         # Kontenery/kafelki na statystyki
-│   │       │   └── alert.tsx        # Czerwone ramki informujące o błędach (np. 401, 404)
-│   │       │
-│   │       └── tabs/                # Główne podstrony panelu (Dashboardu)
-│   │           ├── OverviewTab.tsx       # Widok główny (podsumowanie statystyk)
-│   │           ├── EmailsTab.tsx         # Zarządzanie i monitorowanie adresów e-mail
-│   │           ├── BreachesTab.tsx       # Przeglądanie globalnej bazy wycieków danych
-│   │           └── LoginHistoryTab.tsx   # Twoja nowa tabela pokazująca historię logowań
+├── src/                                     # Główny folder z kodem źródłowym aplikacji
+│   ├── App/                                 # 📂 GŁÓWNA WARSTWA APLIKACJI (Komponenty i Widoki)
+│   │   ├── components/                      #
+│   │   │   ├── figma/                       #   -> Pliki/komponenty pomocnicze lub referencje z makiety Figma
+│   │   │   │
+│   │   │   ├── tabs/                        #   📂 ZAKŁADKI PANELU GŁÓWNEGO (Widoki Dashboardu)
+│   │   │   │   ├── BreachesTab.tsx          #     -> Przeglądanie globalnej bazy danych znanych wycieków
+│   │   │   │   ├── EmailsTab.tsx            #     -> Zarządzanie i weryfikacja monitorowanych adresów e-mail
+│   │   │   │   ├── IncidentsTab.tsx         #     -> Lista szczegółowych incydentów i powiadomień o wyciekach
+│   │   │   │   ├── LoginHistoryTab.tsx      #     -> Tabela z historią logowań (Twoja nowa sekcja!)
+│   │   │   │   ├── OverviewTab.tsx          #     -> Ekran główny panelu (statystyki, wykresy, podsumowanie)
+│   │   │   │   └── SettingsTab.tsx          #     -> Ustawienia profilu użytkownika i konfiguracja konta
+│   │   │   │
+│   │   │   └── ui/                          #   📂 GŁÓWNE EKRANY INTERFEJSU (UI)
+│   │   │       ├── AuthScreen.tsx           #     -> Ekran autoryzacji (Logowanie / Rejestracja użytkownika)
+│   │   │       └── Dashboard.tsx            #     -> Szkielet panelu (Sidebar boczny + przełącznik zakładek)
+│   │   │
+│   │   └── App.tsx                          # Centralny router (steruje wyświetlaniem AuthScreen lub Dashboardu)
 │   │
-│   ├── Dashboard.tsx                # Główny szkielet panelu (boczny pasek + przełącznik zakładek)
-│   ├── Login.tsx                    # Formularz logowania (zbiera dane i zapisuje token JWT)
-│   ├── Register.tsx                 # Formularz rejestracji nowych użytkowników
-│   ├── App.tsx                      # Główny router sterujący tym, czy widzisz ekran logowania, czy panel
-│   └── main.tsx                     # Punkt startowy Reacta, który uruchamia całą aplikację
+│   ├── styles/                              # 🎨 WARSTWA STYLÓW (Konfiguracja wyglądu i motywów)
+│   │   ├── fonts.css                        #   -> Definicje i importy niestandardowych krojów pisma
+│   │   ├── globals.css                      #   -> Globalne reguły CSS współdzielone w aplikacji
+│   │   ├── index.css                        #   -> Główny punkt wejścia CSS (spina fonty, tailwinda i motyw)
+│   │   ├── tailwind.css                     #   -> Dyrektywy i konfiguracja rdzenia Tailwind CSS v4
+│   │   └── theme.css                        #   -> Definicje zmiennych i kolorów dla trybów Light/Dark Mode
+│   │
+│   ├── main.tsx                             # Punkt startowy Reacta (inicjalizuje aplikację w drzewie DOM)
+│   └── default_shadcn_theme.css             # Kopia zapasowa lub baza domyślnego motywu komponentów Shadcn
 │
-├── package.json                     # Lista bibliotek frontendu (React, Axios, Lucide-React, Vite)
-└── vite.config.ts                   # Konfiguracja narzędzia Vite (szybkie odświeżanie kodu)
+├── index.html                               # Główny plik HTML, w który wstrzykiwany jest cały kod Reacta
+├── postcss.config.mjs                       # Konfiguracja PostCSS (narzędzie przetwarzające kod CSS dla Tailwinda)
+├── pnpm-workspace.yaml                      # Konfiguracja monorepo (jeśli frontend i backend są w jednym repozytorium)
+├── package.json                             # Spis bibliotek frontendu (React, Lucide, Axios) i skrypty startowe
+└── package-lock.json                        # Dokładne, zablokowane wersje zainstalowanych pakietów npm
 ```
 Backend
 ```text
