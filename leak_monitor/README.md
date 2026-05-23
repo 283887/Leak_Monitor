@@ -103,4 +103,5 @@ backend/
 ```text
 - 16.05.2026: Fixed authorization problems, fixed mockData usage in frontend modules, fixed refresh problems
 - 17.05.2026: Generated new databases, 'fixed' dark mode problems
+- 23.05.2026: Fixed "login-history jwt authorization and endpoint issues", fixed /incidents endpoint problems :)
 ```
