@@ -99,9 +99,10 @@ backend/
 -> Upgrade darkmode
 -> Check with 'wymagania funkcjonalne'
 ```
-## Notes to self
+## Progress
 ```text
 - 16.05.2026: Fixed authorization problems, fixed mockData usage in frontend modules, fixed refresh problems
 - 17.05.2026: Generated new databases, 'fixed' dark mode problems
 - 23.05.2026: Fixed "login-history jwt authorization and endpoint issues", fixed /incidents endpoint problems :), set up elasticsearch, fixed mail adding feature
+- 24.05.2026: Fixed BreachesTab to work properly with elasticsearch database
 ```
