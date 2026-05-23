@@ -95,9 +95,11 @@ backend/
 ```
 ## To Do
 ```text
--> Fix LoginHistory Tab
--> Unify JWT Token Authorization
 -> New mail verification issues
+-> Settings Tab
+-> Check if ELASTICSEARCH database properly works
+-> Upgrade darkmode
+-> Check with 'wymagania funkcjonalne'
 ```
 ## Notes to self
 ```text
