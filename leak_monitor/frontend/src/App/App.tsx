@@ -50,8 +50,7 @@ export default function App() {
       localStorage.setItem('theme', 'light');
     }
   };
-
-  // TA FUNKCJA ZOSTAŁA POPRAWIONA:
+  
   // Przyjmuje string email (tak jak wysyła AuthScreen) i tworzy pełny obiekt użytkownika
   const handleLogin = (email: string) => {
     const userData = { email: email, id: '1' }; 
