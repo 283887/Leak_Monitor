@@ -1,9 +1,9 @@
 import { Controller, Get, Post, Body, Patch, Param, UseGuards, Request } from '@nestjs/common';
 import { IncidentsService } from './incidents.service';
-import { JwtAuthGuard } from '../modules/auth/guards/jwt-auth.guard'; // Twój guard z JWT
+import { JwtAuthGuard } from '../modules/auth/guards/jwt-auth.guard'; // guard z JWT
 
 @Controller('incidents')
-@UseGuards(JwtAuthGuard) // Tylko zalogowani mogą tu wchodzić
+@UseGuards(JwtAuthGuard)
 export class IncidentsController {
   constructor(private readonly incidentsService: IncidentsService) {}
 
