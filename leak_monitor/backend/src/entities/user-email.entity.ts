@@ -18,7 +18,6 @@ export class UserEmail {
   @CreateDateColumn({ name: 'created_at' })
   createdAt: Date;
 
-  // "Powrót" do użytkownika (Naprawia błąd ue.user)
   @ManyToOne(() => User, (user) => user.monitoredEmails)
   @JoinColumn({ name: 'user_id' })
   user: User;
