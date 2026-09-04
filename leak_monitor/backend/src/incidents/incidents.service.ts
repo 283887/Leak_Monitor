@@ -14,18 +14,17 @@ export class IncidentsService {
   async findAll(userId: number) {
     return this.incidentRepository.find({
       where: { userId },
-      order: { createdAt: 'DESC' }, // Naprawione z created_at
+      order: { createdAt: 'DESC' },
     });
   }
 
-  // 2. Tworzenie nowego incydentu (tego szukał kontroler)
+  // 2. Tworzenie nowego incydentu
   async create(createDto: any, user: any) {
     const newIncident = this.incidentRepository.create({
       userId: user.id,
       title: createDto.title,
       description: createDto.description,
       status: 'open',
-      // createdAt wstawi się automatycznie dzięki @CreateDateColumn
     });
 
     return this.incidentRepository.save(newIncident);
@@ -41,7 +40,6 @@ export class IncidentsService {
     if (incident) {
       incident.status = status;
       
-      // Naprawione z resolved_at na resolvedAt
       if (status === 'resolved') {
         incident.resolvedAt = new Date();
       } else {
