@@ -30,7 +30,6 @@ export class User {
   @UpdateDateColumn({ name: 'updated_at' })
   updatedAt: Date;
 
-  // RELACJE (Naprawiają błędy TS2339)
   @OneToMany(() => UserEmail, (ue) => ue.user)
   monitoredEmails: UserEmail[];
 
