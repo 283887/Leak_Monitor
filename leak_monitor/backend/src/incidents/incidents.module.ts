@@ -12,7 +12,7 @@ import { BreachesController } from './breaches.controller';
     // Rejestracja encji w TypeORM
     TypeOrmModule.forFeature([Incident]),
     
-    // 🔌 Rejestracja modułu Elasticsearch, aby BreachesController mógł korzystać z ElasticsearchService
+    // Rejestracja modułu Elasticsearch, aby BreachesController mógł korzystać z ElasticsearchService
     ElasticsearchModule.register({
       node: 'http://localhost:9200',
     }),
