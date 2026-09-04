@@ -21,7 +21,6 @@ export class LoginHistory {
   @Column()
   success: boolean;
 
-  // "Powrót" do użytkownika (Naprawia błąd lh.user)
   @ManyToOne(() => User, (user) => user.loginLogs)
   @JoinColumn({ name: 'user_id' })
   user: User;
